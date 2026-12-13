@@ -64,14 +64,14 @@
       "sha256": "e6632a2fb74aee07f1f5b4f4b693216bfee03c480d47bb0c456cd076adedf9a9"
     },
     "PenumbraMod": {
-      "version": "0.5.0",
+      "version": "0.5.1",
       "name_zh": "晦阁浮影",
       "name_en": "The Penumbra",
       "zip_prefix": "晦阁浮影Mod_PenumbraMod",
       "requires_baselib": true,
-      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.5.0.zip",
-      "size_bytes": 35407457,
-      "sha256": "24d06ef986194727a4258d96345f9173d5392977369455f7f4f984898cb48345"
+      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.5.1.zip",
+      "size_bytes": 37772238,
+      "sha256": "dabb59bb574fb00afca88afabb5a16e7208a882ba9ff4cf863e278b7061e246d"
     },
     "ApexAbyssMod": {
       "version": "0.2.9",
