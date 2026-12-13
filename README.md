@@ -17,14 +17,14 @@
 
 | 资料片 | 定位 | 版本 | 前置依赖 | 独立包直链 | 体积 | SHA-256 |
 | :--- | :--- | :---: | :---: | :--- | :---: | :---: |
-| **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.3.1` | **免前置原生** | [`先古归途Mod_TenAncientsMod_v1.3.1.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.3.1.zip) | 19.73 MB | `4b9d4bb53c8d` |
-| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.8.4` | `BaseLib >= 3.4.9` | [`尖塔异闻Mod_SpireOdysseyMod_v2.8.4.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.8.4.zip) | 11.17 MB | `7ec4e6af5d1c` |
-| **热工师：炉芯相变**<br>*The Furnacewright: Core Phase-Shift* | 原创职业角色 | `v2.9.5` | `BaseLib >= 3.4.9` | [`热工师_炉芯相变Mod_RepairerMod_v2.9.5.zip`](releases/%E7%83%AD%E5%B7%A5%E5%B8%88_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.9.5.zip) | 15.89 MB | `99fa15fb4f06` |
-| **活体标本师：血肉嵌合**<br>*The Living Taxidermist: Chimeric Graft* | 原创职业角色 | `v2.7.5` | `BaseLib >= 3.4.9` | [`活体标本师_血肉嵌合Mod_TaxidermistMod_v2.7.5.zip`](releases/%E6%B4%BB%E4%BD%93%E6%A0%87%E6%9C%AC%E5%B8%88_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.7.5.zip) | 13.02 MB | `4956916f6c35` |
-| **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.3.3` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.3.3.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.3.3.zip) | 13.91 MB | `b0bb034f4a06` |
-| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.6.3` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.6.3.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.6.3.zip) | 43.83 MB | `7fee24da46ad` |
-| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.4.3` | `BaseLib >= 3.4.9` | [`晦阁浮影Mod_PenumbraMod_v0.4.3.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.4.3.zip) | 32.83 MB | `93c954f3e3da` |
-| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.2.8` | `BaseLib >= 3.4.9` | [`伪穹真渊Mod_ApexAbyssMod_v0.2.8.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.2.8.zip) | 77.68 MB | `741b97a54b34` |
+| **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.3.2` | **免前置原生** | [`先古归途Mod_TenAncientsMod_v1.3.2.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.3.2.zip) | 19.73 MB | `30c2d4be6258` |
+| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.8.5` | `BaseLib >= 3.4.9` | [`尖塔异闻Mod_SpireOdysseyMod_v2.8.5.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.8.5.zip) | 11.17 MB | `77dc56640920` |
+| **热工师：炉芯相变**<br>*The Furnacewright: Core Phase-Shift* | 原创职业角色 | `v2.9.6` | `BaseLib >= 3.4.9` | [`热工师_炉芯相变Mod_RepairerMod_v2.9.6.zip`](releases/%E7%83%AD%E5%B7%A5%E5%B8%88_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.9.6.zip) | 15.89 MB | `8b71ed3a8c9a` |
+| **活体标本师：血肉嵌合**<br>*The Living Taxidermist: Chimeric Graft* | 原创职业角色 | `v2.7.6` | `BaseLib >= 3.4.9` | [`活体标本师_血肉嵌合Mod_TaxidermistMod_v2.7.6.zip`](releases/%E6%B4%BB%E4%BD%93%E6%A0%87%E6%9C%AC%E5%B8%88_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.7.6.zip) | 13.03 MB | `147523b76cc4` |
+| **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.3.4` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.3.4.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.3.4.zip) | 13.92 MB | `9247dd20033e` |
+| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.6.4` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.6.4.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.6.4.zip) | 43.84 MB | `7ebde44c33f4` |
+| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.4.4` | `BaseLib >= 3.4.9` | [`晦阁浮影Mod_PenumbraMod_v0.4.4.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.4.4.zip) | 32.83 MB | `c16960928a05` |
+| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.2.9` | `BaseLib >= 3.4.9` | [`伪穹真渊Mod_ApexAbyssMod_v0.2.9.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.2.9.zip) | 77.69 MB | `7151f2ae3860` |
 
 > 💡 **下载提示**：点击上表中的 `.zip` 链接进入文件页后，点击右上角 **Download raw file** 即可直接下载对应独立包；压缩包外另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -32,51 +32,70 @@
 
 ### Ⅰ · 世界奇谭与失落先古
 
-#### 1. 先古归途 · *Ancients' Return*（`TenAncientsMod` v1.3.1）
+#### 1. 先古归途 · *Ancients' Return*（`TenAncientsMod` v1.3.2）
 > *沉眠于断桥、旧窑、陈卤坛与空戏院中的十位先古，在千年后重返高塔。*
 
 会自己走路的石阶「拗脊」、百摊负行的「驮罗」、掌拓泥娃的「阿摁」、长居陈卤的「瓮姥」、折翼渡鹭「翘趾」、自拆缝线的鱼医「缝鳃」、独坐满堂的「满座」、葬纸甲虫「呷灰」、两头长虫「褶褶」与吞掉半拍的古钟「拾嗒」齐聚第二、三幕。收录 **100 件一物一核的先古遗物**（含多件可于战局中轻点触发的顶栏主动造物）、**10 篇贯通高塔纪年的时间线纪事**及面向全角色的多轮重逢对白；**免前置原生运行**，无论原版或平行章节、单人或联机皆浑然天成。
 
-#### 2. 尖塔异闻 · *Spire Apocrypha*（`SpireOdysseyMod` v2.8.4）
+#### 2. 尖塔异闻 · *Spire Apocrypha*（`SpireOdysseyMod` v2.8.5）
 > *高塔的问号格里，从来不只藏着规整的交易。*
 
 囊括 **49 则全角色通用的荒诞奇谭与隐秘寓言**，配以全套手绘水粉插画、**30 件异闻遗物**、**15 张专属卡牌与诅咒**、**3 瓶秘药**及「同梦红结」附魔。在意外垂青的恩赐、暗藏玄机的权衡与步步惊心的赌局之间，为漫长攀登添上耐人寻味的暗面世相，且完整支持多人同行时的共识表决。
 
 ### Ⅱ · 三位异途攀登者
 
-#### 3. 热工师：炉芯相变 · *The Furnacewright: Core Phase-Shift*（`RepairerMod` v2.9.5）
+#### 3. 热工师：炉芯相变 · *The Furnacewright: Core Phase-Shift*（`RepairerMod` v2.9.6）
 > *自负七层冷寂锅炉房重返高塔的匠师，胸口跳动着一枚随时可能过载的黄铜炉芯。*
 
 独创环绕能量球的**七阶黄铜压力表盘**，在「低温蓄势、均衡稳态、高温沸腾」三境之间精准控温，借**废料淬炼**与**相变热震**在厚重防御与骤然爆发间反复腾挪；全套手绘水粉卡面与立绘、完整战斗姿态动画、**6 章时间线纪事**及全先古专属对白一应俱全。
 
-#### 4. 活体标本师：血肉嵌合 · *The Living Taxidermist: Chimeric Graft*（`TaxidermistMod` v2.7.5）
+#### 4. 活体标本师：血肉嵌合 · *The Living Taxidermist: Chimeric Graft*（`TaxidermistMod` v2.7.6）
 > *提着玻璃罐与银柳叶刀行走高塔的博物怪医，万物生灵在他眼中皆可拆解与重塑。*
 
 围绕随战局扩张的**活体器官槽**展开，将**嫁接、熟化、固定、移回、失活**织成步步为营的生物炼金术，辅以**孢子菌爆**与**外科解剖**衍生出迥异流派；完整收录百余张精炼手绘卡牌、10 件职业遗物、3 瓶秘药、战斗姿态动画与 **6 章手绘纪事**。
 
-#### 5. 拓碑师：朱墨活字 · *The Epigrapher: Crimson & Ink*（`EpigrapherMod` v1.3.3）
-> *寻访残碑断碣的盲眼金石行者，不凭蛮力破敌，而以铜印朱墨落纸成帖。*
+#### 5. 拓碑师：朱墨活字 · *The Epigrapher: Crimson & Ink*（`EpigrapherMod` v1.3.4）
+> *寻访残碑断碣的金石拓碑行者，不凭蛮力破敌，而以铜印朱墨落纸成帖。*
 
 独创**三格青铜活字印盘**，以「八枚墨字」与「四枚朱印」演化万千组合韵律——**摹刻**敌势、**速拓**成章，将十二单字直拼为动态合体【拓片】一挥而就；完整配备百张水粉卡池、专属遗物药水、**6 章金石纪事**与全先古专属重逢对白。
 
 ### Ⅲ · 平行章节与隐秘终局
 
-#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.6.3）
+#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.6.4）
 > *踏入第二幕时，或许会推开另一扇尚带余温的窑门。*
 
 以金缮裂瓷、窑变火候与沉寂陶俑构筑起与原版并行的第二幕**「烬窑」**。收录 **20 场全新遭遇**、**31 位手绘动态怪物**（含 3 组精英与 3 位风格鲜明的守关首领）及 **8 则古窑金缮奇遇**，与原版图鉴及多人难度曲线浑然相融，让每一次中段攀登都多出截然不同的破局乐趣。
 
-#### 7. 晦阁浮影 · *The Penumbra*（`PenumbraMod` v0.4.3）
+#### 7. 晦阁浮影 · *The Penumbra*（`PenumbraMod` v0.4.4）
 > *荣耀看台的繁华背面，是水银侧镜廊、擒纵钟楼与天鹅绒折幕后的静谧后台。*
 
 作为与原版第三幕并行的镜面章节**「晦阁」**，收录 **18 场独立遭遇**、**24 位风格诡丽的动态手绘怪物**以及别具一格的零字状态牌【空拍】；在光影错位与节拍停顿间，赋予高塔末段截然一新的压迫感与节奏张力。
 
-#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.2.8）
+#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.2.9）
 > *第三幕的帷幕落下，攀登真的结束了吗？*
 
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-13 · 八模组全量 Bug 排查修复、联机读档加固、4B 工台重塑与双语文案精炼
+
+- **先古归途** (`TenAncientsMod` **v1.3.2**)
+  - 修复鲫鱼饼模/三节指套战外克隆与跛拍器崩溃、噬人碑加力不触发、陪葬重入与急板齿轮冲突、守夜油灯/蜷尾结回合初漏触发及盐封手印删药水漏洞；补齐拓碑师 10 位新先古专属对白注册；修复战斗外计数器残留、英文 Markdown 斜体与多处名实不符，精简长文案。
+- **尖塔异闻** (`SpireOdysseyMod` **v2.8.5**)
+  - 修复事件权重补丁丢弃本局种子导致每局事件顺序固定、浮羽网满药水栏崩溃、蛾纱误吃己方状态牌、螺壳签重复牌与污染事件选牌、动态标题历史缺失；修正 5 处续篇事件结算页虚构奖励、双颈兽栏联机与跨幕遗物防吞/存档灰显，全面清理事件选项括号条款。
+- **热工师：炉芯相变** (`RepairerMod` **v2.9.6**)
+  - 修复多彩哲学家只读集合崩溃、移除静态 FontVariation 并补齐退出资源释放、修复淬火成锋重定向失效、传火铆钉虚无抽牌被清手吞掉与寒炽双枢自噬充能；使隔热手套可正常获取、清理联机跨战状态泄漏、修复 3 瓶药水动态变量与 HUD 预测反向错误、补全英文震爆与不熄锻炉文案。
+- **活体标本师：血肉嵌合** (`TaxidermistMod` **v2.7.6**)
+  - 修复水蛭吸盘抽象能力崩溃、多彩哲学家只读集合崩溃、假死应激回合末提前失效、琥珀脂永远回 0 血及 FontVariation/静态贴图退出泄漏；修复嫁接入槽减费残留/重放增殖/活体标本化重放/交叉感染/控脑多人与培养皿暗截断，补全英文嫁接与脱耗提示、清理 18 条孤立提示键。
+- **拓碑师：朱墨活字** (`EpigrapherMod` **v1.3.4**)
+  - 修复多彩哲学家只读集合崩溃、双面神碑重放双计、心手双畅自触发、月影回廊钩子、双帖合璧跳过兰亭残卷、斩碑证道重放双倍金币、陈年松烟墨幽字无限加成与单红字速拓纯朱印漏洞；修正偷天换碑预览顺序、摹刻 10 档提示、第 5 纪元条件、角色性别与中英语法。
+- **烬窑遗火** (`CinderkilnsMod` **v0.6.4**)
+  - 修复废稿未入卡池崩溃、金缮无卡空指针与画皮匠狂喜面反向判定；校准倒泪烛二次叠甲与双支配多人护盾缩放、修复中毒绕过滴蜡/金缮双俑、图鉴异步解锁与副标题残留、视觉贴图退出释放、泣蜡新娘回合末突袭切招与双重关键词渲染，修正套瓮支配文案数值与旧名。
+- **晦阁浮影** (`PenumbraMod` **v0.4.4**)
+  - 修复朱笔审官留手格挡被立刻清零、钟摆双卫共振剥盾失效、图鉴异步解锁与副标题残留、镜系缺失受击音效、窃拍鼠同回合回传/销毁音簧、对吊双丑假倒数、6 处额外回合错乱与天象母钟多人力量膨胀；修正 4 处原版回退路径、双语术语与跨模组英文重名。
+- **伪穹真渊** (`ApexAbyssMod` **v0.2.9**)
+  - 4B 建筑师工台休息/愈合直接改为+20最大生命值并回满生命（同步按钮与顶栏文案）；修复联机切入第四幕同步、第四幕与裂隙读档恢复、秩序护壳/根脉共生中毒双重减伤、着色器路径错位、4B 工台顺序/读档/遗物初始化三连漏洞与误删原版任务牌；更名「弃稿」消重名并校正「奥斯提」「荒疫」等原版中文术语。
 
 ### 📅 2026-12-13 · 版本更新：先古归途 v1.3.1、尖塔异闻 v2.8.4、伪穹真渊 v0.2.8
 
