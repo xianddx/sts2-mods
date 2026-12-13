@@ -40,7 +40,7 @@
    - EpigrapherMod (v1.4.0) ——【拓碑师：朱墨活字】(The Epigrapher: Crimson & Ink)
      寻访残碑断碣的金石拓碑行者，凭三格青铜活字印盘以八墨四朱演化万千韵律，摹刻敌势、速拓成章，将十二单字直拼为合体【拓片】；附带百张水粉卡池、6 章金石纪事与全先古重逢对白。
 
-   - CinderkilnsMod (v0.6.4) ——【烬窑遗火】(The Cinderkilns)
+   - CinderkilnsMod (v0.7.0) ——【烬窑遗火】(The Cinderkilns)
      与原版并行的第二幕「烬窑」：金缮裂瓷与窑变火候交织出 20 场全新遭遇、31 位手绘动态怪物及 8 则古窑奇遇，无缝融入图鉴与联机曲线。
 
    - PenumbraMod (v0.4.4) ——【晦阁浮影】(The Penumbra)
