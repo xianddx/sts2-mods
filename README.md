@@ -78,7 +78,7 @@
 
 ## 📝 最近更新 (Release Notes)
 
-### 📅 2026-12-13 · 版本更新：伪穹真渊 v0.2.8
+### 📅 2026-12-13 · 版本更新：先古归途 v1.3.1、尖塔异闻 v2.8.4、伪穹真渊 v0.2.8
 
 - **先古归途** (`TenAncientsMod` **v1.3.1**)
   - 为先古主动遗物下拉气泡控制器 TenAncientsCombatActionBar 与 RelicDropdownBubble 补齐 Godot 4.5.1 C# 运行时方法桥接（GetGodotMethodList / HasGodotClassMethod / InvokeGodotClassMethod），彻底修复无源生成器编译下 _Ready / _Process / _Input / _Draw / _ExitTree 未被引擎派发导致主动遗物金光脉动、气泡框底板与描边绘制、点击空白/Esc 关闭及退树缓存释放失效的问题。
