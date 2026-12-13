@@ -20,7 +20,7 @@
 | **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.3.2` | **免前置原生** | [`先古归途Mod_TenAncientsMod_v1.3.2.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.3.2.zip) | 19.73 MB | `327ab94071a7` |
 | **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.8.5` | `BaseLib >= 3.4.9` | [`尖塔异闻Mod_SpireOdysseyMod_v2.8.5.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.8.5.zip) | 11.17 MB | `45f5ef1daf2b` |
 | **热工师：炉芯相变**<br>*The Furnacewright: Core Phase-Shift* | 原创职业角色 | `v2.9.6` | `BaseLib >= 3.4.9` | [`热工师_炉芯相变Mod_RepairerMod_v2.9.6.zip`](releases/%E7%83%AD%E5%B7%A5%E5%B8%88_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.9.6.zip) | 15.89 MB | `8a5b0b0bde84` |
-| **活体标本师：血肉嵌合**<br>*The Living Taxidermist: Chimeric Graft* | 原创职业角色 | `v2.8.0` | `BaseLib >= 3.4.9` | [`活体标本师_血肉嵌合Mod_TaxidermistMod_v2.8.0.zip`](releases/%E6%B4%BB%E4%BD%93%E6%A0%87%E6%9C%AC%E5%B8%88_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.8.0.zip) | 13.35 MB | `d5a809d024a6` |
+| **活体标本师：血肉嵌合**<br>*The Living Taxidermist: Chimeric Graft* | 原创职业角色 | `v2.8.1` | `BaseLib >= 3.4.9` | [`活体标本师_血肉嵌合Mod_TaxidermistMod_v2.8.1.zip`](releases/%E6%B4%BB%E4%BD%93%E6%A0%87%E6%9C%AC%E5%B8%88_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.8.1.zip) | 14.72 MB | `517c7b783bb4` |
 | **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.6.1` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.6.1.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.6.1.zip) | 15.16 MB | `1ea75628209f` |
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.8.0` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.8.0.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.8.0.zip) | 43.86 MB | `e6632a2fb74a` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.5.1` | `BaseLib >= 3.4.9` | [`晦阁浮影Mod_PenumbraMod_v0.5.1.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.5.1.zip) | 36.02 MB | `dabb59bb574f` |
@@ -49,7 +49,7 @@
 
 独创环绕能量球的**七阶黄铜压力表盘**，在「低温蓄势、均衡稳态、高温沸腾」三境之间精准控温，借**废料淬炼**与**相变热震**在厚重防御与骤然爆发间反复腾挪；全套手绘水粉卡面与立绘、完整战斗姿态动画、**6 章时间线纪事**及全先古专属对白一应俱全。
 
-#### 4. 活体标本师：血肉嵌合 · *The Living Taxidermist: Chimeric Graft*（`TaxidermistMod` v2.8.0）
+#### 4. 活体标本师：血肉嵌合 · *The Living Taxidermist: Chimeric Graft*（`TaxidermistMod` v2.8.1）
 > *提着玻璃罐与银柳叶刀行走高塔的博物怪医，万物生灵在他眼中皆可拆解与重塑。*
 
 围绕随战局扩张的**活体器官槽**展开，将**嫁接、熟化、固定、移回、失活**织成步步为营的生物炼金术，辅以**孢子菌爆**与**外科解剖**衍生出迥异流派；完整收录百余张精炼手绘卡牌、10 件职业遗物、3 瓶秘药、战斗姿态动画与 **6 章手绘纪事**。
@@ -80,6 +80,8 @@
 
 ### 📅 2026-12-14 · 拓碑师 v1.6.1：实装新下载 2048x2048 原生水粉墨线金石法器与四部件解剖配准母版
 
+- **活体标本师：血肉嵌合** (`TaxidermistMod` **v2.8.1**)
+  - 重做 29 层刚柔分离多骨骼 + TwoBoneIK 锁脚 + 双轨 AnimationTree + 八幕环境接地战斗动画，新增嵌合活体标本、三联培养瓶、对向外科缝合银针 3 项专属战斗法器与 15 套零重复角色特色动作（含完熟/孢爆/切片专属两段式刀爪交叉暴斩与能力牌培养舱升坛），并为商人及篝火场景补齐双层接地阴影
 - **拓碑师：朱墨活字** (`EpigrapherMod` **v1.6.1**)
   - 导入并实装最新下载的两张 2048x2048 深中灰底(#3a3842)原版水粉墨线母版：通过边界洪水填充色度反解与解剖位精准配准，实装白字乌金碑拓卷轴(25_rubbing_scroll)、瑞兽钮古石朱砂篆印(26_vermilion_seal)、胡桃木铜角发光篆字活字印块(27_bronze_type_blocks)、原生手绘浓墨夹朱砂飞白枯笔锋(ink_slash_mask)，以及去背带悬空胡桃木活字背匣(03_type_box_back)、多层褶皱破损滚边后袍摆(05_robe_skirt_back)、保留完整左手的三格青朱亮印青铜护腕嫁接层(24b_forearm_cast_l)与保留额带胡须的三点仿射受击咬牙表情层(21b_head_hurt)。
 

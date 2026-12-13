@@ -34,14 +34,14 @@
       "sha256": "8a5b0b0bde84f66c2555160f4852a2c9214ec65c7a21fe90ecf58d0483761489"
     },
     "TaxidermistMod": {
-      "version": "2.8.0",
+      "version": "2.8.1",
       "name_zh": "活体标本师：血肉嵌合",
       "name_en": "The Living Taxidermist: Chimeric Graft",
       "zip_prefix": "活体标本师_血肉嵌合Mod_TaxidermistMod",
       "requires_baselib": true,
-      "zip_file": "活体标本师_血肉嵌合Mod_TaxidermistMod_v2.8.0.zip",
-      "size_bytes": 13996889,
-      "sha256": "d5a809d024a61b25e00cd387f7e3fa670f13f61e5ae5c5b901ba159465bf77a1"
+      "zip_file": "活体标本师_血肉嵌合Mod_TaxidermistMod_v2.8.1.zip",
+      "size_bytes": 15435569,
+      "sha256": "517c7b783bb4880414f888a1a106e1dbde321573597ed151398c3be2e881e893"
     },
     "EpigrapherMod": {
       "version": "1.6.1",

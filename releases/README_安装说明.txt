@@ -34,7 +34,7 @@
    - RepairerMod (v2.9.6) ——【热工师：炉芯相变】(The Furnacewright: Core Phase-Shift)
      自负七层锅炉房重返高塔的匠师，围绕七阶黄铜炉芯压力表盘展开低温、均衡与高温三境相变，借废料淬炼与相变热震掌控攻守节奏；附带完整战斗姿态、6 章手绘纪事与全先古专属对白。
 
-   - TaxidermistMod (v2.8.0) ——【活体标本师：血肉嵌合】(The Living Taxidermist: Chimeric Graft)
+   - TaxidermistMod (v2.8.1) ——【活体标本师：血肉嵌合】(The Living Taxidermist: Chimeric Graft)
      行走高塔的博物怪医，以可扩展的活体器官槽为核心，将嫁接、熟化、固定、移回与失活织成多变生物炼金术，辅以孢子菌爆与外科解剖构筑流派；附带百余张手绘卡牌、完整战斗姿态与 6 章纪事。
 
    - EpigrapherMod (v1.6.1) ——【拓碑师：朱墨活字】(The Epigrapher: Crimson & Ink)
