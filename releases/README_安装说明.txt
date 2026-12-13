@@ -37,7 +37,7 @@
    - TaxidermistMod (v2.8.0) ——【活体标本师：血肉嵌合】(The Living Taxidermist: Chimeric Graft)
      行走高塔的博物怪医，以可扩展的活体器官槽为核心，将嫁接、熟化、固定、移回与失活织成多变生物炼金术，辅以孢子菌爆与外科解剖构筑流派；附带百余张手绘卡牌、完整战斗姿态与 6 章纪事。
 
-   - EpigrapherMod (v1.5.0) ——【拓碑师：朱墨活字】(The Epigrapher: Crimson & Ink)
+   - EpigrapherMod (v1.5.1) ——【拓碑师：朱墨活字】(The Epigrapher: Crimson & Ink)
      寻访残碑断碣的金石拓碑行者，凭三格青铜活字印盘以八墨四朱演化万千韵律，摹刻敌势、速拓成章，将十二单字直拼为合体【拓片】；附带百张水粉卡池、6 章金石纪事与全先古重逢对白。
 
    - CinderkilnsMod (v0.8.0) ——【烬窑遗火】(The Cinderkilns)

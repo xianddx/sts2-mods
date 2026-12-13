@@ -2,6 +2,11 @@
 
 本文件完整记录八款独立资料片模组历次发布与版本更新内容，由发布管线自动维护并与首页 `README.md` 同步。
 
+### 📅 2026-12-14 · 拓碑师 v1.5.1：修复 CharacterCanvasGroup 内 24 层 Polygon2D 骨架相对路径并强化呼吸屈膝、+112px 跨步劈笔与接地闭塞
+
+- **拓碑师：朱墨活字** (`EpigrapherMod` **v1.5.1**)
+  - 修复 CharacterCanvasGroup 容器内全部 27 个 Polygon2D 部件指向 BodySkeleton 的相对路径层级偏差（../BodySkeleton -> ../../BodySkeleton）导致骨骼形变未生效的问题；修复 cast 笔尖关键帧数组对齐与 AnimationTree 离散粒子模式告警；改用局部顶点高度计算靴底接地 AO 并全面强化呼吸屈膝、风动飘带、+112px/+96px 交替跨步劈笔与震屏反馈。
+
 ### 📅 2026-12-14 · 拓碑师 v1.5.0：24层刚柔分离多骨骼 + TwoBoneIK锁脚 + AnimationTree双轨混叠与八幕接地着色器实装
 
 - **拓碑师：朱墨活字** (`EpigrapherMod` **v1.5.0**)
