@@ -44,14 +44,14 @@
       "sha256": "d5a809d024a61b25e00cd387f7e3fa670f13f61e5ae5c5b901ba159465bf77a1"
     },
     "EpigrapherMod": {
-      "version": "1.6.0",
+      "version": "1.6.1",
       "name_zh": "拓碑师：朱墨活字",
       "name_en": "The Epigrapher: Crimson & Ink",
       "zip_prefix": "拓碑师_朱墨活字Mod_EpigrapherMod",
       "requires_baselib": true,
-      "zip_file": "拓碑师_朱墨活字Mod_EpigrapherMod_v1.6.0.zip",
-      "size_bytes": 15739837,
-      "sha256": "2cec6d2e0c48aac2ad3295e3e124f9fa2d9cb6a2550af5199f9b195e07a58fa7"
+      "zip_file": "拓碑师_朱墨活字Mod_EpigrapherMod_v1.6.1.zip",
+      "size_bytes": 15894722,
+      "sha256": "1ea75628209fae11f15eb4ca1161cbc5fd86f9d30fc4d4b9f78c71089291331d"
     },
     "CinderkilnsMod": {
       "version": "0.8.0",
