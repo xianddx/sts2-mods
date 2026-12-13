@@ -4,6 +4,8 @@
 
 ### 📅 2026-12-13 · 版本更新：伪穹真渊 v0.2.8
 
+- **先古归途** (`TenAncientsMod` **v1.3.1**)
+  - 为先古主动遗物下拉气泡控制器 TenAncientsCombatActionBar 与 RelicDropdownBubble 补齐 Godot 4.5.1 C# 运行时方法桥接（GetGodotMethodList / HasGodotClassMethod / InvokeGodotClassMethod），彻底修复无源生成器编译下 _Ready / _Process / _Input / _Draw / _ExitTree 未被引擎派发导致主动遗物金光脉动、气泡框底板与描边绘制、点击空白/Esc 关闭及退树缓存释放失效的问题。
 - **尖塔异闻** (`SpireOdysseyMod` **v2.8.4**)
   - 同步两项多人联机事件确定性修复：OdysseyEventWeightPatch 先按事件 ID 排序再生成本地哈希种子，确保联机与重建地图时奇遇加权排序完全幂等；UnanimousSharedEventPatch 新增分歧回退防重表与广播后异常兜底，防止延迟网络重发导致全票共识事件回退选项被重复广播或执行。
 - **伪穹真渊** (`ApexAbyssMod` **v0.2.8**)

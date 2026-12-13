@@ -8,7 +8,7 @@
 
 | 模组名称 | 类型 | 当前版本 | 前置依赖 | 独立包直链下载 | 体积 | SHA-256 (前12位) |
 | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
-| **先古归途**<br>*Ancients' Return* | 先古之民扩展 | `v1.3.0` | **免前置原生** | [`先古归途Mod_TenAncientsMod_v1.3.0.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.3.0.zip) | 19.73 MB | `4eef29348bf2` |
+| **先古归途**<br>*Ancients' Return* | 先古之民扩展 | `v1.3.1` | **免前置原生** | [`先古归途Mod_TenAncientsMod_v1.3.1.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.3.1.zip) | 19.73 MB | `4b9d4bb53c8d` |
 | **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.8.4` | `BaseLib >= 3.4.9` | [`尖塔异闻Mod_SpireOdysseyMod_v2.8.4.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.8.4.zip) | 11.17 MB | `7ec4e6af5d1c` |
 | **热工师：炉芯相变**<br>*The Furnacewright: Core Phase-Shift* | 原创职业角色 | `v2.9.5` | `BaseLib >= 3.4.9` | [`热工师_炉芯相变Mod_RepairerMod_v2.9.5.zip`](releases/%E7%83%AD%E5%B7%A5%E5%B8%88_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.9.5.zip) | 15.89 MB | `99fa15fb4f06` |
 | **活体标本师：血肉嵌合**<br>*The Living Taxidermist: Chimeric Graft* | 原创职业角色 | `v2.7.5` | `BaseLib >= 3.4.9` | [`活体标本师_血肉嵌合Mod_TaxidermistMod_v2.7.5.zip`](releases/%E6%B4%BB%E4%BD%93%E6%A0%87%E6%9C%AC%E5%B8%88_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.7.5.zip) | 13.02 MB | `4956916f6c35` |
@@ -23,6 +23,8 @@
 
 ### 📅 2026-12-13 · 版本更新：伪穹真渊 v0.2.8
 
+- **先古归途** (`TenAncientsMod` **v1.3.1**)
+  - 为先古主动遗物下拉气泡控制器 TenAncientsCombatActionBar 与 RelicDropdownBubble 补齐 Godot 4.5.1 C# 运行时方法桥接（GetGodotMethodList / HasGodotClassMethod / InvokeGodotClassMethod），彻底修复无源生成器编译下 _Ready / _Process / _Input / _Draw / _ExitTree 未被引擎派发导致主动遗物金光脉动、气泡框底板与描边绘制、点击空白/Esc 关闭及退树缓存释放失效的问题。
 - **尖塔异闻** (`SpireOdysseyMod` **v2.8.4**)
   - 同步两项多人联机事件确定性修复：OdysseyEventWeightPatch 先按事件 ID 排序再生成本地哈希种子，确保联机与重建地图时奇遇加权排序完全幂等；UnanimousSharedEventPatch 新增分歧回退防重表与广播后异常兜底，防止延迟网络重发导致全票共识事件回退选项被重复广播或执行。
 - **伪穹真渊** (`ApexAbyssMod` **v0.2.8**)
@@ -72,7 +74,7 @@
 
 ## 🏛️ 八款独立资料片内容总览
 
-1. **先古归途 (*Ancients' Return* · `TenAncientsMod` v1.3.0)**：第二、三幕先古之民大型资料片扩展（**零 BaseLib 纯原生架构**）。新增拗脊、驮罗、阿摁、瓮姥、翘趾、缝鳃、满座、呷灰、褶褶、拾嗒共 **10 位原创先古之民**、**100 件先古遗物**、2 张衍生先古卡牌、1 种陪葬附魔、10 篇时间线纪元残页，以及与全部原版和模组角色的三阶多轮重逢对话（支持原版与平行章节联机确定性刷新）。
+1. **先古归途 (*Ancients' Return* · `TenAncientsMod` v1.3.1)**：第二、三幕先古之民大型资料片扩展（**零 BaseLib 纯原生架构**）。新增拗脊、驮罗、阿摁、瓮姥、翘趾、缝鳃、满座、呷灰、褶褶、拾嗒共 **10 位原创先古之民**、**100 件先古遗物**、2 张衍生先古卡牌、1 种陪葬附魔、10 篇时间线纪元残页，以及与全部原版和模组角色的三阶多轮重逢对话（支持原版与平行章节联机确定性刷新）。
 2. **尖塔异闻 (*Spire Apocrypha* · `SpireOdysseyMod` v2.8.4)**：全角色通用 **49 个奇遇事件资料片扩展**。包含同梦红结原生附魔、15 张奇遇专属卡牌与诅咒、30 件事件遗物、3 瓶奇遇药水与全套原版 2D 粉笔水彩事件插画；实装“12 项偏正面恩赐 / 26 项中性取舍 / 11 项偏负面高塔险境”三阶极性梯度与 8 项高额随机浮动诅咒重奖。
 3. **热工师：炉芯相变 (*The Furnacewright: Core Phase-Shift* · `RepairerMod` v2.9.5)**：原创角色 **【热工师】** 独立资料片。围绕 `0–6` 七格炉芯温控 HUD、冷/均衡/热三栏相变、**废料区 (Scrap Zone)** 与 **热震 / 相变震爆** 构建；含全套原版风格 2D 粉笔水彩卡面与立绘、五姿态战斗动画、二层帝王蟹双向转身适配、6 章时间线纪事剧情及全先古专属对话。
 4. **活体标本师：血肉嵌合 (*The Living Taxidermist: Chimeric Graft* · `TaxidermistMod` v2.7.5)**：原创角色 **【活体标本师】** 独立资料片。围绕双腔 **器官槽 (Organ Slots)**、**嫁接 / 脱落 / 固定 / 移回 / 失活**、**脉动 (Pulse)**、**孢子** 与 **外科解剖 (Dissect)** 构建；收录 104 张卡牌、10 件职业遗物、3 瓶专属药水、25 个能力、五姿态战斗动画与 6 章时间线纪事。
