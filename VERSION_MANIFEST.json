@@ -11,7 +11,7 @@
       "requires_baselib": false,
       "zip_file": "先古归途Mod_TenAncientsMod_v1.3.2.zip",
       "size_bytes": 20692590,
-      "sha256": "30c2d4be62588e3561cfb336c76e19c98b440afd12c92764c27c40ce32b79b5a"
+      "sha256": "0bdd00df70d44dc875254049394ca763cbf21db29de15ed173889e5b75276d89"
     },
     "SpireOdysseyMod": {
       "version": "2.8.5",
@@ -21,7 +21,7 @@
       "requires_baselib": true,
       "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.8.5.zip",
       "size_bytes": 11711481,
-      "sha256": "77dc5664092073ee40216e06987d9de4522f68b6ade0101d6000219140f8c1b7"
+      "sha256": "4109038c83c11e61a06c3a3b53c408ac3b700f28185a3ffba2ce83e8fae92d62"
     },
     "RepairerMod": {
       "version": "2.9.6",
@@ -31,27 +31,27 @@
       "requires_baselib": true,
       "zip_file": "热工师_炉芯相变Mod_RepairerMod_v2.9.6.zip",
       "size_bytes": 16664570,
-      "sha256": "8b71ed3a8c9ae05e5cb270988df95fdae05cd913417970193f2f4b32bbfb9411"
+      "sha256": "36cc453a19a6f5e1813a60d76fdefc3f6b721793bceab0c42aa44821e7b87a5e"
     },
     "TaxidermistMod": {
-      "version": "2.7.6",
+      "version": "2.8.0",
       "name_zh": "活体标本师：血肉嵌合",
       "name_en": "The Living Taxidermist: Chimeric Graft",
       "zip_prefix": "活体标本师_血肉嵌合Mod_TaxidermistMod",
       "requires_baselib": true,
-      "zip_file": "活体标本师_血肉嵌合Mod_TaxidermistMod_v2.7.6.zip",
-      "size_bytes": 13658490,
-      "sha256": "147523b76cc462f5aa534e57982968de8dc04f7828eb75fa2f0ce975020528eb"
+      "zip_file": "活体标本师_血肉嵌合Mod_TaxidermistMod_v2.8.0.zip",
+      "size_bytes": 13996889,
+      "sha256": "7faf8f7b7adb2252c1371a79c16a9b712ebd5da487b55b9d768e34357177ee5e"
     },
     "EpigrapherMod": {
-      "version": "1.3.4",
+      "version": "1.4.0",
       "name_zh": "拓碑师：朱墨活字",
       "name_en": "The Epigrapher: Crimson & Ink",
       "zip_prefix": "拓碑师_朱墨活字Mod_EpigrapherMod",
       "requires_baselib": true,
-      "zip_file": "拓碑师_朱墨活字Mod_EpigrapherMod_v1.3.4.zip",
-      "size_bytes": 14592336,
-      "sha256": "9247dd20033edec28e83726025ed1b01081ed784a9c78db50cb2663cb3912cb2"
+      "zip_file": "拓碑师_朱墨活字Mod_EpigrapherMod_v1.4.0.zip",
+      "size_bytes": 14528865,
+      "sha256": "cd09e61a668f34e44e25254f64940b7298394c115f823eca197f62eefb006aae"
     },
     "CinderkilnsMod": {
       "version": "0.6.4",
@@ -61,7 +61,7 @@
       "requires_baselib": true,
       "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.6.4.zip",
       "size_bytes": 45967441,
-      "sha256": "7ebde44c33f453ad9e2ac7974e89c953ed71f20f8f9b43d6d53a3990339c3403"
+      "sha256": "41d9eabd3cd7a31317972dee69710418e45ecbd9e2560f4d3027ca2322761cba"
     },
     "PenumbraMod": {
       "version": "0.4.4",
@@ -71,7 +71,7 @@
       "requires_baselib": true,
       "zip_file": "晦阁浮影Mod_PenumbraMod_v0.4.4.zip",
       "size_bytes": 34425776,
-      "sha256": "c16960928a0594849e7250e5b70959ebf9aaed7be5894e44a8a4345359d61d10"
+      "sha256": "7be05c9661f8b754f8ef58e8e38e259b2142ab0775c3fec030bc2f0aaa206f32"
     },
     "ApexAbyssMod": {
       "version": "0.2.9",
@@ -81,7 +81,7 @@
       "requires_baselib": true,
       "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.2.9.zip",
       "size_bytes": 81458920,
-      "sha256": "7151f2ae38609c235361e25ce03163b532cf0629ce78aca43009ea17467644cd"
+      "sha256": "fb95e1c69afae2a250953f3b331c7cc005b11d17e231a010141acbe1012bd367"
     }
   }
 }
