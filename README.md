@@ -9,7 +9,7 @@
 | 模组名称 | 类型 | 当前版本 | 前置依赖 | 独立包直链下载 | 体积 | SHA-256 (前12位) |
 | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 | **先古归途**<br>*Ancients' Return* | 先古之民扩展 | `v1.3.0` | **免前置原生** | [`先古归途Mod_TenAncientsMod_v1.3.0.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.3.0.zip) | 19.73 MB | `4eef29348bf2` |
-| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.8.3` | `BaseLib >= 3.4.9` | [`尖塔异闻Mod_SpireOdysseyMod_v2.8.3.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.8.3.zip) | 11.16 MB | `ff6ef1e1ac41` |
+| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.8.4` | `BaseLib >= 3.4.9` | [`尖塔异闻Mod_SpireOdysseyMod_v2.8.4.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.8.4.zip) | 11.17 MB | `7ec4e6af5d1c` |
 | **热工师：炉芯相变**<br>*The Furnacewright: Core Phase-Shift* | 原创职业角色 | `v2.9.5` | `BaseLib >= 3.4.9` | [`热工师_炉芯相变Mod_RepairerMod_v2.9.5.zip`](releases/%E7%83%AD%E5%B7%A5%E5%B8%88_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.9.5.zip) | 15.89 MB | `99fa15fb4f06` |
 | **活体标本师：血肉嵌合**<br>*The Living Taxidermist: Chimeric Graft* | 原创职业角色 | `v2.7.5` | `BaseLib >= 3.4.9` | [`活体标本师_血肉嵌合Mod_TaxidermistMod_v2.7.5.zip`](releases/%E6%B4%BB%E4%BD%93%E6%A0%87%E6%9C%AC%E5%B8%88_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.7.5.zip) | 13.02 MB | `4956916f6c35` |
 | **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.3.3` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.3.3.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.3.3.zip) | 13.91 MB | `b0bb034f4a06` |
@@ -23,10 +23,12 @@
 
 ### 📅 2026-12-13 · 版本更新：伪穹真渊 v0.2.8
 
+- **尖塔异闻** (`SpireOdysseyMod` **v2.8.4**)
+  - 同步两项多人联机事件确定性修复：OdysseyEventWeightPatch 先按事件 ID 排序再生成本地哈希种子，确保联机与重建地图时奇遇加权排序完全幂等；UnanimousSharedEventPatch 新增分歧回退防重表与广播后异常兜底，防止延迟网络重发导致全票共识事件回退选项被重复广播或执行。
 - **伪穹真渊** (`ApexAbyssMod` **v0.2.8**)
   - 重做4B真结局【枯疫之母·涅奥】三管血条对标原版【实验体】倒下复活机制：击杀第1/2阶段立即归零倒下并取消本回合攻击意图，敌方回合复活切形并给予专属逆向赐福负面buff，下一回合起再开始攻击；新增Godot 4.5.1 C#运行时方法桥接基类(ApexAbyssControl/ApexAbyssDrawControl/ApexAbyssNode2D)根治通关插画、入场弹窗与星盘转场无法响应点击及矢量图层不绘制问题，通关6分镜画卷升级为全屏满铺与纯_Process状态机；同步修复NGameOverScreen通关横幅/自动计分短路、缝合先驱倒地仍攻击、深海鲸影休眠期被多段秒杀、审稿官人工制品吞掉临时力量回退、千回幻影偶数回合计数偏移、NDevConsole隐藏检测失效及4B环境音/Boss音乐FMOD路径缺失。
 
-### 📅 2026-12-13 · 版本更新：烬窑遗火 v0.6.3、晦阁浮影 v0.4.3、伪穹真渊 v0.2.7
+### 📅 2026-12-13 · 版本更新：先古归途 v1.3.0、烬窑遗火 v0.6.3、晦阁浮影 v0.4.3、伪穹真渊 v0.2.7
 
 - **先古归途** (`TenAncientsMod` **v1.3.0**)
   - 重做9件遗物（白鳞夹板、逆游鱼、破音铜锣、纸糊弯刀、空包厢、两色票根、漆棺钉、素纸寿衣、报晓鸟）并将彩绸短枪改为每回合首张攻击后获1费；对照原版打磨23件遗物数值与限制
@@ -71,7 +73,7 @@
 ## 🏛️ 八款独立资料片内容总览
 
 1. **先古归途 (*Ancients' Return* · `TenAncientsMod` v1.3.0)**：第二、三幕先古之民大型资料片扩展（**零 BaseLib 纯原生架构**）。新增拗脊、驮罗、阿摁、瓮姥、翘趾、缝鳃、满座、呷灰、褶褶、拾嗒共 **10 位原创先古之民**、**100 件先古遗物**、2 张衍生先古卡牌、1 种陪葬附魔、10 篇时间线纪元残页，以及与全部原版和模组角色的三阶多轮重逢对话（支持原版与平行章节联机确定性刷新）。
-2. **尖塔异闻 (*Spire Apocrypha* · `SpireOdysseyMod` v2.8.3)**：全角色通用 **49 个奇遇事件资料片扩展**。包含同梦红结原生附魔、15 张奇遇专属卡牌与诅咒、30 件事件遗物、3 瓶奇遇药水与全套原版 2D 粉笔水彩事件插画；实装“12 项偏正面恩赐 / 26 项中性取舍 / 11 项偏负面高塔险境”三阶极性梯度与 8 项高额随机浮动诅咒重奖。
+2. **尖塔异闻 (*Spire Apocrypha* · `SpireOdysseyMod` v2.8.4)**：全角色通用 **49 个奇遇事件资料片扩展**。包含同梦红结原生附魔、15 张奇遇专属卡牌与诅咒、30 件事件遗物、3 瓶奇遇药水与全套原版 2D 粉笔水彩事件插画；实装“12 项偏正面恩赐 / 26 项中性取舍 / 11 项偏负面高塔险境”三阶极性梯度与 8 项高额随机浮动诅咒重奖。
 3. **热工师：炉芯相变 (*The Furnacewright: Core Phase-Shift* · `RepairerMod` v2.9.5)**：原创角色 **【热工师】** 独立资料片。围绕 `0–6` 七格炉芯温控 HUD、冷/均衡/热三栏相变、**废料区 (Scrap Zone)** 与 **热震 / 相变震爆** 构建；含全套原版风格 2D 粉笔水彩卡面与立绘、五姿态战斗动画、二层帝王蟹双向转身适配、6 章时间线纪事剧情及全先古专属对话。
 4. **活体标本师：血肉嵌合 (*The Living Taxidermist: Chimeric Graft* · `TaxidermistMod` v2.7.5)**：原创角色 **【活体标本师】** 独立资料片。围绕双腔 **器官槽 (Organ Slots)**、**嫁接 / 脱落 / 固定 / 移回 / 失活**、**脉动 (Pulse)**、**孢子** 与 **外科解剖 (Dissect)** 构建；收录 104 张卡牌、10 件职业遗物、3 瓶专属药水、25 个能力、五姿态战斗动画与 6 章时间线纪事。
 5. **拓碑师：朱墨活字 (*The Epigrapher: Crimson & Ink* · `EpigrapherMod` v1.3.3)**：原创角色 **【拓碑师】** 独立资料片。围绕 **三格青铜活字印盘**、8 枚墨字与 4 枚朱印的 **十二单字直拼成帖**、**摹刻 / 速拓 / 笔力** 构建；收录 100+1 张卡牌、10 件职业遗物、3 瓶专属药水、19 个能力、6 章时间线纪事与全 19 位先古专属对话。

@@ -14,14 +14,14 @@
       "sha256": "4eef29348bf28813a37cbf67eb4f05b60b6a5ddd15ca37c15eb7cf19a3e02d2b"
     },
     "SpireOdysseyMod": {
-      "version": "2.8.3",
+      "version": "2.8.4",
       "name_zh": "尖塔异闻",
       "name_en": "Spire Apocrypha",
       "zip_prefix": "尖塔异闻Mod_SpireOdysseyMod",
       "requires_baselib": true,
-      "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.8.3.zip",
-      "size_bytes": 11706770,
-      "sha256": "ff6ef1e1ac419935660cbad2a4b64195797c3f57a8ea434650e2e9a521a34ca1"
+      "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.8.4.zip",
+      "size_bytes": 11708292,
+      "sha256": "7ec4e6af5d1cb36088c82913ed06d8eb35ba3a1049437bea3f18fe234b4ce489"
     },
     "RepairerMod": {
       "version": "2.9.5",
