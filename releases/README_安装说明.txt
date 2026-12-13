@@ -1,13 +1,16 @@
-【杀戮尖塔 2 (Slay the Spire 2) 八款独立资料片模组安装说明】
+【《杀戮尖塔 2 · 高塔重开纪》八款独立资料片模组安装说明】
 
-1. 前置依赖：
-   - 《先古归途》(TenAncientsMod) 为零依赖原生模组，可单独运行。
-   - 《尖塔异闻》(SpireOdysseyMod)、《热工师：炉芯相变》(RepairerMod)、《活体标本师：血肉嵌合》(TaxidermistMod)、《拓碑师：朱墨活字》(EpigrapherMod)、《烬窑遗火》(CinderkilnsMod)、《晦阁浮影》(PenumbraMod)、《伪穹真渊》(ApexAbyssMod) 请在 Steam 创意工坊订阅并启用 BaseLib（v3.4.9 或更高版本）。
-   （Windows / macOS / Linux 通用，各独立包内 .dll 与 .pck 跨平台兼容）
+塔门再度洞开之时，失落的先古、隐秘的异闻、三位异途攀登者与被尘封的平行终局也随之苏醒。
+本系列八款模组彼此独立、自由拆装，全套沿袭原版 2D 水粉厚涂美学，并完整支持单人与多人联机游玩。
 
-2. 安装方式：
-   将所需独立模组压缩包内的模组文件夹（TenAncientsMod / SpireOdysseyMod / RepairerMod / TaxidermistMod / EpigrapherMod / CinderkilnsMod / PenumbraMod / ApexAbyssMod）
-   完整解压到《杀戮尖塔 2》游戏目录下的 mods 文件夹中：
+1. 前置依赖
+   - 《先古归途》(TenAncientsMod) 为零依赖原生模组，解压即可直接运行。
+   - 其余七款模组请先在 Steam 创意工坊订阅并启用 BaseLib（v3.4.9 或更高兼容版本）。
+   （全系列 .dll 与 .pck 跨平台通用，支持 Windows / macOS / Linux / Steam Deck）
+
+2. 安装与无损升级方式
+   将所需独立压缩包内的模组文件夹（如 TenAncientsMod / RepairerMod / ApexAbyssMod 等）
+   完整解压至《杀戮尖塔 2》游戏目录下的 mods 文件夹即可：
 
    - Windows (Steam)：
      Steam\steamapps\common\Slay the Spire 2\mods\
@@ -18,22 +21,30 @@
    - Linux / Steam Deck (Steam)：
      ~/.local/share/Steam/steamapps/common/Slay the Spire 2/mods/
 
-   ※ 覆盖更新提示：由于八款模组的底层 ID 保持不变，直接用新版文件夹完整覆盖旧文件夹即可无缝继承解锁进度与存档。
+   ※ 覆盖升级提示：八款模组底层 ID 恒定不变，日后更新直接解压覆盖同名文件夹即可无缝保留时间线、图鉴与存档进度。
 
-3. 八款独立资料片模组清单：
-   - TenAncientsMod (v1.3.1) ——【先古归途】(Ancients' Return)：
-     第二、三幕先古之民大型扩展（新增拗脊、驮罗、阿摁、瓮姥、翘趾、缝鳃、满座、呷灰、褶褶、拾嗒 10 位先古之民、100 件先古遗物、2 张衍生先古牌、1 种陪葬附魔、10 篇时间线纪元与全角色三阶重逢对话）
-   - SpireOdysseyMod (v2.8.4) ——【尖塔异闻】(Spire Apocrypha)：
-     全角色通用 49 个跨幕与分幕奇遇事件扩展（含同梦红结附魔、15 张奇遇专属卡牌与诅咒、30 件事件遗物与 3 瓶奇遇药水；全篇重修奇诡寓言文学叙事，对标原版实装 8 项高额随机浮动诅咒赌局及正负事件三阶极性梯度）
-   - RepairerMod (v2.9.5) ——【热工师：炉芯相变】(The Furnacewright: Core Phase-Shift)：
-     原创角色【热工师】（七格炉芯温控 / 冷衡热三栏 / 废料区 / 相变震爆；含原版 2D 水粉墨线视觉重构、全套五姿态原版节奏战斗动画与二层帝王蟹转身系统、6 章时间线纪事与全先古之民专属对话）
-   - TaxidermistMod (v2.7.5) ——【活体标本师：血肉嵌合】(The Living Taxidermist: Chimeric Graft)：
-     原创角色【活体标本师】（双格器官槽 / 嫁接与脱落 / 固定与移回 / 失活 / 外科解剖；含全 104 张卡牌、10 件遗物、3 瓶药水、25 个能力、原版 2D 水粉墨线视觉重构、五姿态战斗动画与 6 章时间线纪事）
-   - EpigrapherMod (v1.3.3) ——【拓碑师：朱墨活字】(The Epigrapher: Crimson & Ink)：
-     原创角色【拓碑师】（三格青铜活字印盘 / 十二单字直拼成帖 / 摹刻与速拓 / 笔力；含 100+1 张卡牌、10 件遗物、3 瓶药水、19 个能力、6 章时间线纪事与全 19 位先古专属对话）
-   - CinderkilnsMod (v0.6.3) ——【烬窑遗火】(The Cinderkilns)：
-     第二幕平行变体章节扩展（完整 20 场遭遇、31 只 16 轨动画怪物、8 个古窑金缮事件与图鉴集成）
-   - PenumbraMod (v0.4.3) ——【晦阁浮影】(The Penumbra)：
-     第三幕平行变体章节扩展（对标原版荣耀完整 18 场遭遇、24 具 5 骨骼 16 轨动画怪物、唯一零字状态牌【空拍】与图鉴集成）
-   - ApexAbyssMod (v0.2.8) ——【伪穹真渊】(False Apex, True Abyss)：
-     第四幕真伪双终局章节扩展（4A 穹顶原初工坊伪终局与 4B 塔底放逐深根真终局、活体任务牌【沉海错种 -> 原初错种·真】、原版建筑师与 8 先古想象之兽、枯疫之母涅奥三阶段破壳换装立绘、9 项逆向赐福诅咒与多人联机全倍率校准）
+3. 八部独立资料片一览
+
+   - TenAncientsMod (v1.3.1) ——【先古归途】(Ancients' Return)
+     十位隐于断桥、旧窑、陈卤与空戏院的失落先古重返高塔，带来 100 件一物一核的先古遗物（含战局主动造物）、10 篇贯通五纪的时间线纪事与全角色多轮重逢对白。免前置原生运行。
+
+   - SpireOdysseyMod (v2.8.4) ——【尖塔异闻】(Spire Apocrypha)
+     49 则全角色通用的荒诞奇谭与隐秘寓言，配以全套手绘水粉插画、30 件异闻遗物、15 张专属卡牌与诅咒、3 瓶秘药及「同梦红结」附魔，完整支持多人联机共识表决。
+
+   - RepairerMod (v2.9.5) ——【热工师：炉芯相变】(The Furnacewright: Core Phase-Shift)
+     自负七层锅炉房重返高塔的匠师，围绕七阶黄铜炉芯压力表盘展开低温、均衡与高温三境相变，借废料淬炼与相变热震掌控攻守节奏；附带完整战斗姿态、6 章手绘纪事与全先古专属对白。
+
+   - TaxidermistMod (v2.7.5) ——【活体标本师：血肉嵌合】(The Living Taxidermist: Chimeric Graft)
+     行走高塔的博物怪医，以可扩展的活体器官槽为核心，将嫁接、熟化、固定、移回与失活织成多变生物炼金术，辅以孢子菌爆与外科解剖构筑流派；附带百余张手绘卡牌、完整战斗姿态与 6 章纪事。
+
+   - EpigrapherMod (v1.3.3) ——【拓碑师：朱墨活字】(The Epigrapher: Crimson & Ink)
+     寻访残碑断碣的盲眼金石行者，凭三格青铜活字印盘以八墨四朱演化万千韵律，摹刻敌势、速拓成章，将十二单字直拼为合体【拓片】；附带百张水粉卡池、6 章金石纪事与全先古重逢对白。
+
+   - CinderkilnsMod (v0.6.3) ——【烬窑遗火】(The Cinderkilns)
+     与原版并行的第二幕「烬窑」：金缮裂瓷与窑变火候交织出 20 场全新遭遇、31 位手绘动态怪物及 8 则古窑奇遇，无缝融入图鉴与联机曲线。
+
+   - PenumbraMod (v0.4.3) ——【晦阁浮影】(The Penumbra)
+     荣耀看台背面的平行第三幕「晦阁」：穿行于水银侧镜廊、擒纵钟楼与折幕后台，迎战 18 场独立遭遇、24 位诡丽手绘怪物与零字状态牌【空拍】。
+
+   - ApexAbyssMod (v0.2.8) ——【伪穹真渊】(False Apex, True Abyss)
+     高塔之外的双线第四幕终局：借三道隐秘烙印与活体任务牌在云端「穹顶」与深海「塔底」之间抉择命运，通关更可逐格点亮全 9 位角色共 18 幅全屏 6 分镜手绘结局画卷。
