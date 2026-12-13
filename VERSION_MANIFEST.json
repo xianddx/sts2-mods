@@ -11,7 +11,7 @@
       "requires_baselib": false,
       "zip_file": "先古归途Mod_TenAncientsMod_v1.3.2.zip",
       "size_bytes": 20692590,
-      "sha256": "0bdd00df70d44dc875254049394ca763cbf21db29de15ed173889e5b75276d89"
+      "sha256": "327ab94071a7a4da23ba54078535fcfa7593bf2a9fb2349374944167733123c4"
     },
     "SpireOdysseyMod": {
       "version": "2.8.5",
@@ -21,7 +21,7 @@
       "requires_baselib": true,
       "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.8.5.zip",
       "size_bytes": 11711481,
-      "sha256": "4109038c83c11e61a06c3a3b53c408ac3b700f28185a3ffba2ce83e8fae92d62"
+      "sha256": "45f5ef1daf2b4b0f4925a215dc7902066d2addb367740b2feacfbd59d3c81175"
     },
     "RepairerMod": {
       "version": "2.9.6",
@@ -31,7 +31,7 @@
       "requires_baselib": true,
       "zip_file": "热工师_炉芯相变Mod_RepairerMod_v2.9.6.zip",
       "size_bytes": 16664570,
-      "sha256": "36cc453a19a6f5e1813a60d76fdefc3f6b721793bceab0c42aa44821e7b87a5e"
+      "sha256": "8a5b0b0bde84f66c2555160f4852a2c9214ec65c7a21fe90ecf58d0483761489"
     },
     "TaxidermistMod": {
       "version": "2.8.0",
@@ -41,7 +41,7 @@
       "requires_baselib": true,
       "zip_file": "活体标本师_血肉嵌合Mod_TaxidermistMod_v2.8.0.zip",
       "size_bytes": 13996889,
-      "sha256": "7faf8f7b7adb2252c1371a79c16a9b712ebd5da487b55b9d768e34357177ee5e"
+      "sha256": "d5a809d024a61b25e00cd387f7e3fa670f13f61e5ae5c5b901ba159465bf77a1"
     },
     "EpigrapherMod": {
       "version": "1.4.0",
@@ -51,7 +51,7 @@
       "requires_baselib": true,
       "zip_file": "拓碑师_朱墨活字Mod_EpigrapherMod_v1.4.0.zip",
       "size_bytes": 14528865,
-      "sha256": "cd09e61a668f34e44e25254f64940b7298394c115f823eca197f62eefb006aae"
+      "sha256": "65ed9f54d4044948eb399b77f88e1b2edebff860308c2efdb444a82a4435d381"
     },
     "CinderkilnsMod": {
       "version": "0.8.0",
@@ -61,17 +61,17 @@
       "requires_baselib": true,
       "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.8.0.zip",
       "size_bytes": 45993660,
-      "sha256": "f7d920b4caf2bae7286ed26b54a42c4367ffa03c6d52f0fb62d370ec083cc0ba"
+      "sha256": "e6632a2fb74aee07f1f5b4f4b693216bfee03c480d47bb0c456cd076adedf9a9"
     },
     "PenumbraMod": {
-      "version": "0.4.4",
+      "version": "0.5.0",
       "name_zh": "晦阁浮影",
       "name_en": "The Penumbra",
       "zip_prefix": "晦阁浮影Mod_PenumbraMod",
       "requires_baselib": true,
-      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.4.4.zip",
-      "size_bytes": 34425776,
-      "sha256": "7be05c9661f8b754f8ef58e8e38e259b2142ab0775c3fec030bc2f0aaa206f32"
+      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.5.0.zip",
+      "size_bytes": 35407457,
+      "sha256": "24d06ef986194727a4258d96345f9173d5392977369455f7f4f984898cb48345"
     },
     "ApexAbyssMod": {
       "version": "0.2.9",
@@ -81,7 +81,7 @@
       "requires_baselib": true,
       "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.2.9.zip",
       "size_bytes": 81458920,
-      "sha256": "fb95e1c69afae2a250953f3b331c7cc005b11d17e231a010141acbe1012bd367"
+      "sha256": "76febc0b0d764fb1df430c148e0f937fc37ab00be4398a0ee32f1a4ef0ca2565"
     }
   }
 }
