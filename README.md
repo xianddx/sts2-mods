@@ -21,7 +21,7 @@
 | **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.8.5` | `BaseLib >= 3.4.9` | [`尖塔异闻Mod_SpireOdysseyMod_v2.8.5.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.8.5.zip) | 11.17 MB | `45f5ef1daf2b` |
 | **热工师：炉芯相变**<br>*The Furnacewright: Core Phase-Shift* | 原创职业角色 | `v2.9.6` | `BaseLib >= 3.4.9` | [`热工师_炉芯相变Mod_RepairerMod_v2.9.6.zip`](releases/%E7%83%AD%E5%B7%A5%E5%B8%88_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.9.6.zip) | 15.89 MB | `8a5b0b0bde84` |
 | **活体标本师：血肉嵌合**<br>*The Living Taxidermist: Chimeric Graft* | 原创职业角色 | `v2.8.0` | `BaseLib >= 3.4.9` | [`活体标本师_血肉嵌合Mod_TaxidermistMod_v2.8.0.zip`](releases/%E6%B4%BB%E4%BD%93%E6%A0%87%E6%9C%AC%E5%B8%88_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.8.0.zip) | 13.35 MB | `d5a809d024a6` |
-| **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.4.0` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.4.0.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.4.0.zip) | 13.86 MB | `65ed9f54d404` |
+| **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.5.0` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.5.0.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.5.0.zip) | 14.91 MB | `2f62ba4ec1da` |
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.8.0` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.8.0.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.8.0.zip) | 43.86 MB | `e6632a2fb74a` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.5.1` | `BaseLib >= 3.4.9` | [`晦阁浮影Mod_PenumbraMod_v0.5.1.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.5.1.zip) | 36.02 MB | `dabb59bb574f` |
 | **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.2.9` | `BaseLib >= 3.4.9` | [`伪穹真渊Mod_ApexAbyssMod_v0.2.9.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.2.9.zip) | 77.69 MB | `76febc0b0d76` |
@@ -54,7 +54,7 @@
 
 围绕随战局扩张的**活体器官槽**展开，将**嫁接、熟化、固定、移回、失活**织成步步为营的生物炼金术，辅以**孢子菌爆**与**外科解剖**衍生出迥异流派；完整收录百余张精炼手绘卡牌、10 件职业遗物、3 瓶秘药、战斗姿态动画与 **6 章手绘纪事**。
 
-#### 5. 拓碑师：朱墨活字 · *The Epigrapher: Crimson & Ink*（`EpigrapherMod` v1.4.0）
+#### 5. 拓碑师：朱墨活字 · *The Epigrapher: Crimson & Ink*（`EpigrapherMod` v1.5.0）
 > *寻访残碑断碣的金石拓碑行者，不凭蛮力破敌，而以铜印朱墨落纸成帖。*
 
 独创**三格青铜活字印盘**，以「八枚墨字」与「四枚朱印」演化万千组合韵律——**摹刻**敌势、**速拓**成章，将十二单字直拼为动态合体【拓片】一挥而就；完整配备百张水粉卡池、专属遗物药水、**6 章金石纪事**与全先古专属重逢对白。
@@ -77,6 +77,11 @@
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-14 · 拓碑师 v1.5.0：24层刚柔分离多骨骼 + TwoBoneIK锁脚 + AnimationTree双轨混叠与八幕接地着色器实装
+
+- **拓碑师：朱墨活字** (`EpigrapherMod` **v1.5.0**)
+  - 实装 24 层解剖拆件与刚柔分离 Polygon2D 骨骼绑定（21 骨 Skeleton2D + 左右双腿 TwoBoneIK 亚像素零滑步锁脚 + AnimationTree 状态机非对称交叉混叠与 3.2s 飘带/笔毫连续风动副轨）、双层脚底接触影、CharacterCanvasGroup 环境接地闭塞着色器、全八幕色温与踏步扬尘动态同步，以及重击/受击 NGame.DoHitStop 顿帧与 ScreenShake 打击反馈。
 
 ### 📅 2026-12-14 · 版本更新：晦阁浮影 v0.5.1
 
@@ -124,15 +129,6 @@
   - 修复朱笔审官留手格挡被立刻清零、钟摆双卫共振剥盾失效、图鉴异步解锁与副标题残留、镜系缺失受击音效、窃拍鼠同回合回传/销毁音簧、对吊双丑假倒数、6 处额外回合错乱与天象母钟多人力量膨胀；修正 4 处原版回退路径、双语术语与跨模组英文重名。
 - **伪穹真渊** (`ApexAbyssMod` **v0.2.9**)
   - 4B 建筑师工台休息/愈合直接改为+20最大生命值并回满生命（同步按钮与顶栏文案）；修复联机切入第四幕同步、第四幕与裂隙读档恢复、秩序护壳/根脉共生中毒双重减伤、着色器路径错位、4B 工台顺序/读档/遗物初始化三连漏洞与误删原版任务牌；更名「弃稿」消重名并校正「奥斯提」「荒疫」等原版中文术语。
-
-### 📅 2026-12-13 · 版本更新：先古归途 v1.3.1、尖塔异闻 v2.8.4、伪穹真渊 v0.2.8
-
-- **先古归途** (`TenAncientsMod` **v1.3.1**)
-  - 为先古主动遗物下拉气泡控制器 TenAncientsCombatActionBar 与 RelicDropdownBubble 补齐 Godot 4.5.1 C# 运行时方法桥接（GetGodotMethodList / HasGodotClassMethod / InvokeGodotClassMethod），彻底修复无源生成器编译下 _Ready / _Process / _Input / _Draw / _ExitTree 未被引擎派发导致主动遗物金光脉动、气泡框底板与描边绘制、点击空白/Esc 关闭及退树缓存释放失效的问题。
-- **尖塔异闻** (`SpireOdysseyMod` **v2.8.4**)
-  - 同步两项多人联机事件确定性修复：OdysseyEventWeightPatch 先按事件 ID 排序再生成本地哈希种子，确保联机与重建地图时奇遇加权排序完全幂等；UnanimousSharedEventPatch 新增分歧回退防重表与广播后异常兜底，防止延迟网络重发导致全票共识事件回退选项被重复广播或执行。
-- **伪穹真渊** (`ApexAbyssMod` **v0.2.8**)
-  - 重做4B真结局【枯疫之母·涅奥】三管血条对标原版【实验体】倒下复活机制：击杀第1/2阶段立即归零倒下并取消本回合攻击意图，敌方回合复活切形并给予专属逆向赐福负面buff，下一回合起再开始攻击；新增Godot 4.5.1 C#运行时方法桥接基类(ApexAbyssControl/ApexAbyssDrawControl/ApexAbyssNode2D)根治通关插画、入场弹窗与星盘转场无法响应点击及矢量图层不绘制问题，通关6分镜画卷升级为全屏满铺与纯_Process状态机；同步修复NGameOverScreen通关横幅/自动计分短路、缝合先驱倒地仍攻击、深海鲸影休眠期被多段秒杀、审稿官人工制品吞掉临时力量回退、千回幻影偶数回合计数偏移、NDevConsole隐藏检测失效及4B环境音/Boss音乐FMOD路径缺失。
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 

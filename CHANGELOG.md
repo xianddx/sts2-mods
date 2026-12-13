@@ -2,6 +2,11 @@
 
 本文件完整记录八款独立资料片模组历次发布与版本更新内容，由发布管线自动维护并与首页 `README.md` 同步。
 
+### 📅 2026-12-14 · 拓碑师 v1.5.0：24层刚柔分离多骨骼 + TwoBoneIK锁脚 + AnimationTree双轨混叠与八幕接地着色器实装
+
+- **拓碑师：朱墨活字** (`EpigrapherMod` **v1.5.0**)
+  - 实装 24 层解剖拆件与刚柔分离 Polygon2D 骨骼绑定（21 骨 Skeleton2D + 左右双腿 TwoBoneIK 亚像素零滑步锁脚 + AnimationTree 状态机非对称交叉混叠与 3.2s 飘带/笔毫连续风动副轨）、双层脚底接触影、CharacterCanvasGroup 环境接地闭塞着色器、全八幕色温与踏步扬尘动态同步，以及重击/受击 NGame.DoHitStop 顿帧与 ScreenShake 打击反馈。
+
 ### 📅 2026-12-14 · 版本更新：晦阁浮影 v0.5.1
 
 - **晦阁浮影** (`PenumbraMod` **v0.5.1**)
