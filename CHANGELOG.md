@@ -2,6 +2,11 @@
 
 本文件完整记录八款独立资料片模组历次发布与版本更新内容，由发布管线自动维护并与首页 `README.md` 同步。
 
+### 📅 2026-12-14 · 晦阁浮影 PenumbraMod v0.6.1 — 24 怪 × 17 套动作跨怪全独立精修、死亡全骨骼坍塌与 71 招式 1:1 差异化路由
+
+- **晦阁浮影** (`PenumbraMod` **v0.6.1**)
+  - 完成晦阁 24 只怪物全部 17 套动作（含 die/revive/stun/defend/cast/cast_b/phase_shift/block_hit/hurt/hurt_b/attack_heavy/attack_multi）的 24×17 跨怪独立时长/曲线/骨骼轨精修、100% 非 IK 解剖与机关骨骼参与死亡崩解，以及 C# 71 招式 1:1 差异化动作路由与零撞车断言校验。
+
 ### 📅 2026-12-14 · 烬窑遗火 CinderkilnsMod v0.9.0：全 31 只二层怪物静态美术升级与专属多部件 Skeleton2D + TwoBoneIK + AnimationTree 动效重制
 
 - **烬窑遗火** (`CinderkilnsMod` **v0.9.0**)
