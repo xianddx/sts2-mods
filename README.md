@@ -18,12 +18,12 @@
 | 资料片 | 定位 | 版本 | 前置依赖 | 独立包直链 | 体积 | SHA-256 |
 | :--- | :--- | :---: | :---: | :--- | :---: | :---: |
 | **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.3.2` | **免前置原生** | [`先古归途Mod_TenAncientsMod_v1.3.2.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.3.2.zip) | 19.73 MB | `327ab94071a7` |
-| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.8.6` | `BaseLib >= 3.4.9` | [`尖塔异闻Mod_SpireOdysseyMod_v2.8.6.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.8.6.zip) | 11.17 MB | `fb6845f84f1f` |
+| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.8.7` | `BaseLib >= 3.4.9` | [`尖塔异闻Mod_SpireOdysseyMod_v2.8.7.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.8.7.zip) | 11.17 MB | `820b1e1a4a96` |
 | **热工师：炉芯相变**<br>*The Furnacewright: Core Phase-Shift* | 原创职业角色 | `v2.10.1` | `BaseLib >= 3.4.9` | [`热工师_炉芯相变Mod_RepairerMod_v2.10.1.zip`](releases/%E7%83%AD%E5%B7%A5%E5%B8%88_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.10.1.zip) | 17.77 MB | `bf0ef3caef7d` |
 | **活体标本师：血肉嵌合**<br>*The Living Taxidermist: Chimeric Graft* | 原创职业角色 | `v2.8.1` | `BaseLib >= 3.4.9` | [`活体标本师_血肉嵌合Mod_TaxidermistMod_v2.8.1.zip`](releases/%E6%B4%BB%E4%BD%93%E6%A0%87%E6%9C%AC%E5%B8%88_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.8.1.zip) | 14.72 MB | `517c7b783bb4` |
 | **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.6.1` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.6.1.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.6.1.zip) | 15.16 MB | `1ea75628209f` |
-| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.8.1` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.8.1.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.8.1.zip) | 43.87 MB | `80f1ffa0747e` |
-| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.5.2` | `BaseLib >= 3.4.9` | [`晦阁浮影Mod_PenumbraMod_v0.5.2.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.5.2.zip) | 36.02 MB | `5a4e09facaf4` |
+| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.8.2` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.8.2.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.8.2.zip) | 43.87 MB | `5fd2ba0ac6cc` |
+| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.5.3` | `BaseLib >= 3.4.9` | [`晦阁浮影Mod_PenumbraMod_v0.5.3.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.5.3.zip) | 36.03 MB | `fa02edee54df` |
 | **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.6.1` | `BaseLib >= 3.4.9` | [`伪穹真渊Mod_ApexAbyssMod_v0.6.1.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.6.1.zip) | 90.41 MB | `9ee9c2b9314a` |
 
 > 💡 **下载提示**：点击上表中的 `.zip` 链接进入文件页后，点击右上角 **Download raw file** 即可直接下载对应独立包；压缩包外另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
@@ -37,7 +37,7 @@
 
 会自己走路的石阶「拗脊」、百摊负行的「驮罗」、掌拓泥娃的「阿摁」、长居陈卤的「瓮姥」、折翼渡鹭「翘趾」、自拆缝线的鱼医「缝鳃」、独坐满堂的「满座」、葬纸甲虫「呷灰」、两头长虫「褶褶」与吞掉半拍的古钟「拾嗒」齐聚第二、三幕。收录 **100 件一物一核的先古遗物**（含多件可于战局中轻点触发的顶栏主动造物）、**10 篇贯通高塔纪年的时间线纪事**及面向全角色的多轮重逢对白；**免前置原生运行**，无论原版或平行章节、单人或联机皆浑然天成。
 
-#### 2. 尖塔异闻 · *Spire Apocrypha*（`SpireOdysseyMod` v2.8.6）
+#### 2. 尖塔异闻 · *Spire Apocrypha*（`SpireOdysseyMod` v2.8.7）
 > *高塔的问号格里，从来不只藏着规整的交易。*
 
 囊括 **49 则全角色通用的荒诞奇谭与隐秘寓言**，配以全套手绘水粉插画、**30 件异闻遗物**、**15 张专属卡牌与诅咒**、**3 瓶秘药**及「同梦红结」附魔。在意外垂青的恩赐、暗藏玄机的权衡与步步惊心的赌局之间，为漫长攀登添上耐人寻味的暗面世相，且完整支持多人同行时的共识表决。
@@ -61,12 +61,12 @@
 
 ### Ⅲ · 平行章节与隐秘终局
 
-#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.8.1）
+#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.8.2）
 > *踏入第二幕时，或许会推开另一扇尚带余温的窑门。*
 
 以金缮裂瓷、窑变火候与沉寂陶俑构筑起与原版并行的第二幕**「烬窑」**。收录 **20 场全新遭遇**、**31 位手绘动态怪物**（含 3 组精英与 3 位风格鲜明的守关首领）及 **8 则古窑金缮奇遇**，与原版图鉴及多人难度曲线浑然相融，让每一次中段攀登都多出截然不同的破局乐趣。
 
-#### 7. 晦阁浮影 · *The Penumbra*（`PenumbraMod` v0.5.2）
+#### 7. 晦阁浮影 · *The Penumbra*（`PenumbraMod` v0.5.3）
 > *荣耀看台的繁华背面，是水银侧镜廊、擒纵钟楼与天鹅绒折幕后的静谧后台。*
 
 作为与原版第三幕并行的镜面章节**「晦阁」**，收录 **18 场独立遭遇**、**24 位风格诡丽的动态手绘怪物**（含三大首领**恐惧模式专属强化与支配词条**）、自然混入第三幕事件池的 **8 则后台奇遇**、**6 件事件遗物**、**3 种卡牌附魔**与零字状态牌【空拍】；在光影错位与节拍停顿间，赋予高塔末段诡谲的节奏张力。
@@ -77,6 +77,15 @@
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-14 · 奇遇事件调度单人自定义概率配置扩展（联机固定锁定0.80防失步）
+
+- **尖塔异闻** (`SpireOdysseyMod` **v2.8.7**)
+  - v2.8.7：新增单人模式事件总出现概率环境变量（MOD_EVENT_SPAWN_SHARE / SPIRE_ODYSSEY_EVENT_SHARE）与 .cfg 配置文件（mods/ModEvents.cfg 或 SpireOdysseyMod.cfg 的 event_share=0.0~1.0 / 80%）覆盖支持，含 0.0 原版优先与 1.0 Mod 优先无除零双层边界处理；多人联机通过 GenerateRooms(isMultiplayer) 与 RunManager 四重检测严格锁定 0.80 防失步。
+- **烬窑遗火** (`CinderkilnsMod` **v0.8.2**)
+  - v0.8.2：同步支持单人模式事件总出现概率环境变量（MOD_EVENT_SPAWN_SHARE）与 .cfg 配置文件（mods/ModEvents.cfg 或 CinderkilnsMod.cfg 的 event_share=）覆盖，多人联机严格固定锁定 0.80 防失步。
+- **晦阁浮影** (`PenumbraMod` **v0.5.3**)
+  - v0.5.3：同步支持单人模式事件总出现概率环境变量（MOD_EVENT_SPAWN_SHARE）与 .cfg 配置文件（mods/ModEvents.cfg 或 PenumbraMod.cfg 的 event_share=）覆盖，多人联机严格固定锁定 0.80 防失步。
 
 ### 📅 2026-12-14 · 奇遇事件调度统一校准：章节专属事件与尖塔异闻单事件等权且全Mod事件动态合占80%抽取率
 
@@ -113,13 +122,6 @@
   - 按三大动效铁律全面复检升级拓碑师：精修胡桃木活字匣板缝箍带、手绘褶皱后袍摆、三格青朱亮印青铜护腕、零溢点右肩与咬牙受击表情，新增兰亭宣纸拓卷、篆书朱砂大印、悬浮小篆『墨印拓』活字块与浓墨朱砂飞白枯笔锋四项专属金石战斗法器；彻底消除全部重复动作轨道，实装悬腕破锋墨扫(attack)、铜腕拍碑镇印(attack_b)、拓片专属展卷盖印成帖(attack_rubbing)、能力牌专属背匣活字升坛(power_up)、凝墨捺印/点砚濡毫(cast/cast_b)、铜腕硬架/压笠斜笔卸力(block_hit/b)、仰首掀笠/折腰捂腹(hurt/b)、拄笔跪地残帖飘落(die)、活字焕光扶笔重起(revive)及战后垂笔抬笠敛息(relaxed)共 15 套独立动作，并补齐商店与篝火双层接地阴影。
 - **伪穹真渊** (`ApexAbyssMod` **v0.5.0**)
   - 新增9角色共18个最终真假时间线节点（双语史诗纪事文本、812x500精美手绘纪事插画及原故事线第7/8章翻页衔接），并将全部17只第四幕与裂隙怪物及关联卡牌/状态/荒疫蚀印/涅奥九大逆向赐福诅咒选项接入敌人图鉴交互检视栏
-
-### 📅 2026-12-14 · 拓碑师 v1.5.1：修复 CharacterCanvasGroup 内 24 层 Polygon2D 骨架相对路径并强化呼吸屈膝、+112px 跨步劈笔与接地闭塞
-
-- **拓碑师：朱墨活字** (`EpigrapherMod` **v1.5.1**)
-  - 修复 CharacterCanvasGroup 容器内全部 27 个 Polygon2D 部件指向 BodySkeleton 的相对路径层级偏差（../BodySkeleton -> ../../BodySkeleton）导致骨骼形变未生效的问题；修复 cast 笔尖关键帧数组对齐与 AnimationTree 离散粒子模式告警；改用局部顶点高度计算靴底接地 AO 并全面强化呼吸屈膝、风动飘带、+112px/+96px 交替跨步劈笔与震屏反馈。
-- **伪穹真渊** (`ApexAbyssMod` **v0.4.0**)
-  - 实装全线恐惧模式（零支配纯战斗高难强化：裂隙三杰进阶、4A建筑师20%定界5轮保底/每3牌律令递增/满槽荒兽升阶赠人工、4B主根1回合极速重铸与枯疫涅奥第2管血提前半醒六眼渊律2+三牌缠绕、第3管血六眼渊律4及九项逆向赐福加码）；新增三幕末玩家挥击建筑师+活体任务牌破印碎枷飞升入幕动画；修复第四幕跳出章节字重叠挤压并与过场裂隙同步弹出；归一化单屏地图锚点与涅奥徽记光学中心实现全分辨率0.0px零偏移，并补齐三幕错种共鸣、第四幕违章/深渊绿毯商人铭牌与战败专属挽歌题跋
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 

@@ -2,6 +2,15 @@
 
 本文件完整记录八款独立资料片模组历次发布与版本更新内容，由发布管线自动维护并与首页 `README.md` 同步。
 
+### 📅 2026-12-14 · 奇遇事件调度单人自定义概率配置扩展（联机固定锁定0.80防失步）
+
+- **尖塔异闻** (`SpireOdysseyMod` **v2.8.7**)
+  - v2.8.7：新增单人模式事件总出现概率环境变量（MOD_EVENT_SPAWN_SHARE / SPIRE_ODYSSEY_EVENT_SHARE）与 .cfg 配置文件（mods/ModEvents.cfg 或 SpireOdysseyMod.cfg 的 event_share=0.0~1.0 / 80%）覆盖支持，含 0.0 原版优先与 1.0 Mod 优先无除零双层边界处理；多人联机通过 GenerateRooms(isMultiplayer) 与 RunManager 四重检测严格锁定 0.80 防失步。
+- **烬窑遗火** (`CinderkilnsMod` **v0.8.2**)
+  - v0.8.2：同步支持单人模式事件总出现概率环境变量（MOD_EVENT_SPAWN_SHARE）与 .cfg 配置文件（mods/ModEvents.cfg 或 CinderkilnsMod.cfg 的 event_share=）覆盖，多人联机严格固定锁定 0.80 防失步。
+- **晦阁浮影** (`PenumbraMod` **v0.5.3**)
+  - v0.5.3：同步支持单人模式事件总出现概率环境变量（MOD_EVENT_SPAWN_SHARE）与 .cfg 配置文件（mods/ModEvents.cfg 或 PenumbraMod.cfg 的 event_share=）覆盖，多人联机严格固定锁定 0.80 防失步。
+
 ### 📅 2026-12-14 · 奇遇事件调度统一校准：章节专属事件与尖塔异闻单事件等权且全Mod事件动态合占80%抽取率
 
 - **尖塔异闻** (`SpireOdysseyMod` **v2.8.6**)

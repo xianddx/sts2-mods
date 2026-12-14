@@ -28,7 +28,7 @@
    - TenAncientsMod (v1.3.2) ——【先古归途】(Ancients' Return)
      十位隐于断桥、旧窑、陈卤与空戏院的失落先古重返高塔，带来 100 件一物一核的先古遗物（含战局主动造物）、10 篇贯通五纪的时间线纪事与全角色多轮重逢对白。免前置原生运行。
 
-   - SpireOdysseyMod (v2.8.6) ——【尖塔异闻】(Spire Apocrypha)
+   - SpireOdysseyMod (v2.8.7) ——【尖塔异闻】(Spire Apocrypha)
      49 则全角色通用的荒诞奇谭与隐秘寓言，配以全套手绘水粉插画、30 件异闻遗物、15 张专属卡牌与诅咒、3 瓶秘药及「同梦红结」附魔，完整支持多人联机共识表决。
 
    - RepairerMod (v2.10.1) ——【热工师：炉芯相变】(The Furnacewright: Core Phase-Shift)
@@ -40,11 +40,19 @@
    - EpigrapherMod (v1.6.1) ——【拓碑师：朱墨活字】(The Epigrapher: Crimson & Ink)
      寻访残碑断碣的金石拓碑行者，凭三格青铜活字印盘以八墨四朱演化万千韵律，摹刻敌势、速拓成章，将十二单字直拼为合体【拓片】；附带百张水粉卡池、6 章金石纪事与全先古重逢对白。
 
-   - CinderkilnsMod (v0.8.1) ——【烬窑遗火】(The Cinderkilns)
+   - CinderkilnsMod (v0.8.2) ——【烬窑遗火】(The Cinderkilns)
      与原版并行的第二幕「烬窑」：金缮裂瓷与窑变火候交织出 20 场全新遭遇、31 位手绘动态怪物及 8 则古窑奇遇，无缝融入图鉴与联机曲线。
 
-   - PenumbraMod (v0.5.2) ——【晦阁浮影】(The Penumbra)
+   - PenumbraMod (v0.5.3) ——【晦阁浮影】(The Penumbra)
      荣耀看台背面的平行第三幕「晦阁」：穿行于水银侧镜廊、擒纵钟楼与折幕后台，迎战 18 场独立遭遇、24 位诡丽手绘怪物、三大首领恐惧模式强化与支配、8 则后台奇遇、6 件事件遗物、3 种附魔与零字状态牌【空拍】。
 
    - ApexAbyssMod (v0.6.1) ——【伪穹真渊】(False Apex, True Abyss)
      高塔之外的双线第四幕终局：借三道隐秘烙印与活体任务牌在云端「穹顶」与深海「塔底」之间抉择命运，通关更可逐格点亮全 9 位角色共 18 幅全屏 6 分镜手绘结局画卷。
+
+4. 单人模式可选刷新率配置（多人联机自动锁定默认值防失步）
+
+   - 先古之民刷新率（默认 1.0，即 100%）：
+     可在 mods/TenAncientsMod/TenAncientsMod.cfg 中写入 spawn_chance=0.65（0.0~1.0），或设置环境变量 TEN_ANCIENTS_SPAWN_CHANCE。联机模式固定锁定 1.0。
+
+   - 模组奇遇事件总占比（默认 0.80，即全 Mod 事件单事件等权且合计约占 80%）：
+     可在 mods/ModEvents.cfg（或 SpireOdysseyMod / CinderkilnsMod / PenumbraMod 各自目录下的 <ModId>.cfg）中写入 event_share=0.65（支持 0.0~1.0 小数或 65% 百分比，亦兼容 mod_event_share= 与 spawn_chance=），或设置环境变量 MOD_EVENT_SPAWN_SHARE（兼容 SPIRE_ODYSSEY_EVENT_SHARE）。联机模式固定锁定 0.80。

@@ -14,14 +14,14 @@
       "sha256": "327ab94071a7a4da23ba54078535fcfa7593bf2a9fb2349374944167733123c4"
     },
     "SpireOdysseyMod": {
-      "version": "2.8.6",
+      "version": "2.8.7",
       "name_zh": "尖塔异闻",
       "name_en": "Spire Apocrypha",
       "zip_prefix": "尖塔异闻Mod_SpireOdysseyMod",
       "requires_baselib": true,
-      "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.8.6.zip",
-      "size_bytes": 11711345,
-      "sha256": "fb6845f84f1fcb9fc18ccb0fe066bfff12e8128bab18eb2ab6b694533abb9e71"
+      "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.8.7.zip",
+      "size_bytes": 11712912,
+      "sha256": "820b1e1a4a969b471ce508103b003c726859ab70651e721e40405e0362f1445a"
     },
     "RepairerMod": {
       "version": "2.10.1",
@@ -54,24 +54,24 @@
       "sha256": "1ea75628209fae11f15eb4ca1161cbc5fd86f9d30fc4d4b9f78c71089291331d"
     },
     "CinderkilnsMod": {
-      "version": "0.8.1",
+      "version": "0.8.2",
       "name_zh": "烬窑遗火",
       "name_en": "The Cinderkilns",
       "zip_prefix": "烬窑遗火Mod_CinderkilnsMod",
       "requires_baselib": true,
-      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.8.1.zip",
-      "size_bytes": 45996296,
-      "sha256": "80f1ffa0747ea728cd12ee3f696386809e911650738b9ed59dfd1d8d5ab78442"
+      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.8.2.zip",
+      "size_bytes": 45997989,
+      "sha256": "5fd2ba0ac6cc4dba290f14bdb4b0dfd778fa715670a726104a4a4a0115898581"
     },
     "PenumbraMod": {
-      "version": "0.5.2",
+      "version": "0.5.3",
       "name_zh": "晦阁浮影",
       "name_en": "The Penumbra",
       "zip_prefix": "晦阁浮影Mod_PenumbraMod",
       "requires_baselib": true,
-      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.5.2.zip",
-      "size_bytes": 37774551,
-      "sha256": "5a4e09facaf49480b257473cab3675dec49b3deed8cde97377cf04dfe75c85fe"
+      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.5.3.zip",
+      "size_bytes": 37779856,
+      "sha256": "fa02edee54dfd3a0e594c7b5849bc5634f9d0f7330181d7452cf60aaa1484d78"
     },
     "ApexAbyssMod": {
       "version": "0.6.1",
