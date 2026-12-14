@@ -18,7 +18,7 @@
 | 资料片 | 定位 | 版本 | 前置依赖 | 独立包直链 | 体积 | SHA-256 |
 | :--- | :--- | :---: | :---: | :--- | :---: | :---: |
 | **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.3.2` | **免前置原生** | [`先古归途Mod_TenAncientsMod_v1.3.2.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.3.2.zip) | 19.73 MB | `327ab94071a7` |
-| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.8.8` | `BaseLib >= 3.4.9` | [`尖塔异闻Mod_SpireOdysseyMod_v2.8.8.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.8.8.zip) | 11.08 MB | `9f85f89f87ba` |
+| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.9.0` | `BaseLib >= 3.4.9` | [`尖塔异闻Mod_SpireOdysseyMod_v2.9.0.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.9.0.zip) | 11.27 MB | `ac8f9235b1d4` |
 | **热工师：炉芯相变**<br>*The Furnacewright: Core Phase-Shift* | 原创职业角色 | `v2.10.1` | `BaseLib >= 3.4.9` | [`热工师_炉芯相变Mod_RepairerMod_v2.10.1.zip`](releases/%E7%83%AD%E5%B7%A5%E5%B8%88_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.10.1.zip) | 17.77 MB | `bf0ef3caef7d` |
 | **活体标本师：血肉嵌合**<br>*The Living Taxidermist: Chimeric Graft* | 原创职业角色 | `v2.8.1` | `BaseLib >= 3.4.9` | [`活体标本师_血肉嵌合Mod_TaxidermistMod_v2.8.1.zip`](releases/%E6%B4%BB%E4%BD%93%E6%A0%87%E6%9C%AC%E5%B8%88_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.8.1.zip) | 14.72 MB | `517c7b783bb4` |
 | **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.6.1` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.6.1.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.6.1.zip) | 15.16 MB | `1ea75628209f` |
@@ -37,7 +37,7 @@
 
 会自己走路的石阶「拗脊」、百摊负行的「驮罗」、掌拓泥娃的「阿摁」、长居陈卤的「瓮姥」、折翼渡鹭「翘趾」、自拆缝线的鱼医「缝鳃」、独坐满堂的「满座」、葬纸甲虫「呷灰」、两头长虫「褶褶」与吞掉半拍的古钟「拾嗒」齐聚第二、三幕。收录 **100 件一物一核的先古遗物**（含多件可于战局中轻点触发的顶栏主动造物）、**10 篇贯通高塔纪年的时间线纪事**及面向全角色的多轮重逢对白；**免前置原生运行**，无论原版或平行章节、单人或联机皆浑然天成。
 
-#### 2. 尖塔异闻 · *Spire Apocrypha*（`SpireOdysseyMod` v2.8.8）
+#### 2. 尖塔异闻 · *Spire Apocrypha*（`SpireOdysseyMod` v2.9.0）
 > *高塔的问号格里，从来不只藏着规整的交易。*
 
 囊括 **49 则全角色通用的荒诞奇谭与隐秘寓言**，配以全套手绘水粉插画、**30 件异闻遗物**、**15 张专属卡牌与诅咒**、**3 瓶秘药**及「同梦红结」附魔。在意外垂青的恩赐、暗藏玄机的权衡与步步惊心的赌局之间，为漫长攀登添上耐人寻味的暗面世相，且完整支持多人同行时的共识表决。
@@ -78,6 +78,13 @@
 
 ## 📝 最近更新 (Release Notes)
 
+### 📅 2026-12-14 · 尖塔异闻 SpireOdysseyMod v2.9.0：六大原创附魔、事件机制重构与全套衍生卡牌遗物去上下限重做
+
+- **尖塔异闻** (`SpireOdysseyMod` **v2.9.0**)
+  - 新增【盐封】【蜕茧】【影随】【回途】【谐振】【衔尾】6 种原版水粉图标附魔与远期盲盒遗物【封存提单】（共 7 种原生附魔、31 件异闻遗物）。
+  - 重构 20 余篇奇遇为高辨识度机制交互：新增基础牌异化熔铸（《空刺衣》《种牙垄》《钟摆熔炉》）、地图路牌实时搬迁（《迁徙路牌》）、三槌递进叩骨移除消耗词条（《校音玉像》）、汤釜二阶投牌连熬（《听壳汤釜》），并全面升级三大跨幕续篇终章（《残月古井》信物合璧为常驻【井底满月】、《高窗晾绳》双袜同梦配对、《亡者领奖》借殉职档案一笔勾销全牌组可移除诅咒）。
+  - 彻底清除全部衍生卡牌、遗物与药水中的“至多/至少/上限/最低/不少于”人工限幅：将【朝霞】（原初霞）重做为对标原版【巨镰】的无上限永久成长群攻（《落日画廊》拓宽至第 2、3 幕）、【讣闻】强化为带保留且回合结束流失 5 点生命的重度诅咒，并将【平吊钩】【斜吊钩】【短汤匙】升级为整局常驻遗物。
+
 ### 📅 2026-12-14 · 尖塔异闻 SpireOdysseyMod v2.8.8：全套 9 张事件衍生卡牌原版水粉墨线重绘换装
 
 - **尖塔异闻** (`SpireOdysseyMod` **v2.8.8**)
@@ -101,13 +108,6 @@
 
 - **晦阁浮影** (`PenumbraMod` **v0.6.1**)
   - 完成晦阁 24 只怪物全部 17 套动作（含 die/revive/stun/defend/cast/cast_b/phase_shift/block_hit/hurt/hurt_b/attack_heavy/attack_multi）的 24×17 跨怪独立时长/曲线/骨骼轨精修、100% 非 IK 解剖与机关骨骼参与死亡崩解，以及 C# 71 招式 1:1 差异化动作路由与零撞车断言校验。
-
-### 📅 2026-12-14 · 烬窑遗火 CinderkilnsMod v0.9.0：全 31 只二层怪物静态美术升级与专属多部件 Skeleton2D + TwoBoneIK + AnimationTree 动效重制
-
-- **烬窑遗火** (`CinderkilnsMod` **v0.9.0**)
-  - 导入 5 张 #3a3842 深灰底高规格重绘母版（14 只重绘怪 / 18 个形态：镇窑古钟架钟分离、倒泪烛真倒悬凶烛、金缮师四臂舒展、双相泥佛 1:1 同构红怒/白悲双六臂、画皮匠统一躯干四面谱与四色笔毫、泣蜡新娘金剪双喜烛台及三喜童）并对 17 只保留怪执行边缘去白边净化，淘汰旧版单图网格形变帧
-  - 构建全 31 只二层怪物专属刚柔分离多部件 Skeleton2D（共 226 个水粉补底与 22% 半圆关节球头部件、10 具双足 TwoBoneIK 锁地 <0.25px、31 套陶瓷/青铜/融蜡差异化物理人格与每怪 17 轨零重复动作）+ 双轨 AnimationTree（callback_mode_discrete = 1，零延迟打断与死亡次级摆动清零）+ CharacterCanvasGroup 局部高度接地 AO 与八幕实时环境调色
-  - 升级 CinderkilnsVisualSync.cs 与 CinderkilnsMonsterModel.cs：接入逐实例 ShaderMaterial 克隆、同场同名怪随机初始错相、九大实战机制多部件与尾尖火舌骨骼实时联动、全招式 MoveState 1:1 专属动作路由与重击顿帧震屏、以及敌人图鉴 NBestiary 多阶段无缝预览
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 
