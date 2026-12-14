@@ -19,7 +19,7 @@
 | :--- | :--- | :---: | :---: | :--- | :---: | :---: |
 | **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.3.2` | **免前置原生** | [`先古归途Mod_TenAncientsMod_v1.3.2.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.3.2.zip) | 19.73 MB | `327ab94071a7` |
 | **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.8.5` | `BaseLib >= 3.4.9` | [`尖塔异闻Mod_SpireOdysseyMod_v2.8.5.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.8.5.zip) | 11.17 MB | `45f5ef1daf2b` |
-| **热工师：炉芯相变**<br>*The Furnacewright: Core Phase-Shift* | 原创职业角色 | `v2.9.6` | `BaseLib >= 3.4.9` | [`热工师_炉芯相变Mod_RepairerMod_v2.9.6.zip`](releases/%E7%83%AD%E5%B7%A5%E5%B8%88_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.9.6.zip) | 15.89 MB | `8a5b0b0bde84` |
+| **热工师：炉芯相变**<br>*The Furnacewright: Core Phase-Shift* | 原创职业角色 | `v2.10.0` | `BaseLib >= 3.4.9` | [`热工师_炉芯相变Mod_RepairerMod_v2.10.0.zip`](releases/%E7%83%AD%E5%B7%A5%E5%B8%88_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.10.0.zip) | 17.43 MB | `41359f9fd892` |
 | **活体标本师：血肉嵌合**<br>*The Living Taxidermist: Chimeric Graft* | 原创职业角色 | `v2.8.1` | `BaseLib >= 3.4.9` | [`活体标本师_血肉嵌合Mod_TaxidermistMod_v2.8.1.zip`](releases/%E6%B4%BB%E4%BD%93%E6%A0%87%E6%9C%AC%E5%B8%88_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.8.1.zip) | 14.72 MB | `517c7b783bb4` |
 | **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.6.1` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.6.1.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.6.1.zip) | 15.16 MB | `1ea75628209f` |
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.8.0` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.8.0.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.8.0.zip) | 43.86 MB | `e6632a2fb74a` |
@@ -44,7 +44,7 @@
 
 ### Ⅱ · 三位异途攀登者
 
-#### 3. 热工师：炉芯相变 · *The Furnacewright: Core Phase-Shift*（`RepairerMod` v2.9.6）
+#### 3. 热工师：炉芯相变 · *The Furnacewright: Core Phase-Shift*（`RepairerMod` v2.10.0）
 > *自负七层冷寂锅炉房重返高塔的匠师，胸口跳动着一枚随时可能过载的黄铜炉芯。*
 
 独创环绕能量球的**七阶黄铜压力表盘**，在「低温蓄势、均衡稳态、高温沸腾」三境之间精准控温，借**废料淬炼**与**相变热震**在厚重防御与骤然爆发间反复腾挪；全套手绘水粉卡面与立绘、完整战斗姿态动画、**6 章时间线纪事**及全先古专属对白一应俱全。
@@ -80,6 +80,8 @@
 
 ### 📅 2026-12-14 · 拓碑师 v1.6.1：实装新下载 2048x2048 原生水粉墨线金石法器与四部件解剖配准母版
 
+- **热工师：炉芯相变** (`RepairerMod` **v2.10.0**)
+  - v2.10.0：重装锅炉匠师专属多部件骨骼动画重做——拆分精修 33 层水粉刚柔部件与 3 项专属锅炉法器（背负式高压蒸汽背炉、六辐铆钉泄压手轮、肩冠双相热震电弧线圈），独创三链 TwoBoneIK（双足锁地 + 左手自动握锤柄零误差），实装 15 套零重复锅炉沉重砸地、高压蒸汽反冲与拧阀开炉战斗动作，支持 0-6 温区与【激爆】实时驱动炉芯发光/排汽/激爆重击演出及八幕环境接地
 - **活体标本师：血肉嵌合** (`TaxidermistMod` **v2.8.1**)
   - 重做 29 层刚柔分离多骨骼 + TwoBoneIK 锁脚 + 双轨 AnimationTree + 八幕环境接地战斗动画，新增嵌合活体标本、三联培养瓶、对向外科缝合银针 3 项专属战斗法器与 15 套零重复角色特色动作（含完熟/孢爆/切片专属两段式刀爪交叉暴斩与能力牌培养舱升坛），并为商人及篝火场景补齐双层接地阴影
 - **拓碑师：朱墨活字** (`EpigrapherMod` **v1.6.1**)

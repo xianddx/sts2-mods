@@ -24,14 +24,14 @@
       "sha256": "45f5ef1daf2b4b0f4925a215dc7902066d2addb367740b2feacfbd59d3c81175"
     },
     "RepairerMod": {
-      "version": "2.9.6",
+      "version": "2.10.0",
       "name_zh": "热工师：炉芯相变",
       "name_en": "The Furnacewright: Core Phase-Shift",
       "zip_prefix": "热工师_炉芯相变Mod_RepairerMod",
       "requires_baselib": true,
-      "zip_file": "热工师_炉芯相变Mod_RepairerMod_v2.9.6.zip",
-      "size_bytes": 16664570,
-      "sha256": "8a5b0b0bde84f66c2555160f4852a2c9214ec65c7a21fe90ecf58d0483761489"
+      "zip_file": "热工师_炉芯相变Mod_RepairerMod_v2.10.0.zip",
+      "size_bytes": 18274160,
+      "sha256": "41359f9fd892d3d9f995fd33138226ad33eea79b0e6caf5e6dc4e79247426664"
     },
     "TaxidermistMod": {
       "version": "2.8.1",

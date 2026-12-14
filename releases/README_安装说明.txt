@@ -31,7 +31,7 @@
    - SpireOdysseyMod (v2.8.5) ——【尖塔异闻】(Spire Apocrypha)
      49 则全角色通用的荒诞奇谭与隐秘寓言，配以全套手绘水粉插画、30 件异闻遗物、15 张专属卡牌与诅咒、3 瓶秘药及「同梦红结」附魔，完整支持多人联机共识表决。
 
-   - RepairerMod (v2.9.6) ——【热工师：炉芯相变】(The Furnacewright: Core Phase-Shift)
+   - RepairerMod (v2.10.0) ——【热工师：炉芯相变】(The Furnacewright: Core Phase-Shift)
      自负七层锅炉房重返高塔的匠师，围绕七阶黄铜炉芯压力表盘展开低温、均衡与高温三境相变，借废料淬炼与相变热震掌控攻守节奏；附带完整战斗姿态、6 章手绘纪事与全先古专属对白。
 
    - TaxidermistMod (v2.8.1) ——【活体标本师：血肉嵌合】(The Living Taxidermist: Chimeric Graft)
