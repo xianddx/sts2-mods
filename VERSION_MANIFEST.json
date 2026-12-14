@@ -54,14 +54,14 @@
       "sha256": "1ea75628209fae11f15eb4ca1161cbc5fd86f9d30fc4d4b9f78c71089291331d"
     },
     "CinderkilnsMod": {
-      "version": "0.8.2",
+      "version": "0.9.0",
       "name_zh": "烬窑遗火",
       "name_en": "The Cinderkilns",
       "zip_prefix": "烬窑遗火Mod_CinderkilnsMod",
       "requires_baselib": true,
-      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.8.2.zip",
-      "size_bytes": 45997989,
-      "sha256": "5fd2ba0ac6cc4dba290f14bdb4b0dfd778fa715670a726104a4a4a0115898581"
+      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.9.0.zip",
+      "size_bytes": 49398938,
+      "sha256": "524c765ca4bb62f5de8128d7bbdd5c4823a718b8074b337c8c50ab584037f5b7"
     },
     "PenumbraMod": {
       "version": "0.6.0",

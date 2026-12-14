@@ -2,6 +2,13 @@
 
 本文件完整记录八款独立资料片模组历次发布与版本更新内容，由发布管线自动维护并与首页 `README.md` 同步。
 
+### 📅 2026-12-14 · 烬窑遗火 CinderkilnsMod v0.9.0：全 31 只二层怪物静态美术升级与专属多部件 Skeleton2D + TwoBoneIK + AnimationTree 动效重制
+
+- **烬窑遗火** (`CinderkilnsMod` **v0.9.0**)
+  - 导入 5 张 #3a3842 深灰底高规格重绘母版（14 只重绘怪 / 18 个形态：镇窑古钟架钟分离、倒泪烛真倒悬凶烛、金缮师四臂舒展、双相泥佛 1:1 同构红怒/白悲双六臂、画皮匠统一躯干四面谱与四色笔毫、泣蜡新娘金剪双喜烛台及三喜童）并对 17 只保留怪执行边缘去白边净化，淘汰旧版单图网格形变帧
+  - 构建全 31 只二层怪物专属刚柔分离多部件 Skeleton2D（共 226 个水粉补底与 22% 半圆关节球头部件、10 具双足 TwoBoneIK 锁地 <0.25px、31 套陶瓷/青铜/融蜡差异化物理人格与每怪 17 轨零重复动作）+ 双轨 AnimationTree（callback_mode_discrete = 1，零延迟打断与死亡次级摆动清零）+ CharacterCanvasGroup 局部高度接地 AO 与八幕实时环境调色
+  - 升级 CinderkilnsVisualSync.cs 与 CinderkilnsMonsterModel.cs：接入逐实例 ShaderMaterial 克隆、同场同名怪随机初始错相、九大实战机制多部件与尾尖火舌骨骼实时联动、全招式 MoveState 1:1 专属动作路由与重击顿帧震屏、以及敌人图鉴 NBestiary 多阶段无缝预览
+
 ### 📅 2026-12-14 · 晦阁浮影 PenumbraMod v0.6.0：全幕 24 怪静态母版换装与专属多部件骨骼 + 双轨状态机动效重制
 
 - **晦阁浮影** (`PenumbraMod` **v0.6.0**)

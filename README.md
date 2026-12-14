@@ -22,7 +22,7 @@
 | **热工师：炉芯相变**<br>*The Furnacewright: Core Phase-Shift* | 原创职业角色 | `v2.10.1` | `BaseLib >= 3.4.9` | [`热工师_炉芯相变Mod_RepairerMod_v2.10.1.zip`](releases/%E7%83%AD%E5%B7%A5%E5%B8%88_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.10.1.zip) | 17.77 MB | `bf0ef3caef7d` |
 | **活体标本师：血肉嵌合**<br>*The Living Taxidermist: Chimeric Graft* | 原创职业角色 | `v2.8.1` | `BaseLib >= 3.4.9` | [`活体标本师_血肉嵌合Mod_TaxidermistMod_v2.8.1.zip`](releases/%E6%B4%BB%E4%BD%93%E6%A0%87%E6%9C%AC%E5%B8%88_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.8.1.zip) | 14.72 MB | `517c7b783bb4` |
 | **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.6.1` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.6.1.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.6.1.zip) | 15.16 MB | `1ea75628209f` |
-| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.8.2` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.8.2.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.8.2.zip) | 43.87 MB | `5fd2ba0ac6cc` |
+| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.9.0` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.9.0.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.9.0.zip) | 47.11 MB | `524c765ca4bb` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.6.0` | `BaseLib >= 3.4.9` | [`晦阁浮影Mod_PenumbraMod_v0.6.0.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.6.0.zip) | 25.26 MB | `4a4cc994365d` |
 | **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.6.2` | `BaseLib >= 3.4.9` | [`伪穹真渊Mod_ApexAbyssMod_v0.6.2.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.6.2.zip) | 90.40 MB | `450ee4ea9c5e` |
 
@@ -61,7 +61,7 @@
 
 ### Ⅲ · 平行章节与隐秘终局
 
-#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.8.2）
+#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.9.0）
 > *踏入第二幕时，或许会推开另一扇尚带余温的窑门。*
 
 以金缮裂瓷、窑变火候与沉寂陶俑构筑起与原版并行的第二幕**「烬窑」**。收录 **20 场全新遭遇**、**31 位手绘动态怪物**（含 3 组精英与 3 位风格鲜明的守关首领）及 **8 则古窑金缮奇遇**，与原版图鉴及多人难度曲线浑然相融，让每一次中段攀登都多出截然不同的破局乐趣。
@@ -77,6 +77,13 @@
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-14 · 烬窑遗火 CinderkilnsMod v0.9.0：全 31 只二层怪物静态美术升级与专属多部件 Skeleton2D + TwoBoneIK + AnimationTree 动效重制
+
+- **烬窑遗火** (`CinderkilnsMod` **v0.9.0**)
+  - 导入 5 张 #3a3842 深灰底高规格重绘母版（14 只重绘怪 / 18 个形态：镇窑古钟架钟分离、倒泪烛真倒悬凶烛、金缮师四臂舒展、双相泥佛 1:1 同构红怒/白悲双六臂、画皮匠统一躯干四面谱与四色笔毫、泣蜡新娘金剪双喜烛台及三喜童）并对 17 只保留怪执行边缘去白边净化，淘汰旧版单图网格形变帧
+  - 构建全 31 只二层怪物专属刚柔分离多部件 Skeleton2D（共 226 个水粉补底与 22% 半圆关节球头部件、10 具双足 TwoBoneIK 锁地 <0.25px、31 套陶瓷/青铜/融蜡差异化物理人格与每怪 17 轨零重复动作）+ 双轨 AnimationTree（callback_mode_discrete = 1，零延迟打断与死亡次级摆动清零）+ CharacterCanvasGroup 局部高度接地 AO 与八幕实时环境调色
+  - 升级 CinderkilnsVisualSync.cs 与 CinderkilnsMonsterModel.cs：接入逐实例 ShaderMaterial 克隆、同场同名怪随机初始错相、九大实战机制多部件与尾尖火舌骨骼实时联动、全招式 MoveState 1:1 专属动作路由与重击顿帧震屏、以及敌人图鉴 NBestiary 多阶段无缝预览
 
 ### 📅 2026-12-14 · 晦阁浮影 PenumbraMod v0.6.0：全幕 24 怪静态母版换装与专属多部件骨骼 + 双轨状态机动效重制
 
@@ -113,17 +120,6 @@
   - v2.10.1：导入并精校两张 2048×2048 #3a3842 原版 2D 粉笔水粉手绘母版（P1 & P2）的全部 8 件专属锅炉法器、熔火/冰晶破风弧光与解剖修补差分（铆接紫铜高压蒸汽背炉、六辐黄铜泄压手轮、肩冠双相热震电弧线圈、炭烟熔渣重锤弧、淬火冰晶撕裂弧、四铆钉烟熏皮革后裙内衬、无遮挡焊工皮围裙胸甲与双铜角红警超压头盔），彻底替换过渡拼贴与程序几何件并编译为 Godot 4.5.1 .ctex
 - **伪穹真渊** (`ApexAbyssMod` **v0.6.0**)
   - 新增选人界面（单机/联机/恐惧模式）、选人头像冠钉与角色统计页全9角色4A伪穹/4B真渊/恐惧模式四枚专属通关点亮徽记系统（含最高进阶角标、悬停详情浮窗与历史战绩自动回填）
-
-### 📅 2026-12-14 · 拓碑师 v1.6.1：实装新下载 2048x2048 原生水粉墨线金石法器与四部件解剖配准母版
-
-- **热工师：炉芯相变** (`RepairerMod` **v2.10.0**)
-  - v2.10.0：重装锅炉匠师专属多部件骨骼动画重做——拆分精修 33 层水粉刚柔部件与 3 项专属锅炉法器（背负式高压蒸汽背炉、六辐铆钉泄压手轮、肩冠双相热震电弧线圈），独创三链 TwoBoneIK（双足锁地 + 左手自动握锤柄零误差），实装 15 套零重复锅炉沉重砸地、高压蒸汽反冲与拧阀开炉战斗动作，支持 0-6 温区与【激爆】实时驱动炉芯发光/排汽/激爆重击演出及八幕环境接地
-- **活体标本师：血肉嵌合** (`TaxidermistMod` **v2.8.1**)
-  - 重做 29 层刚柔分离多骨骼 + TwoBoneIK 锁脚 + 双轨 AnimationTree + 八幕环境接地战斗动画，新增嵌合活体标本、三联培养瓶、对向外科缝合银针 3 项专属战斗法器与 15 套零重复角色特色动作（含完熟/孢爆/切片专属两段式刀爪交叉暴斩与能力牌培养舱升坛），并为商人及篝火场景补齐双层接地阴影
-- **拓碑师：朱墨活字** (`EpigrapherMod` **v1.6.1**)
-  - 导入并实装最新下载的两张 2048x2048 深中灰底(#3a3842)原版水粉墨线母版：通过边界洪水填充色度反解与解剖位精准配准，实装白字乌金碑拓卷轴(25_rubbing_scroll)、瑞兽钮古石朱砂篆印(26_vermilion_seal)、胡桃木铜角发光篆字活字印块(27_bronze_type_blocks)、原生手绘浓墨夹朱砂飞白枯笔锋(ink_slash_mask)，以及去背带悬空胡桃木活字背匣(03_type_box_back)、多层褶皱破损滚边后袍摆(05_robe_skirt_back)、保留完整左手的三格青朱亮印青铜护腕嫁接层(24b_forearm_cast_l)与保留额带胡须的三点仿射受击咬牙表情层(21b_head_hurt)。
-- **伪穹真渊** (`ApexAbyssMod` **v0.5.1**)
-  - 导入并实装3张21:9单景重绘母版裁切的全部18幅812x500九角色真假终局时间线水粉插画（Godot 4.5.1 .ctex）
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 
