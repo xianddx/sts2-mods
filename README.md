@@ -22,7 +22,7 @@
 | **热工师：炉芯相变**<br>*The Furnacewright: Core Phase-Shift* | 原创职业角色 | `v2.10.1` | `BaseLib >= 3.4.9` | [`热工师_炉芯相变Mod_RepairerMod_v2.10.1.zip`](releases/%E7%83%AD%E5%B7%A5%E5%B8%88_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.10.1.zip) | 17.77 MB | `bf0ef3caef7d` |
 | **活体标本师：血肉嵌合**<br>*The Living Taxidermist: Chimeric Graft* | 原创职业角色 | `v2.8.1` | `BaseLib >= 3.4.9` | [`活体标本师_血肉嵌合Mod_TaxidermistMod_v2.8.1.zip`](releases/%E6%B4%BB%E4%BD%93%E6%A0%87%E6%9C%AC%E5%B8%88_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.8.1.zip) | 14.72 MB | `517c7b783bb4` |
 | **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.6.1` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.6.1.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.6.1.zip) | 15.16 MB | `1ea75628209f` |
-| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.9.0` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.9.0.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.9.0.zip) | 47.11 MB | `524c765ca4bb` |
+| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.9.1` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.9.1.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.9.1.zip) | 22.06 MB | `b9e9bed4eb5f` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.6.1` | `BaseLib >= 3.4.9` | [`晦阁浮影Mod_PenumbraMod_v0.6.1.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.6.1.zip) | 25.12 MB | `6071c90cea30` |
 | **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.6.2` | `BaseLib >= 3.4.9` | [`伪穹真渊Mod_ApexAbyssMod_v0.6.2.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.6.2.zip) | 90.40 MB | `450ee4ea9c5e` |
 
@@ -61,7 +61,7 @@
 
 ### Ⅲ · 平行章节与隐秘终局
 
-#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.9.0）
+#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.9.1）
 > *踏入第二幕时，或许会推开另一扇尚带余温的窑门。*
 
 以金缮裂瓷、窑变火候与沉寂陶俑构筑起与原版并行的第二幕**「烬窑」**。收录 **20 场全新遭遇**、**31 位手绘动态怪物**（含 3 组精英与 3 位风格鲜明的守关首领）及 **8 则古窑金缮奇遇**，与原版图鉴及多人难度曲线浑然相融，让每一次中段攀登都多出截然不同的破局乐趣。
@@ -77,6 +77,13 @@
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-14 · 烬窑遗火 CinderkilnsMod v0.9.1 — 31 怪 × 17 套动作跨怪全独立精修、死亡全骨骼崩解与 118 招式 1:1 差异化路由
+
+- **烬窑遗火** (`CinderkilnsMod` **v0.9.1**)
+  - 完成烬窑全幕 31 只怪物 × 17 套动作（含 die/revive/stun/defend/cast/cast_b/phase_shift/block_hit/hurt/hurt_b/attack_heavy/attack_multi）的 31×16 跨怪全独立姿态矩阵精修与 Godot 4.5.1 无头 465 态强断言核验（max_ik_err = 0.00198px，零报错/警告）
+  - 实现 100% 非静止非 IK 解剖与器物骨骼参与死亡崩解与图鉴复活重聚（悬钟断链坠架、悬槌断索坠地、双相泥佛倾覆破轮、三重套瓮侧翻掀盖、走马宫灯歪斜塌顶、泣蜡新娘融蜡伏地）
+  - 修复敌人图鉴 ClassifyMoveAnimAndSfxForBestiary 多段攻击意图覆盖显式动作问题，实现全 31 怪 118 项招式实战与图鉴 1:1 零撞车差异化路由，并清理冗余冲突切图使零裸图 .ctex PCK 精简至 26.35 MB（独立包 22.06 MB）
 
 ### 📅 2026-12-14 · 晦阁浮影 PenumbraMod v0.6.1 — 24 怪 × 17 套动作跨怪全独立精修、死亡全骨骼坍塌与 71 招式 1:1 差异化路由
 
@@ -107,17 +114,6 @@
   - v0.8.2：同步支持单人模式事件总出现概率环境变量（MOD_EVENT_SPAWN_SHARE）与 .cfg 配置文件（mods/ModEvents.cfg 或 CinderkilnsMod.cfg 的 event_share=）覆盖，多人联机严格固定锁定 0.80 防失步。
 - **晦阁浮影** (`PenumbraMod` **v0.5.3**)
   - v0.5.3：同步支持单人模式事件总出现概率环境变量（MOD_EVENT_SPAWN_SHARE）与 .cfg 配置文件（mods/ModEvents.cfg 或 PenumbraMod.cfg 的 event_share=）覆盖，多人联机严格固定锁定 0.80 防失步。
-
-### 📅 2026-12-14 · 奇遇事件调度统一校准：章节专属事件与尖塔异闻单事件等权且全Mod事件动态合占80%抽取率
-
-- **尖塔异闻** (`SpireOdysseyMod` **v2.8.6**)
-  - v2.8.6：统一全 Mod 事件单事件等权与 80% 总占比动态加权洗牌（TargetModEventShare = 0.80），使尖塔异闻随机事件与烬窑遗火/晦阁浮影等章节专属事件享有完全相同的单事件抽取概率，剔除 3 篇信物定向续篇的池计数稀释，全部已启用 Mod 事件动态合占约 80% 抽取率（原版占 20%），并加固规范索引排序的多人联机幂等性。
-- **烬窑遗火** (`CinderkilnsMod` **v0.8.1**)
-  - v0.8.1：同步接入全 Mod 事件单事件等权与 80% 总占比动态加权洗牌，使烬窑 8 个专属事件与尖塔异闻事件享有完全一致的单事件抽取概率，且无论单独启用或与事件 Mod 混搭，全部已启用 Mod 事件均动态合占约 80% 事件出现率。
-- **晦阁浮影** (`PenumbraMod` **v0.5.2**)
-  - v0.5.2：同步接入全 Mod 事件单事件等权与 80% 总占比动态加权洗牌，使晦阁 8 个专属事件与尖塔异闻事件享有完全一致的单事件抽取概率，且无论单独启用或与事件 Mod 混搭，全部已启用 Mod 事件均动态合占约 80% 事件出现率。
-- **伪穹真渊** (`ApexAbyssMod` **v0.6.1**)
-  - 实装下载的四枚2048x2048手绘通关勋章原画，重构为无边框羽化柔影与原版NHoverTipSet自然融合UI，并彻底免疫unlock all（隔离至专属控制台指令act4_medal）
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 
