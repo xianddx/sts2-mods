@@ -24,7 +24,7 @@
 | **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.6.1` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.6.1.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.6.1.zip) | 15.16 MB | `1ea75628209f` |
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.9.1` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.9.1.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.9.1.zip) | 22.06 MB | `b9e9bed4eb5f` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.6.1` | `BaseLib >= 3.4.9` | [`晦阁浮影Mod_PenumbraMod_v0.6.1.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.6.1.zip) | 25.12 MB | `6071c90cea30` |
-| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.6.2` | `BaseLib >= 3.4.9` | [`伪穹真渊Mod_ApexAbyssMod_v0.6.2.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.6.2.zip) | 90.40 MB | `450ee4ea9c5e` |
+| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.7.0` | `BaseLib >= 3.4.9` | [`伪穹真渊Mod_ApexAbyssMod_v0.7.0.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.7.0.zip) | 38.53 MB | `3c349cc101ab` |
 
 > 💡 **下载提示**：点击上表中的 `.zip` 链接进入文件页后，点击右上角 **Download raw file** 即可直接下载对应独立包；压缩包外另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -71,12 +71,19 @@
 
 作为与原版第三幕并行的镜面章节**「晦阁」**，收录 **18 场独立遭遇**、**24 位风格诡丽的动态手绘怪物**（含三大首领**恐惧模式专属强化与支配词条**）、自然混入第三幕事件池的 **8 则后台奇遇**、**6 件事件遗物**、**3 种卡牌附魔**与零字状态牌【空拍】；在光影错位与节拍停顿间，赋予高塔末段诡谲的节奏张力。
 
-#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.6.2）
+#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.7.0）
 > *第三幕的帷幕落下，攀登真的结束了吗？*
 
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-14 · 伪穹真渊 ApexAbyssMod v0.7.0：全 17 怪（19 形态 + 6 枚首领机制部件）专属多部件骨骼动画收官
+
+- **伪穹真渊** (`ApexAbyssMod` **v0.7.0**)
+  - 导入并色度反解 5 张 #3a3842 暗灰水粉压轴母版与 3 只精修保留构装怪（零白边毛刺），为第四幕与高塔裂隙全部 17 只怪物（19 个形态 + 6 枚首领/守门精英动态机制部件，共 128 个解剖与机关切片）完成专属多部件 Skeleton2D + 双足 TwoBoneIK（失语巨像、缝合先驱，< 0.0022px）+ 双轨 AnimationTree + VERTEX.y 局部高度接地 AO 骨骼绑定，经 Swift 38px 接缝同色系延展补底与 22% 半圆关节球头通过真实 Godot 4.5.1 无头 255 态强断言核验。
+  - 编排 17×17 套零同质化专属骨骼动作（272 条非 RESET 轨道跨怪 100% 姿态独立、非 IK 非锁地骨骼 100% 参与死亡坍塌），新增 ApexAbyssVisualSync 实时驱动全部 58 个怪物招式 1:1 实战与图鉴动作路由、逐实例独立 ShaderMaterial、八幕环境光调色及重击/蜕变分级顿帧震屏。
+  - 实装首领与守门精英多部件机制联动：枯疫之母·涅奥三阶段同骨架多部件变身（古树潜根 / 提线破茧+悬浮催眠荒疫毒茶盏 / 六眼真形）与血条交替坍塌重铸、失语巨像秩序外壳碎裂瞬间实时切换破损封口石套、建筑师原初卡尺圣环与星轨银笔梭运转、缝合先驱白骨十字提线架休眠坍塌/拉起复生，以及枯疫主根暴露期肋腔搏动荒疫孢子心显形；优化零裸图 WebP .ctex 打包使独立发行包体积较 v0.6.2 缩减逾半。
 
 ### 📅 2026-12-14 · 烬窑遗火 CinderkilnsMod v0.9.1 — 31 怪 × 17 套动作跨怪全独立精修、死亡全骨骼崩解与 118 招式 1:1 差异化路由
 
@@ -105,15 +112,6 @@
   - 接入 8 件机制多部件道具与实时形态变身（窃拍鼠口衔黄金音叉、白丑双抛银棒、铡台幻师垂直滑槽真钢铡刃/折纸假刃切换、朱笔审官浓墨飞白勾决弧、铸字匠飞溅熔铅字块、水银伶后冲出浮镜与飞刺银簪、风琴剧主二阶段赤瞳裂面与喷火音管实时变身），支持逐实例材质克隆、多怪随机错相、八幕环境调色与重击顿帧震屏
 - **伪穹真渊** (`ApexAbyssMod` **v0.6.2**)
   - 重构终局荣誉纹章为双槽递进加冕与HpGold同行流式布局（彻底消除愚者等多行文本重叠），统计页改用100%原生CreateSection大纹章行，极致克制和谐
-
-### 📅 2026-12-14 · 奇遇事件调度单人自定义概率配置扩展（联机固定锁定0.80防失步）
-
-- **尖塔异闻** (`SpireOdysseyMod` **v2.8.7**)
-  - v2.8.7：新增单人模式事件总出现概率环境变量（MOD_EVENT_SPAWN_SHARE / SPIRE_ODYSSEY_EVENT_SHARE）与 .cfg 配置文件（mods/ModEvents.cfg 或 SpireOdysseyMod.cfg 的 event_share=0.0~1.0 / 80%）覆盖支持，含 0.0 原版优先与 1.0 Mod 优先无除零双层边界处理；多人联机通过 GenerateRooms(isMultiplayer) 与 RunManager 四重检测严格锁定 0.80 防失步。
-- **烬窑遗火** (`CinderkilnsMod` **v0.8.2**)
-  - v0.8.2：同步支持单人模式事件总出现概率环境变量（MOD_EVENT_SPAWN_SHARE）与 .cfg 配置文件（mods/ModEvents.cfg 或 CinderkilnsMod.cfg 的 event_share=）覆盖，多人联机严格固定锁定 0.80 防失步。
-- **晦阁浮影** (`PenumbraMod` **v0.5.3**)
-  - v0.5.3：同步支持单人模式事件总出现概率环境变量（MOD_EVENT_SPAWN_SHARE）与 .cfg 配置文件（mods/ModEvents.cfg 或 PenumbraMod.cfg 的 event_share=）覆盖，多人联机严格固定锁定 0.80 防失步。
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 
