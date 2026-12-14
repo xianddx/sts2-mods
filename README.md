@@ -22,7 +22,7 @@
 | **热工师：炉芯相变**<br>*The Furnacewright: Core Phase-Shift* | 原创职业角色 | `v2.10.1` | `BaseLib >= 3.4.9` | [`热工师_炉芯相变Mod_RepairerMod_v2.10.1.zip`](releases/%E7%83%AD%E5%B7%A5%E5%B8%88_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.10.1.zip) | 17.77 MB | `bf0ef3caef7d` |
 | **活体标本师：血肉嵌合**<br>*The Living Taxidermist: Chimeric Graft* | 原创职业角色 | `v2.8.1` | `BaseLib >= 3.4.9` | [`活体标本师_血肉嵌合Mod_TaxidermistMod_v2.8.1.zip`](releases/%E6%B4%BB%E4%BD%93%E6%A0%87%E6%9C%AC%E5%B8%88_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.8.1.zip) | 14.72 MB | `517c7b783bb4` |
 | **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.6.1` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.6.1.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.6.1.zip) | 15.16 MB | `1ea75628209f` |
-| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.9.1` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.9.1.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.9.1.zip) | 22.06 MB | `b9e9bed4eb5f` |
+| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.9.2` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.9.2.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.9.2.zip) | 22.62 MB | `0af13b375f1a` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.6.1` | `BaseLib >= 3.4.9` | [`晦阁浮影Mod_PenumbraMod_v0.6.1.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.6.1.zip) | 25.12 MB | `6071c90cea30` |
 | **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.7.0` | `BaseLib >= 3.4.9` | [`伪穹真渊Mod_ApexAbyssMod_v0.7.0.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.7.0.zip) | 38.53 MB | `3c349cc101ab` |
 
@@ -61,7 +61,7 @@
 
 ### Ⅲ · 平行章节与隐秘终局
 
-#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.9.1）
+#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.9.2）
 > *踏入第二幕时，或许会推开另一扇尚带余温的窑门。*
 
 以金缮裂瓷、窑变火候与沉寂陶俑构筑起与原版并行的第二幕**「烬窑」**。收录 **20 场全新遭遇**、**31 位手绘动态怪物**（含 3 组精英与 3 位风格鲜明的守关首领）及 **8 则古窑金缮奇遇**，与原版图鉴及多人难度曲线浑然相融，让每一次中段攀登都多出截然不同的破局乐趣。
@@ -77,6 +77,13 @@
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-14 · 烬窑遗火 CinderkilnsMod v0.9.2 — 全 31 怪关节零脱节轴心锁死、遮挡腔体补底与全骨骼同步轨道修复
+
+- **烬窑遗火** (`CinderkilnsMod` **v0.9.2**)
+  - 修复全幕 31 只怪物关节不同步与脱节问题：为全 31×15 态编译 100% 全骨骼同步 :rotation/:position 轨道并强制父骨骼等比缩放，消除 AnimationTree 跨态过渡/受击打断时的父子关节相位滞后与非均匀剪切形变
+  - 收紧全部铰链关节轴心偏移（<= 2.2px 锁入 22% 水粉关节球头内，将双相泥佛等底座突进位移回归 AnimRig），升级 8×8 接缝零撕裂双骨柔性蒙皮（子挂件根部接缝 100% 锁定父骨骼权重）
+  - 校准拆件多边形、轴心与父子层级（双相泥佛六臂零互切、走马冥灯顶檐与四垂穗同骨联动、泣蜡新娘金剪转轴与霞帔/青瓷裙胸腔绑定、缺耳俑与金缮师盆骨/胸腔双骨蒙皮），并为切图器新增方向性遮挡腔体补底与袍摆人形怪腿柱向上延展
 
 ### 📅 2026-12-14 · 尖塔异闻 SpireOdysseyMod v2.9.0：六大原创附魔、事件机制重构与全套衍生卡牌遗物去上下限重做
 
@@ -103,11 +110,6 @@
   - 完成烬窑全幕 31 只怪物 × 17 套动作（含 die/revive/stun/defend/cast/cast_b/phase_shift/block_hit/hurt/hurt_b/attack_heavy/attack_multi）的 31×16 跨怪全独立姿态矩阵精修与 Godot 4.5.1 无头 465 态强断言核验（max_ik_err = 0.00198px，零报错/警告）
   - 实现 100% 非静止非 IK 解剖与器物骨骼参与死亡崩解与图鉴复活重聚（悬钟断链坠架、悬槌断索坠地、双相泥佛倾覆破轮、三重套瓮侧翻掀盖、走马宫灯歪斜塌顶、泣蜡新娘融蜡伏地）
   - 修复敌人图鉴 ClassifyMoveAnimAndSfxForBestiary 多段攻击意图覆盖显式动作问题，实现全 31 怪 118 项招式实战与图鉴 1:1 零撞车差异化路由，并清理冗余冲突切图使零裸图 .ctex PCK 精简至 26.35 MB（独立包 22.06 MB）
-
-### 📅 2026-12-14 · 晦阁浮影 PenumbraMod v0.6.1 — 24 怪 × 17 套动作跨怪全独立精修、死亡全骨骼坍塌与 71 招式 1:1 差异化路由
-
-- **晦阁浮影** (`PenumbraMod` **v0.6.1**)
-  - 完成晦阁 24 只怪物全部 17 套动作（含 die/revive/stun/defend/cast/cast_b/phase_shift/block_hit/hurt/hurt_b/attack_heavy/attack_multi）的 24×17 跨怪独立时长/曲线/骨骼轨精修、100% 非 IK 解剖与机关骨骼参与死亡崩解，以及 C# 71 招式 1:1 差异化动作路由与零撞车断言校验。
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 
