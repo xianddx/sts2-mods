@@ -24,7 +24,7 @@
 | **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.6.1` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.6.1.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.6.1.zip) | 15.16 MB | `1ea75628209f` |
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.8.1` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.8.1.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.8.1.zip) | 43.87 MB | `80f1ffa0747e` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.5.2` | `BaseLib >= 3.4.9` | [`晦阁浮影Mod_PenumbraMod_v0.5.2.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.5.2.zip) | 36.02 MB | `5a4e09facaf4` |
-| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.6.0` | `BaseLib >= 3.4.9` | [`伪穹真渊Mod_ApexAbyssMod_v0.6.0.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.6.0.zip) | 90.19 MB | `5b46683e7350` |
+| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.6.1` | `BaseLib >= 3.4.9` | [`伪穹真渊Mod_ApexAbyssMod_v0.6.1.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.6.1.zip) | 90.41 MB | `9ee9c2b9314a` |
 
 > 💡 **下载提示**：点击上表中的 `.zip` 链接进入文件页后，点击右上角 **Download raw file** 即可直接下载对应独立包；压缩包外另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -71,7 +71,7 @@
 
 作为与原版第三幕并行的镜面章节**「晦阁」**，收录 **18 场独立遭遇**、**24 位风格诡丽的动态手绘怪物**（含三大首领**恐惧模式专属强化与支配词条**）、自然混入第三幕事件池的 **8 则后台奇遇**、**6 件事件遗物**、**3 种卡牌附魔**与零字状态牌【空拍】；在光影错位与节拍停顿间，赋予高塔末段诡谲的节奏张力。
 
-#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.6.0）
+#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.6.1）
 > *第三幕的帷幕落下，攀登真的结束了吗？*
 
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
@@ -86,6 +86,8 @@
   - v0.8.1：同步接入全 Mod 事件单事件等权与 80% 总占比动态加权洗牌，使烬窑 8 个专属事件与尖塔异闻事件享有完全一致的单事件抽取概率，且无论单独启用或与事件 Mod 混搭，全部已启用 Mod 事件均动态合占约 80% 事件出现率。
 - **晦阁浮影** (`PenumbraMod` **v0.5.2**)
   - v0.5.2：同步接入全 Mod 事件单事件等权与 80% 总占比动态加权洗牌，使晦阁 8 个专属事件与尖塔异闻事件享有完全一致的单事件抽取概率，且无论单独启用或与事件 Mod 混搭，全部已启用 Mod 事件均动态合占约 80% 事件出现率。
+- **伪穹真渊** (`ApexAbyssMod` **v0.6.1**)
+  - 实装下载的四枚2048x2048手绘通关勋章原画，重构为无边框羽化柔影与原版NHoverTipSet自然融合UI，并彻底免疫unlock all（隔离至专属控制台指令act4_medal）
 
 ### 📅 2026-12-14 · 版本更新：热工师：炉芯相变 v2.10.1、伪穹真渊 v0.6.0
 
