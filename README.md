@@ -24,7 +24,7 @@
 | **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.6.1` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.6.1.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.6.1.zip) | 15.16 MB | `1ea75628209f` |
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.8.2` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.8.2.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.8.2.zip) | 43.87 MB | `5fd2ba0ac6cc` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.6.0` | `BaseLib >= 3.4.9` | [`晦阁浮影Mod_PenumbraMod_v0.6.0.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.6.0.zip) | 25.26 MB | `4a4cc994365d` |
-| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.6.1` | `BaseLib >= 3.4.9` | [`伪穹真渊Mod_ApexAbyssMod_v0.6.1.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.6.1.zip) | 90.41 MB | `9ee9c2b9314a` |
+| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.6.2` | `BaseLib >= 3.4.9` | [`伪穹真渊Mod_ApexAbyssMod_v0.6.2.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.6.2.zip) | 90.40 MB | `450ee4ea9c5e` |
 
 > 💡 **下载提示**：点击上表中的 `.zip` 链接进入文件页后，点击右上角 **Download raw file** 即可直接下载对应独立包；压缩包外另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -71,7 +71,7 @@
 
 作为与原版第三幕并行的镜面章节**「晦阁」**，收录 **18 场独立遭遇**、**24 位风格诡丽的动态手绘怪物**（含三大首领**恐惧模式专属强化与支配词条**）、自然混入第三幕事件池的 **8 则后台奇遇**、**6 件事件遗物**、**3 种卡牌附魔**与零字状态牌【空拍】；在光影错位与节拍停顿间，赋予高塔末段诡谲的节奏张力。
 
-#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.6.1）
+#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.6.2）
 > *第三幕的帷幕落下，攀登真的结束了吗？*
 
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
@@ -84,6 +84,8 @@
   - 完成晦阁全幕 24 只怪物静态美术前置质检（13 只 #3a3842 暗灰底重绘母版 + 11 只保留怪边缘去白晕精修），彻底淘汰旧版单图网格拉伸帧
   - 按发条擒纵、提线木偶、三折镜、裁缝铁剪、皮革风箱、蜡筒留声机、红木铡台等真实解剖构造切分 163 个水粉补底刚柔图层，构建双足 TwoBoneIK（<0.25px）、双轨 AnimationTree（16 套零重复游戏动作 + secondary_loop 独立微物理副轨）与 VERTEX.y 局部空间接地 AO
   - 接入 8 件机制多部件道具与实时形态变身（窃拍鼠口衔黄金音叉、白丑双抛银棒、铡台幻师垂直滑槽真钢铡刃/折纸假刃切换、朱笔审官浓墨飞白勾决弧、铸字匠飞溅熔铅字块、水银伶后冲出浮镜与飞刺银簪、风琴剧主二阶段赤瞳裂面与喷火音管实时变身），支持逐实例材质克隆、多怪随机错相、八幕环境调色与重击顿帧震屏
+- **伪穹真渊** (`ApexAbyssMod` **v0.6.2**)
+  - 重构终局荣誉纹章为双槽递进加冕与HpGold同行流式布局（彻底消除愚者等多行文本重叠），统计页改用100%原生CreateSection大纹章行，极致克制和谐
 
 ### 📅 2026-12-14 · 奇遇事件调度单人自定义概率配置扩展（联机固定锁定0.80防失步）
 
