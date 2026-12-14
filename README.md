@@ -24,7 +24,7 @@
 | **拓碑师：朱墨活字**<br>*The Epigrapher: Crimson & Ink* | 原创职业角色 | `v1.6.1` | `BaseLib >= 3.4.9` | [`拓碑师_朱墨活字Mod_EpigrapherMod_v1.6.1.zip`](releases/%E6%8B%93%E7%A2%91%E5%B8%88_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.6.1.zip) | 15.16 MB | `1ea75628209f` |
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.8.0` | `BaseLib >= 3.4.9` | [`烬窑遗火Mod_CinderkilnsMod_v0.8.0.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.8.0.zip) | 43.86 MB | `e6632a2fb74a` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.5.1` | `BaseLib >= 3.4.9` | [`晦阁浮影Mod_PenumbraMod_v0.5.1.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.5.1.zip) | 36.02 MB | `dabb59bb574f` |
-| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.5.0` | `BaseLib >= 3.4.9` | [`伪穹真渊Mod_ApexAbyssMod_v0.5.0.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.5.0.zip) | 89.32 MB | `778fb83a39e8` |
+| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.5.1` | `BaseLib >= 3.4.9` | [`伪穹真渊Mod_ApexAbyssMod_v0.5.1.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.5.1.zip) | 89.90 MB | `3624180d0b68` |
 
 > 💡 **下载提示**：点击上表中的 `.zip` 链接进入文件页后，点击右上角 **Download raw file** 即可直接下载对应独立包；压缩包外另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -71,7 +71,7 @@
 
 作为与原版第三幕并行的镜面章节**「晦阁」**，收录 **18 场独立遭遇**、**24 位风格诡丽的动态手绘怪物**（含三大首领**恐惧模式专属强化与支配词条**）、自然混入第三幕事件池的 **8 则后台奇遇**、**6 件事件遗物**、**3 种卡牌附魔**与零字状态牌【空拍】；在光影错位与节拍停顿间，赋予高塔末段诡谲的节奏张力。
 
-#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.5.0）
+#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.5.1）
 > *第三幕的帷幕落下，攀登真的结束了吗？*
 
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
@@ -84,6 +84,8 @@
   - 重做 29 层刚柔分离多骨骼 + TwoBoneIK 锁脚 + 双轨 AnimationTree + 八幕环境接地战斗动画，新增嵌合活体标本、三联培养瓶、对向外科缝合银针 3 项专属战斗法器与 15 套零重复角色特色动作（含完熟/孢爆/切片专属两段式刀爪交叉暴斩与能力牌培养舱升坛），并为商人及篝火场景补齐双层接地阴影
 - **拓碑师：朱墨活字** (`EpigrapherMod` **v1.6.1**)
   - 导入并实装最新下载的两张 2048x2048 深中灰底(#3a3842)原版水粉墨线母版：通过边界洪水填充色度反解与解剖位精准配准，实装白字乌金碑拓卷轴(25_rubbing_scroll)、瑞兽钮古石朱砂篆印(26_vermilion_seal)、胡桃木铜角发光篆字活字印块(27_bronze_type_blocks)、原生手绘浓墨夹朱砂飞白枯笔锋(ink_slash_mask)，以及去背带悬空胡桃木活字背匣(03_type_box_back)、多层褶皱破损滚边后袍摆(05_robe_skirt_back)、保留完整左手的三格青朱亮印青铜护腕嫁接层(24b_forearm_cast_l)与保留额带胡须的三点仿射受击咬牙表情层(21b_head_hurt)。
+- **伪穹真渊** (`ApexAbyssMod` **v0.5.1**)
+  - 导入并实装3张21:9单景重绘母版裁切的全部18幅812x500九角色真假终局时间线水粉插画（Godot 4.5.1 .ctex）
 
 ### 📅 2026-12-14 · 拓碑师 v1.6.0：金石拓印专属法器动效重塑与 15 套全差异化零重复战斗动作升级
 
