@@ -47,9 +47,9 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
 | **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.11.2` | `BaseLib >= 3.4.9` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.11.2.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.11.2.zip?raw=1) | 17.77 MB | `d44475534bd5` |
 | **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.9.3` | `BaseLib >= 3.4.9` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.9.3.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.9.3.zip?raw=1) | 14.65 MB | `bff82200b6e4` |
 | **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v1.8.1` | `BaseLib >= 3.4.9` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v1.8.1.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.8.1.zip?raw=1) | 15.14 MB | `a20532f67d0b` |
-| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.9.6` | `BaseLib >= 3.4.9` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.9.6.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.9.6.zip?raw=1) | 21.23 MB | `7b3882f93e8c` |
-| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.6.5` | `BaseLib >= 3.4.9` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.6.5.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.6.5.zip?raw=1) | 15.55 MB | `8ad0a833bcde` |
-| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.7.5` | `BaseLib >= 3.4.9` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.7.5.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.7.5.zip?raw=1) | 38.54 MB | `6c8c2fcd72ef` |
+| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.9.7` | `BaseLib >= 3.4.9` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.9.7.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.9.7.zip?raw=1) | 21.24 MB | `9a163809ee51` |
+| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.6.6` | `BaseLib >= 3.4.9` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.6.6.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.6.6.zip?raw=1) | 15.55 MB | `872cffe3f862` |
+| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.7.6` | `BaseLib >= 3.4.9` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.7.6.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.7.6.zip?raw=1) | 31.43 MB | `e37256502ae5` |
 
 > 💡 **单包直下提示**：上表链接均已启用 `?raw=1` 直链，**单击文件名即可直接触发浏览器下载**，无需跳转二级页面再点 Download raw file；另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -86,29 +86,35 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
 
 ### Ⅲ · 平行章节与隐秘终局
 
-#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.9.6）
+#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.9.7）
 > *踏入第二幕时，或许会推开另一扇尚带余温的窑门。*
 
 以金缮裂瓷、窑变火候与沉寂陶俑构筑起与原版并行的第二幕**「烬窑」**。收录 **20 场全新遭遇**、**31 位手绘动态怪物**（含 3 组精英与 3 位风格鲜明的守关首领）及 **8 则古窑金缮奇遇**，与原版图鉴及多人难度曲线浑然相融，让每一次中段攀登都多出截然不同的破局乐趣。
 
-#### 7. 晦阁浮影 · *The Penumbra*（`PenumbraMod` v0.6.5）
+#### 7. 晦阁浮影 · *The Penumbra*（`PenumbraMod` v0.6.6）
 > *荣耀看台的繁华背面，是水银侧镜廊、擒纵钟楼与天鹅绒折幕后的静谧后台。*
 
 作为与原版第三幕并行的镜面章节**「晦阁」**，收录 **18 场独立遭遇**、**24 位风格诡丽的动态手绘怪物**（含三大首领**恐惧模式专属强化与支配词条**）、自然混入第三幕事件池的 **8 则后台奇遇**、**6 件事件遗物**、**3 种卡牌附魔**与零字状态牌【空拍】；在光影错位与节拍停顿间，赋予高塔末段诡谲的节奏张力。
 
-#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.7.5）
+#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.7.6）
 > *第三幕的帷幕落下，攀登真的结束了吗？*
 
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
 
 ## 📝 最近更新 (Release Notes)
 
-### 📅 2026-12-15 · 版本更新：缀骸异客：血肉嵌合 v2.9.3、寻碑游士：朱墨活字 v1.8.1
+### 📅 2026-12-15 · 版本更新：缀骸异客：血肉嵌合 v2.9.3、寻碑游士：朱墨活字 v1.8.1、烬窑遗火 v0.9.7、晦阁浮影 v0.6.6、伪穹真渊 v0.7.6
 
 - **缀骸异客：血肉嵌合** (`TaxidermistMod` **v2.9.3**)
   - 修复 SecondaryAdd 胚胎骨骼位移未对齐 RESET 基准导致的 19.7px 下坠脱节，并升级二维拉普拉斯扩散平滑补画与剪影内球头收敛
 - **寻碑游士：朱墨活字** (`EpigrapherMod` **v1.8.1**)
   - 根治左前臂多边形过窄导致四指截断遗留腰带的手部缺失问题，重对齐连续判官笔杆、抹除胸前残存笔毫并钳制右肩插槽位移
+- **烬窑遗火** (`CinderkilnsMod` **v0.9.7**)
+  - 修复启动期 BaseLib CustomAnimation Harmony 参数名崩溃，并为 31 只怪物升级断离肢端孤岛自动归还、38px 接缝领口、平滑补画与统一三分支径向 flex 蒙皮，修正窑画师兜帽面具、走马灯内胆与古铜大钟钟舌衔接
+- **晦阁浮影** (`PenumbraMod` **v0.6.6**)
+  - 为 24 只怪物补齐跨状态全骨骼同步归位轨以消除状态打断残余冻姿，升级断离肢端孤岛自动归还、38px 接缝领口与三分支径向 flex 蒙皮，根治镜中名伶束腰拉伸、断头台魔术师左掌与无首绒偶腰杆切缝错位
+- **伪穹真渊** (`ApexAbyssMod` **v0.7.6**)
+  - 为 17 只终幕怪物补齐跨状态全骨骼同步归位轨与铰接子骨骼插槽位移钳制，升级断离肢端孤岛自动归还、平滑补画与三分支径向 flex 蒙皮，彻底消除缝合先驱断剑残影与巨像/建筑师关节脱节
 
 ### 📅 2026-12-15 · 三幕槽位碰撞箱与召唤反相排障及对标荣耀全幕数值强化
 

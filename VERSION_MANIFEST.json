@@ -54,34 +54,34 @@
       "sha256": "a20532f67d0b679e0d869bf1e52e28ae9dd95f1037017f01c5694f1babdf18a4"
     },
     "CinderkilnsMod": {
-      "version": "0.9.6",
+      "version": "0.9.7",
       "name_zh": "烬窑遗火",
       "name_en": "The Cinderkilns",
       "zip_prefix": "烬窑遗火Mod_CinderkilnsMod",
       "requires_baselib": true,
-      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.9.6.zip",
-      "size_bytes": 22265789,
-      "sha256": "7b3882f93e8c3e0050a9423ea598ffda44d7fc36bbb00dd243af709235799ef5"
+      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.9.7.zip",
+      "size_bytes": 22267272,
+      "sha256": "9a163809ee515fd45cc609a2e70dd4d039b22731e0f339815039863d6c152bb9"
     },
     "PenumbraMod": {
-      "version": "0.6.5",
+      "version": "0.6.6",
       "name_zh": "晦阁浮影",
       "name_en": "The Penumbra",
       "zip_prefix": "晦阁浮影Mod_PenumbraMod",
       "requires_baselib": true,
-      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.6.5.zip",
-      "size_bytes": 16302713,
-      "sha256": "8ad0a833bcde66cc75a645f5b692d34816ac60614ca5d821919d1fe8d36df944"
+      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.6.6.zip",
+      "size_bytes": 16303444,
+      "sha256": "872cffe3f862bee035673d5f6416bc658ab58466e513bdb6c3df8a0645fb461e"
     },
     "ApexAbyssMod": {
-      "version": "0.7.5",
+      "version": "0.7.6",
       "name_zh": "伪穹真渊",
       "name_en": "False Apex, True Abyss",
       "zip_prefix": "伪穹真渊Mod_ApexAbyssMod",
       "requires_baselib": true,
-      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.7.5.zip",
-      "size_bytes": 40416088,
-      "sha256": "6c8c2fcd72ef924c2993126c7a46c913bc95de05295d0f3591e8e1b1ddd2c639"
+      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.7.6.zip",
+      "size_bytes": 32951657,
+      "sha256": "e37256502ae567fd5639b199294a1222f28c94c563e7a40ad10cb468d9c5fc97"
     }
   }
 }
