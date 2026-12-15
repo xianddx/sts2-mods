@@ -40,10 +40,10 @@
    - RepairerMod (v2.11.2) ——【淬火行者：炉芯相变】(The Crucible: Core Phase-Shift)
      自负七层锅炉房重返高塔的匠师，围绕七阶黄铜炉芯压力表盘展开低温、均衡与高温三境相变，借废料淬炼与相变热震掌控攻守节奏；附带完整战斗姿态、6 章手绘纪事与全先古专属对白。
 
-   - TaxidermistMod (v2.9.2) ——【缀骸异客：血肉嵌合】(The Fleshweaver: Chimeric Graft)
+   - TaxidermistMod (v2.9.3) ——【缀骸异客：血肉嵌合】(The Fleshweaver: Chimeric Graft)
      行走高塔的博物怪医，以可扩展的活体器官槽为核心，将嫁接、熟化、固定、移回与失活织成多变生物炼金术，辅以孢子菌爆与外科解剖构筑流派；附带百余张手绘卡牌、完整战斗姿态与 6 章纪事。
 
-   - EpigrapherMod (v1.8.0) ——【寻碑游士：朱墨活字】(The Stelewalker: Crimson & Ink)
+   - EpigrapherMod (v1.8.1) ——【寻碑游士：朱墨活字】(The Stelewalker: Crimson & Ink)
      寻访残碑断碣的金石拓碑行者，凭三格青铜活字印盘以八墨四朱演化万千韵律，摹刻敌势、速拓成章，将十二单字直拼为合体【拓片】；附带百张水粉卡池、6 章金石纪事与全先古重逢对白。
 
    - CinderkilnsMod (v0.9.6) ——【烬窑遗火】(The Cinderkilns)

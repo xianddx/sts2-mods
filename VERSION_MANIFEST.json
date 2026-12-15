@@ -34,24 +34,24 @@
       "sha256": "d44475534bd5ec813bf1686b13be5fb2e4fe9a3b76670ccae2a05bebad06e054"
     },
     "TaxidermistMod": {
-      "version": "2.9.2",
+      "version": "2.9.3",
       "name_zh": "缀骸异客：血肉嵌合",
       "name_en": "The Fleshweaver: Chimeric Graft",
       "zip_prefix": "缀骸异客_血肉嵌合Mod_TaxidermistMod",
       "requires_baselib": true,
-      "zip_file": "缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.9.2.zip",
-      "size_bytes": 15440011,
-      "sha256": "86bacf09296a7fbf384b00cc3e7640fccb466eb9e12216026561efa69de5cc9a"
+      "zip_file": "缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.9.3.zip",
+      "size_bytes": 15359302,
+      "sha256": "bff82200b6e454770e65cbb24ea2ff21c93e10cc893d7afac673606b5e3e0c7b"
     },
     "EpigrapherMod": {
-      "version": "1.8.0",
+      "version": "1.8.1",
       "name_zh": "寻碑游士：朱墨活字",
       "name_en": "The Stelewalker: Crimson & Ink",
       "zip_prefix": "寻碑游士_朱墨活字Mod_EpigrapherMod",
       "requires_baselib": true,
-      "zip_file": "寻碑游士_朱墨活字Mod_EpigrapherMod_v1.8.0.zip",
-      "size_bytes": 15878640,
-      "sha256": "ed339b6b0aa3cc676f758af317472e66c3523fa922da5e06724ac138cd90b372"
+      "zip_file": "寻碑游士_朱墨活字Mod_EpigrapherMod_v1.8.1.zip",
+      "size_bytes": 15879513,
+      "sha256": "a20532f67d0b679e0d869bf1e52e28ae9dd95f1037017f01c5694f1babdf18a4"
     },
     "CinderkilnsMod": {
       "version": "0.9.6",
@@ -60,8 +60,8 @@
       "zip_prefix": "烬窑遗火Mod_CinderkilnsMod",
       "requires_baselib": true,
       "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.9.6.zip",
-      "size_bytes": 23731024,
-      "sha256": "da2e90f4c810f1ed5e19f15f587c9acee175000c722d6685931693434aef79e2"
+      "size_bytes": 22265789,
+      "sha256": "7b3882f93e8c3e0050a9423ea598ffda44d7fc36bbb00dd243af709235799ef5"
     },
     "PenumbraMod": {
       "version": "0.6.5",
@@ -70,8 +70,8 @@
       "zip_prefix": "晦阁浮影Mod_PenumbraMod",
       "requires_baselib": true,
       "zip_file": "晦阁浮影Mod_PenumbraMod_v0.6.5.zip",
-      "size_bytes": 26351509,
-      "sha256": "04eaff0d32d2c19769c7aaf8bae54616a6b929d6574af28a5c2c81c605272ff8"
+      "size_bytes": 16302713,
+      "sha256": "8ad0a833bcde66cc75a645f5b692d34816ac60614ca5d821919d1fe8d36df944"
     },
     "ApexAbyssMod": {
       "version": "0.7.5",
