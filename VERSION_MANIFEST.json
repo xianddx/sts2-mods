@@ -11,7 +11,7 @@
       "requires_baselib": false,
       "zip_file": "先古归途Mod_TenAncientsMod_v1.3.3.zip",
       "size_bytes": 20691941,
-      "sha256": "e84f41122091645d09317a2a8ab6248fffd9649f6765b571987a81e26676a2d4"
+      "sha256": "6da3811c98cc95de349a2d0cc232fe3e5685da62cc5b6ca3290cfda2883c3947"
     },
     "SpireOdysseyMod": {
       "version": "2.9.0",
@@ -21,7 +21,7 @@
       "requires_baselib": true,
       "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.9.0.zip",
       "size_bytes": 11820798,
-      "sha256": "ac8f9235b1d4448553bb74786414337f30fc1b96228122691dd7875b88483f79"
+      "sha256": "b3456d8b87318fd31f6915b2e0d83b8f3ed093a82c33644416fbcab9155560e7"
     },
     "RepairerMod": {
       "version": "2.11.2",
@@ -31,7 +31,7 @@
       "requires_baselib": true,
       "zip_file": "淬火行者_炉芯相变Mod_RepairerMod_v2.11.2.zip",
       "size_bytes": 18636211,
-      "sha256": "77111315ddf5e19ed30dd12f767e579f71188e11978643fa42fbee1d006a4e3f"
+      "sha256": "d44475534bd5ec813bf1686b13be5fb2e4fe9a3b76670ccae2a05bebad06e054"
     },
     "TaxidermistMod": {
       "version": "2.9.2",
@@ -41,17 +41,17 @@
       "requires_baselib": true,
       "zip_file": "缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.9.2.zip",
       "size_bytes": 15440011,
-      "sha256": "2933892ae2cbb1f40d8b46dbfa57d54193c8074ae08e3f6bcb6f02fdf6b0a71d"
+      "sha256": "86bacf09296a7fbf384b00cc3e7640fccb466eb9e12216026561efa69de5cc9a"
     },
     "EpigrapherMod": {
-      "version": "1.7.2",
+      "version": "1.8.0",
       "name_zh": "寻碑游士：朱墨活字",
       "name_en": "The Stelewalker: Crimson & Ink",
       "zip_prefix": "寻碑游士_朱墨活字Mod_EpigrapherMod",
       "requires_baselib": true,
-      "zip_file": "寻碑游士_朱墨活字Mod_EpigrapherMod_v1.7.2.zip",
-      "size_bytes": 15899172,
-      "sha256": "a5e32238fb12c86c8fb1b50bd4751da4d27715348659d2a825561f9e790daa76"
+      "zip_file": "寻碑游士_朱墨活字Mod_EpigrapherMod_v1.8.0.zip",
+      "size_bytes": 15878640,
+      "sha256": "ed339b6b0aa3cc676f758af317472e66c3523fa922da5e06724ac138cd90b372"
     },
     "CinderkilnsMod": {
       "version": "0.9.6",
@@ -61,7 +61,7 @@
       "requires_baselib": true,
       "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.9.6.zip",
       "size_bytes": 23731024,
-      "sha256": "b672e3f1d44c592201e382fbcfc3db580bda7f8747e353932fd8fd464cb13ac4"
+      "sha256": "da2e90f4c810f1ed5e19f15f587c9acee175000c722d6685931693434aef79e2"
     },
     "PenumbraMod": {
       "version": "0.6.5",
@@ -71,7 +71,7 @@
       "requires_baselib": true,
       "zip_file": "晦阁浮影Mod_PenumbraMod_v0.6.5.zip",
       "size_bytes": 26351509,
-      "sha256": "5def43d06559557d623e62f237137f315ce684069b2584303b7eb635c04551f1"
+      "sha256": "04eaff0d32d2c19769c7aaf8bae54616a6b929d6574af28a5c2c81c605272ff8"
     },
     "ApexAbyssMod": {
       "version": "0.7.5",
@@ -81,7 +81,7 @@
       "requires_baselib": true,
       "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.7.5.zip",
       "size_bytes": 40416088,
-      "sha256": "3120228d8a5f273b1f3397c4d3751dc7785ccddf736487ecddea53c782111618"
+      "sha256": "6c8c2fcd72ef924c2993126c7a46c913bc95de05295d0f3591e8e1b1ddd2c639"
     }
   }
 }

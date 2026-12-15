@@ -9,6 +9,12 @@
    （全系列 .dll 与 .pck 跨平台通用，支持 Windows / macOS / Linux / Steam Deck）
 
 2. 安装与无损升级方式
+   【推荐：一键自动寻路安装 / 增量更新（免逐个点击下载与手动翻找目录）】
+   - 公开仓库首页（https://github.com/xianddx/sls2-mods）根目录内置全平台一键自动安装与增量更新脚本：
+     * Windows：下载并双击「一键安装或更新高塔秘卷Mod_Windows.bat」（推荐留存桌面，日后双击即可一键检查并增量更新），或按首页说明执行一行 PowerShell 命令直装。
+     * macOS / Linux / Steam Deck：按首页说明在终端粘贴一行命令（或运行「一键安装或更新高塔秘卷Mod_macOS_Linux.command」）即可自动定位游戏 mods 目录并校验安装。
+
+   【手动解压方式】
    将所需独立压缩包内的模组文件夹（如 TenAncientsMod / RepairerMod / ApexAbyssMod 等）
    完整解压至《杀戮尖塔 2》游戏目录下的 mods 文件夹即可：
 
@@ -21,7 +27,7 @@
    - Linux / Steam Deck (Steam)：
      ~/.local/share/Steam/steamapps/common/Slay the Spire 2/mods/
 
-   ※ 覆盖升级提示：八款模组底层 ID 恒定不变，日后更新直接解压覆盖同名文件夹即可无缝保留时间线、图鉴与存档进度。
+   ※ 覆盖升级提示：八款模组底层 ID 恒定不变，日后更新直接再次运行一键脚本或解压覆盖同名文件夹即可无缝保留时间线、图鉴与存档进度。
 
 3. 八部独立资料片一览
 
@@ -37,7 +43,7 @@
    - TaxidermistMod (v2.9.2) ——【缀骸异客：血肉嵌合】(The Fleshweaver: Chimeric Graft)
      行走高塔的博物怪医，以可扩展的活体器官槽为核心，将嫁接、熟化、固定、移回与失活织成多变生物炼金术，辅以孢子菌爆与外科解剖构筑流派；附带百余张手绘卡牌、完整战斗姿态与 6 章纪事。
 
-   - EpigrapherMod (v1.7.2) ——【寻碑游士：朱墨活字】(The Stelewalker: Crimson & Ink)
+   - EpigrapherMod (v1.8.0) ——【寻碑游士：朱墨活字】(The Stelewalker: Crimson & Ink)
      寻访残碑断碣的金石拓碑行者，凭三格青铜活字印盘以八墨四朱演化万千韵律，摹刻敌势、速拓成章，将十二单字直拼为合体【拓片】；附带百张水粉卡池、6 章金石纪事与全先古重逢对白。
 
    - CinderkilnsMod (v0.9.6) ——【烬窑遗火】(The Cinderkilns)
