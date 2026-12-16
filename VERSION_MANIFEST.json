@@ -11,7 +11,7 @@
       "requires_baselib": false,
       "zip_file": "先古归途Mod_TenAncientsMod_v1.3.4.zip",
       "size_bytes": 20693989,
-      "sha256": "b13a3d235dbffc51a16de1184d13858181bc0685cfe4e0f8cafb693a93643b12"
+      "sha256": "e2e32511e542c9a31c77237202fa2c4d8eaa1e8bbe732175cc6601ca82b2486f"
     },
     "SpireOdysseyMod": {
       "version": "2.9.1",
@@ -21,67 +21,67 @@
       "requires_baselib": true,
       "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.9.1.zip",
       "size_bytes": 11824012,
-      "sha256": "d316b5295676afe8f66dcaf6df64e9bd567b1e040f2cb8678d8fcd8b32893bc7"
+      "sha256": "df1739eeb4f90e6947f949675a65764d90f776280440c213396db5cbc75c4c9b"
     },
     "RepairerMod": {
-      "version": "2.11.2",
+      "version": "2.11.3",
       "name_zh": "淬火行者：炉芯相变",
       "name_en": "The Crucible: Core Phase-Shift",
       "zip_prefix": "淬火行者_炉芯相变Mod_RepairerMod",
       "requires_baselib": true,
-      "zip_file": "淬火行者_炉芯相变Mod_RepairerMod_v2.11.2.zip",
-      "size_bytes": 18636211,
-      "sha256": "f7157631e20c2183ebede9295514563726dacb724271dc85c7d6debc88e8485f"
+      "zip_file": "淬火行者_炉芯相变Mod_RepairerMod_v2.11.3.zip",
+      "size_bytes": 18598948,
+      "sha256": "6885f4ab28a140e55c4c03d46a6bdb20b47de109d15cef3086bff0d2f59eba70"
     },
     "TaxidermistMod": {
-      "version": "2.9.3",
+      "version": "2.9.4",
       "name_zh": "缀骸异客：血肉嵌合",
       "name_en": "The Fleshweaver: Chimeric Graft",
       "zip_prefix": "缀骸异客_血肉嵌合Mod_TaxidermistMod",
       "requires_baselib": true,
-      "zip_file": "缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.9.3.zip",
-      "size_bytes": 15359302,
-      "sha256": "e13a077c532e12f15af914e99b195fddba7a8fe1f810d6b2a60d085e99a6de14"
+      "zip_file": "缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.9.4.zip",
+      "size_bytes": 15379661,
+      "sha256": "4720b4e4ab31e1b1e420b68e6beb11a1495c5bee4a25ab9898cbd1f232bc4780"
     },
     "EpigrapherMod": {
-      "version": "1.8.1",
+      "version": "1.8.2",
       "name_zh": "寻碑游士：朱墨活字",
       "name_en": "The Stelewalker: Crimson & Ink",
       "zip_prefix": "寻碑游士_朱墨活字Mod_EpigrapherMod",
       "requires_baselib": true,
-      "zip_file": "寻碑游士_朱墨活字Mod_EpigrapherMod_v1.8.1.zip",
-      "size_bytes": 15879513,
-      "sha256": "ef9e37850a3feacc6fe65867fea132d5ded0d1d702d35f84f0350ac7e6aada41"
+      "zip_file": "寻碑游士_朱墨活字Mod_EpigrapherMod_v1.8.2.zip",
+      "size_bytes": 15840437,
+      "sha256": "33e43537f6ba1e9e135663762957064131869f2f7ea2f47ea97be054c967cbe5"
     },
     "CinderkilnsMod": {
-      "version": "0.9.7",
+      "version": "0.9.8",
       "name_zh": "烬窑遗火",
       "name_en": "The Cinderkilns",
       "zip_prefix": "烬窑遗火Mod_CinderkilnsMod",
       "requires_baselib": true,
-      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.9.7.zip",
-      "size_bytes": 22267272,
-      "sha256": "a7dd9cbf063a4dacc73f0c8a4a7bd826c93b70492335e02eee03f96df86d88b8"
+      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.9.8.zip",
+      "size_bytes": 21463907,
+      "sha256": "ad183805b653a551996282f2f7ebd333dd5842b0b7ba49b74e9160804656ca05"
     },
     "PenumbraMod": {
-      "version": "0.6.6",
+      "version": "0.6.7",
       "name_zh": "晦阁浮影",
       "name_en": "The Penumbra",
       "zip_prefix": "晦阁浮影Mod_PenumbraMod",
       "requires_baselib": true,
-      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.6.6.zip",
-      "size_bytes": 16303444,
-      "sha256": "48a69689875ab28cb41bf4dc6396be98b76874e38fc70c9f8fa749fece150bfa"
+      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.6.7.zip",
+      "size_bytes": 16340089,
+      "sha256": "0a7169ee0080acc90b94e7394f32d3c4894c67e7aa064b0f577f77177f276d4b"
     },
     "ApexAbyssMod": {
-      "version": "0.7.6",
+      "version": "0.7.7",
       "name_zh": "伪穹真渊",
       "name_en": "False Apex, True Abyss",
       "zip_prefix": "伪穹真渊Mod_ApexAbyssMod",
       "requires_baselib": true,
-      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.7.6.zip",
-      "size_bytes": 32951657,
-      "sha256": "80f7c7e76fd605fc170de9bcddbc07244f94efbc2a920bd8cb7460bb5099dbdb"
+      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.7.7.zip",
+      "size_bytes": 32825948,
+      "sha256": "9b5e4333eb9d65792456b06f30b17d02e212fc77e50be34bfbd43ccd6f932ccb"
     }
   }
 }
