@@ -31,10 +31,10 @@
 
 3. 八部独立资料片一览
 
-   - TenAncientsMod (v1.3.3) ——【先古归途】(Ancients' Return)
+   - TenAncientsMod (v1.3.4) ——【先古归途】(Ancients' Return)
      十位隐于断桥、旧窑、陈卤与空戏院的失落先古重返高塔，带来 100 件一物一核的先古遗物（含战局主动造物）、10 篇贯通五纪的时间线纪事与全角色多轮重逢对白。免前置原生运行。
 
-   - SpireOdysseyMod (v2.9.0) ——【尖塔异闻】(Spire Apocrypha)
+   - SpireOdysseyMod (v2.9.1) ——【尖塔异闻】(Spire Apocrypha)
      49 则全角色通用的荒诞奇谭与隐秘寓言，配以全套手绘水粉插画、30 件异闻遗物、15 张专属卡牌与诅咒、3 瓶秘药及「同梦红结」附魔，完整支持多人联机共识表决。
 
    - RepairerMod (v2.11.2) ——【淬火行者：炉芯相变】(The Crucible: Core Phase-Shift)

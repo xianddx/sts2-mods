@@ -2,7 +2,7 @@
 
 > *塔门再度洞开之时，被纪元遗忘的先古、未曾记载的异闻、三位异途攀登者，以及被云雾与深海掩埋的另一重高塔，也随之苏醒。*
 
-> **适配版本**：`Slay the Spire 2 v0.115.0+` ｜ **前置依赖**：`BaseLib v3.4.9+`（《先古归途》免前置） ｜ **支持平台**：Windows / macOS / Linux / Steam Deck ｜ **最近更新**：`2026-12-15`
+> **适配版本**：`Slay the Spire 2 v0.115.0+` ｜ **前置依赖**：`BaseLib v3.4.9+`（《先古归途》免前置） ｜ **支持平台**：Windows / macOS / Linux / Steam Deck ｜ **最近更新**：`2026-12-16`
 
 **《高塔秘卷》（Codex of the Spire）** 是一套面向《杀戮尖塔 2》（*Slay the Spire 2*）打造的八部大型独立资料片。全系列彼此解耦、自由拆装——你可以只挑选最合心意的一部轻装上阵，也可以将八部尽数启用，拼合出一座更辽阔、也更深不可测的高塔。
 
@@ -42,14 +42,14 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
 
 | 资料片 | 定位 | 版本 | 前置依赖 | 一键直下链接 | 体积 | SHA-256 |
 | :--- | :--- | :---: | :---: | :--- | :---: | :---: |
-| **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.3.3` | **免前置原生** | [`⬇️ 先古归途Mod_TenAncientsMod_v1.3.3.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.3.3.zip?raw=1) | 19.73 MB | `6da3811c98cc` |
-| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.9.0` | `BaseLib >= 3.4.9` | [`⬇️ 尖塔异闻Mod_SpireOdysseyMod_v2.9.0.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.9.0.zip?raw=1) | 11.27 MB | `b3456d8b8731` |
-| **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.11.2` | `BaseLib >= 3.4.9` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.11.2.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.11.2.zip?raw=1) | 17.77 MB | `d44475534bd5` |
-| **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.9.3` | `BaseLib >= 3.4.9` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.9.3.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.9.3.zip?raw=1) | 14.65 MB | `bff82200b6e4` |
-| **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v1.8.1` | `BaseLib >= 3.4.9` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v1.8.1.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.8.1.zip?raw=1) | 15.14 MB | `a20532f67d0b` |
-| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.9.7` | `BaseLib >= 3.4.9` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.9.7.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.9.7.zip?raw=1) | 21.24 MB | `9a163809ee51` |
-| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.6.6` | `BaseLib >= 3.4.9` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.6.6.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.6.6.zip?raw=1) | 15.55 MB | `872cffe3f862` |
-| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.7.6` | `BaseLib >= 3.4.9` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.7.6.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.7.6.zip?raw=1) | 31.43 MB | `e37256502ae5` |
+| **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.3.4` | **免前置原生** | [`⬇️ 先古归途Mod_TenAncientsMod_v1.3.4.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.3.4.zip?raw=1) | 19.74 MB | `b13a3d235dbf` |
+| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.9.1` | `BaseLib >= 3.4.9` | [`⬇️ 尖塔异闻Mod_SpireOdysseyMod_v2.9.1.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.9.1.zip?raw=1) | 11.28 MB | `d316b5295676` |
+| **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.11.2` | `BaseLib >= 3.4.9` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.11.2.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.11.2.zip?raw=1) | 17.77 MB | `f7157631e20c` |
+| **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.9.3` | `BaseLib >= 3.4.9` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.9.3.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.9.3.zip?raw=1) | 14.65 MB | `e13a077c532e` |
+| **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v1.8.1` | `BaseLib >= 3.4.9` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v1.8.1.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.8.1.zip?raw=1) | 15.14 MB | `ef9e37850a3f` |
+| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.9.7` | `BaseLib >= 3.4.9` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.9.7.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.9.7.zip?raw=1) | 21.24 MB | `a7dd9cbf063a` |
+| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.6.6` | `BaseLib >= 3.4.9` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.6.6.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.6.6.zip?raw=1) | 15.55 MB | `48a69689875a` |
+| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.7.6` | `BaseLib >= 3.4.9` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.7.6.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.7.6.zip?raw=1) | 31.43 MB | `80f7c7e76fd6` |
 
 > 💡 **单包直下提示**：上表链接均已启用 `?raw=1` 直链，**单击文件名即可直接触发浏览器下载**，无需跳转二级页面再点 Download raw file；另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -57,12 +57,12 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
 
 ### Ⅰ · 世界奇谭与失落先古
 
-#### 1. 先古归途 · *Ancients' Return*（`TenAncientsMod` v1.3.3）
+#### 1. 先古归途 · *Ancients' Return*（`TenAncientsMod` v1.3.4）
 > *沉眠于断桥、旧窑、陈卤坛与空戏院中的十位先古，在千年后重返高塔。*
 
 会自己走路的石阶「拗脊」、百摊负行的「驮罗」、掌拓泥娃的「阿摁」、长居陈卤的「瓮姥」、折翼渡鹭「翘趾」、自拆缝线的鱼医「缝鳃」、独坐满堂的「满座」、葬纸甲虫「呷灰」、两头长虫「褶褶」与吞掉半拍的古钟「拾嗒」齐聚第二、三幕。收录 **100 件一物一核的先古遗物**（含多件可于战局中轻点触发的顶栏主动造物）、**10 篇贯通高塔纪年的时间线纪事**及面向全角色的多轮重逢对白；**免前置原生运行**，无论原版或平行章节、单人或联机皆浑然天成。
 
-#### 2. 尖塔异闻 · *Spire Apocrypha*（`SpireOdysseyMod` v2.9.0）
+#### 2. 尖塔异闻 · *Spire Apocrypha*（`SpireOdysseyMod` v2.9.1）
 > *高塔的问号格里，从来不只藏着规整的交易。*
 
 囊括 **49 则全角色通用的荒诞奇谭与隐秘寓言**，配以全套手绘水粉插画、**30 件异闻遗物**、**15 张专属卡牌与诅咒**、**3 瓶秘药**及「同梦红结」附魔。在意外垂青的恩赐、暗藏玄机的权衡与步步惊心的赌局之间，为漫长攀登添上耐人寻味的暗面世相，且完整支持多人同行时的共识表决。
@@ -103,6 +103,13 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
 
 ## 📝 最近更新 (Release Notes)
 
+### 📅 2026-12-16 · 版本更新：先古归途 v1.3.4、尖塔异闻 v2.9.1
+
+- **先古归途** (`TenAncientsMod` **v1.3.4**)
+  - 新增 PreloadManager 缓存优先与 ResourceLoader 复用加载器及全模型缺失资源兜底，消除纪元插画与遗物大图未缓存警告；补齐单装环境（未安装寻碑游士）先古通用对话回退与历史年表稀疏 EraPosition 5/6 槽位精确匹配，修复主动遗物下拉气泡退场动画清理与防点击穿透，并移除 sts2.dll v0.115.0 已废弃的 RunManager._state 反射字段
+- **尖塔异闻** (`SpireOdysseyMod` **v2.9.1**)
+  - 新增本模组专属缓存优先纹理/事件立绘加载补丁与事件房间预加载存在性过滤，补齐 SpireOdysseyPotionModel.CustomLargeImagePath 覆写修复药水检视大图回退缺失占位图问题；修复联机《双颈兽栏》远端队友升级误弹本地预览层与中途读档绳索状态恢复，增强地图节点动态改写后的路标/动画保态与联机投票刷新，并防止跨幕信物直接发放时在当幕提前触发续篇事件
+
 ### 📅 2026-12-15 · 版本更新：缀骸异客：血肉嵌合 v2.9.3、寻碑游士：朱墨活字 v1.8.1、烬窑遗火 v0.9.7、晦阁浮影 v0.6.6、伪穹真渊 v0.7.6
 
 - **缀骸异客：血肉嵌合** (`TaxidermistMod` **v2.9.3**)
@@ -142,14 +149,6 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
   - 修复晦阁 24 只怪物状态机 advance_mode=1 寻路阻断导致的招式丢帧、同场多只同种怪呼吸锁步、0.95s 死亡倒地完整演出与 FMOD 死亡音效恢复、NMonsterDeathVfx 消融前骨骼冻结及 BaseLib 根节点隔离
 - **伪穹真渊** (`ApexAbyssMod` **v0.7.4**)
   - 修复伪穹真渊 17 只怪物状态机 advance_mode=1 寻路阻断导致的招式丢帧、同场多只同种怪呼吸锁步、0.95s 死亡倒地完整演出与 FMOD 死亡音效恢复（兼容多血条与先驱假死坍塌）、NMonsterDeathVfx 消融前骨骼冻结及 BaseLib 根节点隔离
-
-### 📅 2026-12-15 · 烬窑遗火 v0.9.5：多宝格坍塌落位与全幕漏洞修复、数值与负面机制全面校准
-
-- **烬窑遗火** (`CinderkilnsMod` **v0.9.5**)
-  - 修复多宝格四器倒塌后因误用全局屏幕 Y 坐标导致怪物掉出屏幕底部无法点击的问题（重构为 _enemyContainer 本地坐标系全 24 种击杀顺序零重叠落位并刷新碰撞箱与木架倾塌视觉）
-  - 补齐四场自定义槽位遭遇的 Slots 覆写（修复泣蜡新娘重塑喜童悬空于屏幕中央的问题并优化碰撞箱间距），隔离 BaseLib 死亡动画对双轨 AnimationTree 的报错接管并补齐死亡音效
-  - 修复空鸣钟蓄鸣敌方回合中途隐式强化队友造成的意图伤害不符、饕书瓮跨回合救牌减费失效与满手牌误抽、镇墓兽第 2 回合破防惊醒反遭重扑惩罚及跨回合抽牌减益叠层误清
-  - 对标原版第二幕（巢穴 Hive）全面重调偏弱与纯负面怪物威胁：赋予悬音槌主动击钟攻击与失准伤害阈值、重做窑变脊兽青寒/赤燥双釉为持续整回合的攻防双向压制与紫金力量成长、收紧空鸣钟眩耳限牌（1层限4张/2层限3张）与吸音震击、提高芯火抗碎伤阈值并让盲司灯在幼鼠阵亡后拾芯引爆浸油、补齐生泥巨像与合卺双盏循环力量成长及锁金匣催账加力
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 
