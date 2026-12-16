@@ -44,12 +44,12 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
 | :--- | :--- | :---: | :---: | :--- | :---: | :---: |
 | **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.3.5` | **免前置原生** | [`⬇️ 先古归途Mod_TenAncientsMod_v1.3.5.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.3.5.zip?raw=1) | 19.74 MB | `2171c39ee69b` |
 | **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.9.2` | `BaseLib >= 3.4.9` | [`⬇️ 尖塔异闻Mod_SpireOdysseyMod_v2.9.2.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.9.2.zip?raw=1) | 11.28 MB | `38187c93ca15` |
-| **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.11.4` | `BaseLib >= 3.4.9` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.11.4.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.11.4.zip?raw=1) | 17.74 MB | `895d0f0e27ab` |
-| **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.9.5` | `BaseLib >= 3.4.9` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.9.5.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.9.5.zip?raw=1) | 14.67 MB | `7b0ceb3a7590` |
-| **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v1.8.3` | `BaseLib >= 3.4.9` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v1.8.3.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.8.3.zip?raw=1) | 15.11 MB | `ecd745a60142` |
-| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.9.9` | `BaseLib >= 3.4.9` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.9.9.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.9.9.zip?raw=1) | 20.37 MB | `2eac9c2ae7a1` |
-| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.6.8` | `BaseLib >= 3.4.9` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.6.8.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.6.8.zip?raw=1) | 15.56 MB | `a09f27c7e342` |
-| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.7.8` | `BaseLib >= 3.4.9` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.7.8.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.7.8.zip?raw=1) | 21.53 MB | `e710fe0f5766` |
+| **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.11.5` | `BaseLib >= 3.4.9` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.11.5.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.11.5.zip?raw=1) | 17.74 MB | `6b0822787996` |
+| **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.9.6` | `BaseLib >= 3.4.9` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.9.6.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.9.6.zip?raw=1) | 14.65 MB | `f316231dc4ac` |
+| **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v1.8.4` | `BaseLib >= 3.4.9` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v1.8.4.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.8.4.zip?raw=1) | 15.11 MB | `adec9bd9188c` |
+| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.9.10` | `BaseLib >= 3.4.9` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.9.10.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.9.10.zip?raw=1) | 20.46 MB | `3e6649737db4` |
+| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.6.9` | `BaseLib >= 3.4.9` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.6.9.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.6.9.zip?raw=1) | 15.62 MB | `0b29e1228030` |
+| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.7.9` | `BaseLib >= 3.4.9` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.7.9.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.7.9.zip?raw=1) | 21.55 MB | `19ea2846497a` |
 
 > 💡 **单包直下提示**：上表链接均已启用 `?raw=1` 直链，**单击文件名即可直接触发浏览器下载**，无需跳转二级页面再点 Download raw file；另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -69,39 +69,54 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
 
 ### Ⅱ · 三位异途攀登者
 
-#### 3. 淬火行者：炉芯相变 · *The Crucible: Core Phase-Shift*（`RepairerMod` v2.11.4）
+#### 3. 淬火行者：炉芯相变 · *The Crucible: Core Phase-Shift*（`RepairerMod` v2.11.5）
 > *自第七底层冷寂管井重返高塔的淬火行者，胸口跳动着一枚随时可能过载的黄铜炉芯。*
 
 独创环绕能量球的**七阶黄铜压力表盘**，在「低温蓄势、均衡稳态、高温沸腾」三境之间精准控温，借**废料淬炼**与**相变热震**在厚重防御与骤然爆发间反复腾挪；全套手绘水粉卡面与立绘、完整战斗姿态动画、**6 章时间线纪事**及全先古专属对白一应俱全。
 
-#### 4. 缀骸异客：血肉嵌合 · *The Fleshweaver: Chimeric Graft*（`TaxidermistMod` v2.9.5）
+#### 4. 缀骸异客：血肉嵌合 · *The Fleshweaver: Chimeric Graft*（`TaxidermistMod` v2.9.6）
 > *提着标本瓮与银柳叶刀游走菌丛的缀骸异客，万物生灵在他眼中皆可拆解与重塑。*
 
 围绕随战局扩张的**活体器官槽**展开，将**嫁接、熟化、固定、移回、失活**织成步步为营的生物炼金术，辅以**孢子菌爆**与**外科解剖**衍生出迥异流派；完整收录百余张精炼手绘卡牌、10 件职业遗物、3 瓶秘药、战斗姿态动画与 **6 章手绘纪事**。
 
-#### 5. 寻碑游士：朱墨活字 · *The Stelewalker: Crimson & Ink*（`EpigrapherMod` v1.8.3）
+#### 5. 寻碑游士：朱墨活字 · *The Stelewalker: Crimson & Ink*（`EpigrapherMod` v1.8.4）
 > *寻访残碑断碣的金石寻碑游士，不凭蛮力破敌，而以铜印朱墨落纸成帖。*
 
 独创**三格青铜活字印盘**，以「八枚墨字」与「四枚朱印」演化万千组合韵律——**摹刻**敌势、**速拓**成章，将十二单字直拼为动态合体【拓片】一挥而就；完整配备百张水粉卡池、专属遗物药水、**6 章金石纪事**与全先古专属重逢对白。
 
 ### Ⅲ · 平行章节与隐秘终局
 
-#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.9.9）
+#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.9.10）
 > *踏入第二幕时，或许会推开另一扇尚带余温的窑门。*
 
 以金缮裂瓷、窑变火候与沉寂陶俑构筑起与原版并行的第二幕**「烬窑」**。收录 **20 场全新遭遇**、**31 位手绘动态怪物**（含 3 组精英与 3 位风格鲜明的守关首领）及 **8 则古窑金缮奇遇**，与原版图鉴及多人难度曲线浑然相融，让每一次中段攀登都多出截然不同的破局乐趣。
 
-#### 7. 晦阁浮影 · *The Penumbra*（`PenumbraMod` v0.6.8）
+#### 7. 晦阁浮影 · *The Penumbra*（`PenumbraMod` v0.6.9）
 > *荣耀看台的繁华背面，是水银侧镜廊、擒纵钟楼与天鹅绒折幕后的静谧后台。*
 
 作为与原版第三幕并行的镜面章节**「晦阁」**，收录 **18 场独立遭遇**、**24 位风格诡丽的动态手绘怪物**（含三大首领**恐惧模式专属强化与支配词条**）、自然混入第三幕事件池的 **8 则后台奇遇**、**6 件事件遗物**、**3 种卡牌附魔**与零字状态牌【空拍】；在光影错位与节拍停顿间，赋予高塔末段诡谲的节奏张力。
 
-#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.7.8）
+#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.7.9）
 > *第三幕的帷幕落下，攀登真的结束了吗？*
 
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-16 · 三角色与三变体怪物骨骼动画深度质检修复：消除斗篷脱节、炉芯条纹失真与全75套蒙皮折叠
+
+- **淬火行者：炉芯相变** (`RepairerMod` **v2.11.5**)
+  - 修复过热/过冷炉芯贴图合成条纹失真（改用原手绘核心高保真镜像融合），升级披风/辫穗/前裙/护胯为Branch C径向铰接焊接并将双上臂改为刚性球头枢轴，彻底消除攻击三角面折叠与5处未焊接层
+- **缀骸异客：血肉嵌合** (`TaxidermistMod` **v2.9.6**)
+  - 修复背后斗篷在攻击/施法/受击时与躯干脱节悬空（扩展肩背内衬遮挡区并锚定胸骨权重），升级下摆/围裙为Branch C径向焊接并将双上臂改为刚性球头枢轴，彻底消除attack_apex三角面折叠与5处未焊接层
+- **寻碑游士：朱墨活字** (`EpigrapherMod` **v1.8.4**)
+  - 升级发丝/裙摆/飘带/狼毫笔锋为Branch C径向铰接焊接并将双上臂改为刚性球头枢轴，彻底消除攻击/施法/格挡全部10处上臂蒙皮折叠与过拉伸
+- **烬窑遗火** (`CinderkilnsMod` **v0.9.10**)
+  - 将盲司灯油火、底碗灵气、花瓶灰羽、顶杯蓝火、倒悬烛焰、抬轿鬼火/长矛火及烛泪新娘烛焰共9组熄灭型火焰/蒸汽层改为灯芯枢轴刚性绑定，彻底消除死亡缩放时的三角面折叠
+- **晦阁浮影** (`PenumbraMod` **v0.6.9**)
+  - 优化Branch C径向焊接最小距离自适应并将朱笔锋、水银胸衣、提词风箱移出跨脊柱分支，修复3组未焊接柔性层并保持全24怪战斗零蒙皮折叠
+- **伪穹真渊** (`ApexAbyssMod` **v0.7.9**)
+  - 将饲火幼灵背脊三燃烛改为烛基枢轴刚性绑定，彻底消除死亡熄灭与相变时的26处三角面折叠与过拉伸，实现全17怪零未焊接层与零蒙皮折叠
 
 ### 📅 2026-12-16 · 《高塔秘卷》八部全量优化升级：零记忆UI三角色拉齐、先古流派防稀释、事件极简与可视诊断、零未缓存贴图告警与伪穹真渊22MB无损级瘦身
 
@@ -160,11 +175,6 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
   - 三层直觉可视化与全12字叠字合文重构：1.印盘HUD新增字块实时数值/叠字质变双色微标、相邻与隔格鎏金合文框、三绝帖朱金流光框、底栏总效与余墨预览条，支持CardHoverTip悬停直出动态《拓片》真卡预览与点击全屏检视已打出拓片历史；敌方意图上方实时显示【摹刻】落字印章（凑叠字/三绝自动鎏金高亮），修复拖拽瞄准切目标实时刷新并加入手牌凑叠字金框共鸣；2.补齐全8墨字+4朱字叠字(2+)质变机制（双锋先挂易伤、双云阶梯回能、双渊附虚弱、双冥爆负面、双月回手本回合减1费、双莲不耗活力打全体活力伤、双燎先挂全体易伤、多幽阶梯倍增、双归保送下帖升级），保留【月】与【乌金拓】专属保留定位；3.印盘新增回合末【余墨驻韵】（每枚墨字+2盾、朱字+2活力），松绑【速拓】完整保留笔力与叠字效果，将【笔力】贯通全部六大数值墨字，下调四象重击摹渊阈值至15，并升级《刻锋击+》《急就章》《云起+》叠字联动
 - **晦阁浮影** (`PenumbraMod` **v0.6.5**)
   - 补齐五场槽位遭遇 Slots 覆写与非重叠坐标（修复水银伶后重凝虚影飘至屏幕中心与重铸字盘错位）；修复对吊双丑高空碰撞框/血条脱节与同血量双落地、水银伶后重凝虚影双重 RollMove 同相错拍、无首绒偶与钟摆双卫意图 UI 未刷新；对标原版荣耀强化窃拍鼠、绒偶与侧镜（>=8 溢甲阈值）、对吊双丑、追光师、弧光风箱与铸字匠开局压迫力。
-
-### 📅 2026-12-15 · 伪穹真渊 v0.7.5：第四幕入场流程死锁根治、幕间回血对齐、原版手绘入幕演出重制与建筑师 A10 定界校准
-
-- **伪穹真渊** (`ApexAbyssMod` **v0.7.5**)
-  - 建筑师进阶 10（A10）下【立面定界】单回合上限同步调为 25%；修复三幕末 TheArchitect.WinRun 被 EventSynchronizer._pendingOptionTasks 追踪引发 EventRoom.Exit 自锁导致入场动画结束后无法进入第四幕的严重 Bug（同步彻底去除入幕与顶栏浮窗 ToSignal 协程）；补齐第四幕幕间回血（A0-A1 回满、A2+ 与恐惧模式回复缺失生命的 80% 及联机阵亡复苏）；采用原版真实 NCard 任务牌、原版手绘铁链与碎裂贴图、手绘水粉封印圆章、对开水粉阈界门徽与原版水粉笔刷遮罩重制入幕动画；并修复主菜单继续游戏面板第四幕越界、RoomSet.FromSave 空集合反序列化报错、恐惧模式误塞第 4 张进阶之灾及荒疫蚀印词条缺失
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 
