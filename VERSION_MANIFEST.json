@@ -4,24 +4,24 @@
   "min_baselib_version": "3.4.9",
   "mods": {
     "TenAncientsMod": {
-      "version": "1.4.0",
+      "version": "1.4.1",
       "name_zh": "先古归途",
       "name_en": "Ancients' Return",
       "zip_prefix": "先古归途Mod_TenAncientsMod",
       "requires_baselib": false,
-      "zip_file": "先古归途Mod_TenAncientsMod_v1.4.0.zip",
-      "size_bytes": 23253586,
-      "sha256": "402242912618ef47795b356783510754aaa495f7c0a9fbaac134439f60258668"
+      "zip_file": "先古归途Mod_TenAncientsMod_v1.4.1.zip",
+      "size_bytes": 23254842,
+      "sha256": "7c2db471c249a56e5ec2fdf88a1452583329783c1721c54ac47910405e5fcd64"
     },
     "SpireOdysseyMod": {
-      "version": "2.10.0",
+      "version": "2.10.1",
       "name_zh": "尖塔异闻",
       "name_en": "Spire Apocrypha",
       "zip_prefix": "尖塔异闻Mod_SpireOdysseyMod",
       "requires_baselib": true,
-      "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.10.0.zip",
-      "size_bytes": 14435571,
-      "sha256": "525d8d516b7c085662fda5c55535366dcbbb5a79d51246b7bc5ec8608a2cdece"
+      "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.10.1.zip",
+      "size_bytes": 14436910,
+      "sha256": "5dc118357174f59bded4ba4da8d3384eed11a09b216dd417624d4806646a5a33"
     },
     "RepairerMod": {
       "version": "2.12.0",
@@ -54,34 +54,34 @@
       "sha256": "19e6a0431cfcdcbe43f5ad3e4da5bb749227640fbd97b33e836a8bf614e37851"
     },
     "CinderkilnsMod": {
-      "version": "0.10.0",
+      "version": "0.10.1",
       "name_zh": "烬窑遗火",
       "name_en": "The Cinderkilns",
       "zip_prefix": "烬窑遗火Mod_CinderkilnsMod",
       "requires_baselib": true,
-      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.10.0.zip",
-      "size_bytes": 25370273,
-      "sha256": "bf37f8ba6933524bfb88fd26c9b026fcf7e5a7b8f095d207a849400de7b3466d"
+      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.10.1.zip",
+      "size_bytes": 25372049,
+      "sha256": "3d3eff31a0a7e2dbe89897351414b87857d9cb09b91ed17d7c8312ad5fc5148b"
     },
     "PenumbraMod": {
-      "version": "0.7.0",
+      "version": "0.7.1",
       "name_zh": "晦阁浮影",
       "name_en": "The Penumbra",
       "zip_prefix": "晦阁浮影Mod_PenumbraMod",
       "requires_baselib": true,
-      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.7.0.zip",
-      "size_bytes": 19915291,
-      "sha256": "c1174cee34ae2fa4a9b51f45287ae3e9b1249981f20e882ae259ea2c5600a793"
+      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.7.1.zip",
+      "size_bytes": 19916635,
+      "sha256": "88acd1af2ce45d266037814db4059557d2433d7c666043bd4b6071967649efdd"
     },
     "ApexAbyssMod": {
-      "version": "0.8.1",
+      "version": "0.8.2",
       "name_zh": "伪穹真渊",
       "name_en": "False Apex, True Abyss",
       "zip_prefix": "伪穹真渊Mod_ApexAbyssMod",
       "requires_baselib": true,
-      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.8.1.zip",
-      "size_bytes": 28150902,
-      "sha256": "cf74f04ef28fd11ad992630469656f102fa364c668fae7d3bd7d0f8b896b2d5d"
+      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.8.2.zip",
+      "size_bytes": 28152833,
+      "sha256": "c16439fbd9d4bb135737f3f08faa7d41217e1b6d22f01bb64b833679b06baeb7"
     }
   }
 }
