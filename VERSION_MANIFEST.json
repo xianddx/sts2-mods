@@ -44,14 +44,14 @@
       "sha256": "50c14ba61ace6fbdff02cd743e7a8d6c705c980269c0b31097abb4c094e372f2"
     },
     "EpigrapherMod": {
-      "version": "1.9.1",
+      "version": "2.0.0",
       "name_zh": "寻碑游士：朱墨活字",
       "name_en": "The Stelewalker: Crimson & Ink",
       "zip_prefix": "寻碑游士_朱墨活字Mod_EpigrapherMod",
       "requires_baselib": true,
-      "zip_file": "寻碑游士_朱墨活字Mod_EpigrapherMod_v1.9.1.zip",
-      "size_bytes": 18705585,
-      "sha256": "ed24c561b55789fb04538b89e71e5850004af40d0f78fa1f7f23a176b05f397f"
+      "zip_file": "寻碑游士_朱墨活字Mod_EpigrapherMod_v2.0.0.zip",
+      "size_bytes": 18706596,
+      "sha256": "1540eeeae1782fbda5191e11ff2dc687b90b87982372bf27a0eae1e90a1635e7"
     },
     "CinderkilnsMod": {
       "version": "0.10.2",
