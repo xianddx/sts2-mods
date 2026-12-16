@@ -74,14 +74,14 @@
       "sha256": "b794d207949551661cf95b34570350561799770f7deef02abd362aef1dd48b8c"
     },
     "ApexAbyssMod": {
-      "version": "0.8.2",
+      "version": "0.8.3",
       "name_zh": "伪穹真渊",
       "name_en": "False Apex, True Abyss",
       "zip_prefix": "伪穹真渊Mod_ApexAbyssMod",
       "requires_baselib": true,
-      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.8.2.zip",
-      "size_bytes": 28151144,
-      "sha256": "42aaf1facece7724faadc4449a7b417339ef1e0494ace4e28505d4e65b7cbca9"
+      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.8.3.zip",
+      "size_bytes": 28152831,
+      "sha256": "46c678d2bab00c5a4eb7f34311bdc1bccb8eeabb49106c02cfb2f618ad7d38e1"
     }
   }
 }
