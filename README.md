@@ -46,7 +46,7 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
 | **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.4.2` | **免前置原生** | [`⬇️ 先古归途Mod_TenAncientsMod_v1.4.2.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.4.2.zip?raw=1) | 23.06 MB | `c9f0a9b493ee` |
 | **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.10.2` | `BaseLib >= 3.4.9` | [`⬇️ 尖塔异闻Mod_SpireOdysseyMod_v2.10.2.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.10.2.zip?raw=1) | 14.20 MB | `39e9128417a4` |
 | **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.12.1` | `BaseLib >= 3.4.9` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.12.1.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.12.1.zip?raw=1) | 20.08 MB | `ff1a54da2f0c` |
-| **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.10.1` | `BaseLib >= 3.4.9` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.10.1.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.10.1.zip?raw=1) | 17.18 MB | `f343f32017c8` |
+| **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.11.0` | `BaseLib >= 3.4.9` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.11.0.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.11.0.zip?raw=1) | 17.19 MB | `50c14ba61ace` |
 | **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v1.9.1` | `BaseLib >= 3.4.9` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v1.9.1.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v1.9.1.zip?raw=1) | 17.84 MB | `ed24c561b557` |
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.10.2` | `BaseLib >= 3.4.9` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.10.2.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.10.2.zip?raw=1) | 25.07 MB | `ee68b9dc1a79` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.7.2` | `BaseLib >= 3.4.9` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.7.2.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.7.2.zip?raw=1) | 20.70 MB | `97d3c1f629b8` |
@@ -75,7 +75,7 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
 
 独创环绕能量球的**七阶黄铜压力表盘**，在「低温蓄势、均衡稳态、高温沸腾」三境之间精准控温，借**废料淬炼**与**相变热震**在厚重防御与骤然爆发间反复腾挪；全套手绘水粉卡面与立绘、完整战斗姿态动画、**6 章时间线纪事**及全先古专属对白一应俱全。
 
-#### 4. 缀骸异客：血肉嵌合 · *The Fleshweaver: Chimeric Graft*（`TaxidermistMod` v2.10.1）
+#### 4. 缀骸异客：血肉嵌合 · *The Fleshweaver: Chimeric Graft*（`TaxidermistMod` v2.11.0）
 > *提着标本瓮与银柳叶刀游走菌丛的缀骸异客，万物生灵在他眼中皆可拆解与重塑。*
 
 围绕随战局扩张的**活体器官槽**展开，将**嫁接、熟化、固定、移回、失活**织成步步为营的生物炼金术，辅以**孢子菌爆**与**外科解剖**衍生出迥异流派；完整收录百余张精炼手绘卡牌、10 件职业遗物、3 瓶秘药、战斗姿态动画与 **6 章手绘纪事**。
@@ -103,6 +103,11 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-17 · 缀骸异客 v2.11.0：奇美拉缝合与双轨喂养体系重制
+
+- **缀骸异客：血肉嵌合** (`TaxidermistMod` **v2.11.0**)
+  - 实装招牌【奇美拉缝合与双轨喂养体系】（培育两枚器官由切片或缝合牌合成为永不自动脱落的奇美拉，左槽保留主体嫁接、右槽化为利爪/甲壳/菌丝词缀，由解剖切片与每回合首波菌爆双轨喂养维持）、重做三张构筑质变远古牌（远古裂魂爪无限叠词缀、进化奇点菌爆失血转格挡、万象解剖台解剖嫁接牌直入器官槽）、升级器官槽 HUD 供体三色圆徽与实时词缀预览，并打磨培养皿阵列、器官保存液、基因嵌合、活体剥离等核心牌与遗物数值。
 
 ### 📅 2026-12-17 · 全系列 44 首原创配乐 v2.0 逐曲重谱与温暖室内乐/交响母带重制
 
@@ -143,11 +148,6 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
   - 修复金缮师【金漆封胎】在多人联机下跨玩家批量调用 AfflictAndPreview 抛出异常导致敌方回合中断与状态不同步的问题；修复联机事件房间切换时 BGM 控制器访问 LocalMutableEvent 的越界异常及图鉴直接读取能力描述时的动态变量注入
 - **晦阁浮影** (`PenumbraMod` **v0.7.1**)
   - 修复多人联机事件房间切换时 BGM 控制器访问 LocalMutableEvent 的越界异常，并补齐图鉴直接读取能力描述时的动态变量注入
-
-### 📅 2026-12-17 · 伪穹真渊 v0.8.1：双终局首领微削调优、涅奥一二阶诅咒互换与 4A 净空篝火升级
-
-- **伪穹真渊** (`ApexAbyssMod` **v0.8.1**)
-  - 微降 4A【建筑师】（620/680/750 血，星轨齐射减 1 段，秩序律令步长放宽至 6/5，立面定界 35%/32%/28%）及 8 只想象之兽（约 -10% 血量，升阶回血 25%/35%）与 4B【枯疫之母·涅奥】（三管血 350+380+410 / 385+425+460 / 420+470+510，汲血/丝雨/齐射/狂潮多段微降）数值压力；将涅奥第一、二阶段逆向赐福诅咒池互换（开场毒茶/饥渴根须/蚀骨毒液，二阶枯疫之喉/丝线收束/深海重压）并豁免丝线收束的状态牌计数、下调前期饥渴根须门槛与毒茶加力；为 4A【净空篝火】新增不占行动的免费已升级稀有牌 3 选 1【校阅遗落原稿】及【净空温养】（+12 最大生命并回满）、【银笔校订】（升 2 张）、【焚毁废稿】（删 1 张）。
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 

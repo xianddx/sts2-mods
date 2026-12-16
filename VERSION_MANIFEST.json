@@ -34,14 +34,14 @@
       "sha256": "ff1a54da2f0ccc4d7b1645a1376b42d349209233bebcb0eb00f0006c1245fcc3"
     },
     "TaxidermistMod": {
-      "version": "2.10.1",
+      "version": "2.11.0",
       "name_zh": "缀骸异客：血肉嵌合",
       "name_en": "The Fleshweaver: Chimeric Graft",
       "zip_prefix": "缀骸异客_血肉嵌合Mod_TaxidermistMod",
       "requires_baselib": true,
-      "zip_file": "缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.10.1.zip",
-      "size_bytes": 18018425,
-      "sha256": "f343f32017c8526027dfe9cb26e4c6182bd91917ef920c77b3751c67cd75889e"
+      "zip_file": "缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.11.0.zip",
+      "size_bytes": 18028857,
+      "sha256": "50c14ba61ace6fbdff02cd743e7a8d6c705c980269c0b31097abb4c094e372f2"
     },
     "EpigrapherMod": {
       "version": "1.9.1",
