@@ -4,84 +4,84 @@
   "min_baselib_version": "3.4.9",
   "mods": {
     "TenAncientsMod": {
-      "version": "1.3.4",
+      "version": "1.3.5",
       "name_zh": "先古归途",
       "name_en": "Ancients' Return",
       "zip_prefix": "先古归途Mod_TenAncientsMod",
       "requires_baselib": false,
-      "zip_file": "先古归途Mod_TenAncientsMod_v1.3.4.zip",
-      "size_bytes": 20693989,
-      "sha256": "e2e32511e542c9a31c77237202fa2c4d8eaa1e8bbe732175cc6601ca82b2486f"
+      "zip_file": "先古归途Mod_TenAncientsMod_v1.3.5.zip",
+      "size_bytes": 20700621,
+      "sha256": "2171c39ee69bb24eb4efa2c7a18aab794d7e310a4e0ff5ef9986dd529b81041f"
     },
     "SpireOdysseyMod": {
-      "version": "2.9.1",
+      "version": "2.9.2",
       "name_zh": "尖塔异闻",
       "name_en": "Spire Apocrypha",
       "zip_prefix": "尖塔异闻Mod_SpireOdysseyMod",
       "requires_baselib": true,
-      "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.9.1.zip",
-      "size_bytes": 11824012,
-      "sha256": "df1739eeb4f90e6947f949675a65764d90f776280440c213396db5cbc75c4c9b"
+      "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.9.2.zip",
+      "size_bytes": 11826859,
+      "sha256": "38187c93ca15f69cee687d827c88f64d22789038870a054a7c6b94ae575df1a6"
     },
     "RepairerMod": {
-      "version": "2.11.3",
+      "version": "2.11.4",
       "name_zh": "淬火行者：炉芯相变",
       "name_en": "The Crucible: Core Phase-Shift",
       "zip_prefix": "淬火行者_炉芯相变Mod_RepairerMod",
       "requires_baselib": true,
-      "zip_file": "淬火行者_炉芯相变Mod_RepairerMod_v2.11.3.zip",
-      "size_bytes": 18598948,
-      "sha256": "6885f4ab28a140e55c4c03d46a6bdb20b47de109d15cef3086bff0d2f59eba70"
+      "zip_file": "淬火行者_炉芯相变Mod_RepairerMod_v2.11.4.zip",
+      "size_bytes": 18600363,
+      "sha256": "895d0f0e27ab26b9c379050e14ecb0dd138503a2c1410e5b901b851d2867c018"
     },
     "TaxidermistMod": {
-      "version": "2.9.4",
+      "version": "2.9.5",
       "name_zh": "缀骸异客：血肉嵌合",
       "name_en": "The Fleshweaver: Chimeric Graft",
       "zip_prefix": "缀骸异客_血肉嵌合Mod_TaxidermistMod",
       "requires_baselib": true,
-      "zip_file": "缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.9.4.zip",
-      "size_bytes": 15379661,
-      "sha256": "4720b4e4ab31e1b1e420b68e6beb11a1495c5bee4a25ab9898cbd1f232bc4780"
+      "zip_file": "缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.9.5.zip",
+      "size_bytes": 15380367,
+      "sha256": "7b0ceb3a7590977938166622f4e98bafa823a862d09b8b71f86d19626a9a01ae"
     },
     "EpigrapherMod": {
-      "version": "1.8.2",
+      "version": "1.8.3",
       "name_zh": "寻碑游士：朱墨活字",
       "name_en": "The Stelewalker: Crimson & Ink",
       "zip_prefix": "寻碑游士_朱墨活字Mod_EpigrapherMod",
       "requires_baselib": true,
-      "zip_file": "寻碑游士_朱墨活字Mod_EpigrapherMod_v1.8.2.zip",
-      "size_bytes": 15840437,
-      "sha256": "33e43537f6ba1e9e135663762957064131869f2f7ea2f47ea97be054c967cbe5"
+      "zip_file": "寻碑游士_朱墨活字Mod_EpigrapherMod_v1.8.3.zip",
+      "size_bytes": 15840119,
+      "sha256": "ecd745a60142aca7bfd8a061fdee37d456f23e2448d901fcfac9a72a8b75c787"
     },
     "CinderkilnsMod": {
-      "version": "0.9.8",
+      "version": "0.9.9",
       "name_zh": "烬窑遗火",
       "name_en": "The Cinderkilns",
       "zip_prefix": "烬窑遗火Mod_CinderkilnsMod",
       "requires_baselib": true,
-      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.9.8.zip",
-      "size_bytes": 21463907,
-      "sha256": "ad183805b653a551996282f2f7ebd333dd5842b0b7ba49b74e9160804656ca05"
+      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.9.9.zip",
+      "size_bytes": 21358278,
+      "sha256": "2eac9c2ae7a17f88e295eea8cd20ad6ce54566df0b60406b43422acd1d2defcc"
     },
     "PenumbraMod": {
-      "version": "0.6.7",
+      "version": "0.6.8",
       "name_zh": "晦阁浮影",
       "name_en": "The Penumbra",
       "zip_prefix": "晦阁浮影Mod_PenumbraMod",
       "requires_baselib": true,
-      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.6.7.zip",
-      "size_bytes": 16340089,
-      "sha256": "0a7169ee0080acc90b94e7394f32d3c4894c67e7aa064b0f577f77177f276d4b"
+      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.6.8.zip",
+      "size_bytes": 16314501,
+      "sha256": "a09f27c7e342e6d920f37c5e039bdf21b967f92214bc76d1546315e0355b84ca"
     },
     "ApexAbyssMod": {
-      "version": "0.7.7",
+      "version": "0.7.8",
       "name_zh": "伪穹真渊",
       "name_en": "False Apex, True Abyss",
       "zip_prefix": "伪穹真渊Mod_ApexAbyssMod",
       "requires_baselib": true,
-      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.7.7.zip",
-      "size_bytes": 32825948,
-      "sha256": "9b5e4333eb9d65792456b06f30b17d02e212fc77e50be34bfbd43ccd6f932ccb"
+      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.7.8.zip",
+      "size_bytes": 22571739,
+      "sha256": "e710fe0f5766292005ab74925dbb009ff29c4b8412f776b1a6c5c09422957494"
     }
   }
 }
