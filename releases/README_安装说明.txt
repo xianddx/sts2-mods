@@ -10,7 +10,7 @@
 
 2. 安装与无损升级方式
    【推荐：一键自动寻路安装 / 增量更新（免逐个点击下载与手动翻找目录）】
-   - 公开仓库首页（https://github.com/xianddx/sls2-mods）根目录内置全平台一键自动安装与增量更新脚本：
+   - 公开仓库首页（https://github.com/xianddx/sts2-mods）根目录内置全平台一键自动安装与增量更新脚本：
      * Windows：下载并双击「一键安装或更新高塔秘卷Mod_Windows.bat」（推荐留存桌面，日后双击即可一键检查并增量更新），或按首页说明执行一行 PowerShell 命令直装。
      * macOS / Linux / Steam Deck：按首页说明在终端粘贴一行命令（或运行「一键安装或更新高塔秘卷Mod_macOS_Linux.command」）即可自动定位游戏 mods 目录并校验安装。
 
@@ -46,13 +46,13 @@
    - EpigrapherMod (v2.0.1) ——【寻碑游士：朱墨活字】(The Stelewalker: Crimson & Ink)
      寻访残碑断碣的金石拓碑行者，凭三格青铜活字印盘以八墨四朱演化万千韵律，摹刻敌势、速拓成章，将十二单字直拼为合体【拓片】；附带百张水粉卡池、6 章金石纪事与全先古重逢对白。
 
-   - CinderkilnsMod (v0.10.4) ——【烬窑遗火】(The Cinderkilns)
+   - CinderkilnsMod (v0.10.5) ——【烬窑遗火】(The Cinderkilns)
      与原版并行的第二幕「烬窑」：金缮裂瓷与窑变火候交织出 20 场全新遭遇、31 位手绘动态怪物及 8 则古窑奇遇，无缝融入图鉴与联机曲线。
 
-   - PenumbraMod (v0.7.4) ——【晦阁浮影】(The Penumbra)
+   - PenumbraMod (v0.7.5) ——【晦阁浮影】(The Penumbra)
      荣耀看台背面的平行第三幕「晦阁」：穿行于水银侧镜廊、擒纵钟楼与折幕后台，迎战 18 场独立遭遇、24 位诡丽手绘怪物、三大首领恐惧模式强化与支配、8 则后台奇遇、6 件事件遗物、3 种附魔与零字状态牌【空拍】。
 
-   - ApexAbyssMod (v0.8.6) ——【伪穹真渊】(False Apex, True Abyss)
+   - ApexAbyssMod (v0.8.7) ——【伪穹真渊】(False Apex, True Abyss)
      高塔之外的双线第四幕终局：借三道隐秘烙印与活体任务牌在云端「穹顶」与深海「塔底」之间抉择命运，通关更可逐格点亮全 9 位角色共 18 幅全屏 6 分镜手绘结局画卷。
 
 4. 单人模式可选刷新率配置（多人联机自动锁定默认值防失步）

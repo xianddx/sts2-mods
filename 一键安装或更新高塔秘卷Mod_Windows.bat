@@ -31,7 +31,7 @@ $CANONICAL_MODS = @(
     'ApexAbyssMod'
 )
 
-$REPO_HOME = 'https://github.com/xianddx/sls2-mods'
+$REPO_HOME = 'https://github.com/xianddx/sts2-mods'
 $DEFAULT_RAW_BASE = "$REPO_HOME/raw/main"
 if (-not [string]::IsNullOrWhiteSpace($env:STS2_RAW_BASE)) {
     $RAW_BASES = @($env:STS2_RAW_BASE.TrimEnd('/'), $DEFAULT_RAW_BASE)

@@ -8,7 +8,7 @@ set -euo pipefail
 STS2_APP_ID="2868840"
 BASELIB_WORKSHOP_ID="3737335127"
 
-REPO_HOME="https://github.com/xianddx/sls2-mods"
+REPO_HOME="https://github.com/xianddx/sts2-mods"
 DEFAULT_RAW_BASE="${REPO_HOME}/raw/main"
 
 RAW_BASES=()

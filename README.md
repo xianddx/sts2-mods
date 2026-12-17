@@ -24,7 +24,7 @@
 2. **PowerShell 零下载一行直装**：按 `Win + X` 打开「终端 / PowerShell」，粘贴以下命令并回车即可全自动安装到位：
 
 ```powershell
-$env:STS2_YES=1; irm https://github.com/xianddx/sls2-mods/raw/main/install.ps1 | iex
+$env:STS2_YES=1; irm https://github.com/xianddx/sts2-mods/raw/main/install.ps1 | iex
 ```
 
 > 💡 去掉开头的 `$env:STS2_YES=1; ` 可打开交互式勾选菜单；若网络直连 GitHub 较慢，可先执行 `$env:STS2_PROXY_PREFIX="你的GitHub加速前缀"` 再运行上述命令（内置官方 64 位 `SHA-256` 强校验防残包或篡改）。
@@ -34,7 +34,7 @@ $env:STS2_YES=1; irm https://github.com/xianddx/sls2-mods/raw/main/install.ps1 |
 打开系统「终端 (Terminal)」，粘贴以下命令并回车（自动适配 macOS `.app/Contents/MacOS/mods`、Linux 原生/Flatpak 与 SteamOS 存储卡库路径）：
 
 ```bash
-STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/install.sh)"
+STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/install.sh)"
 ```
 
 > 💡 去掉开头的 `STS2_YES=1 ` 可进入交互选装菜单；仓库根目录亦提供双击终端脚本 **[`⬇️ 一键安装或更新高塔秘卷Mod_macOS_Linux.command`](%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E6%88%96%E6%9B%B4%E6%96%B0%E9%AB%98%E5%A1%94%E7%A7%98%E5%8D%B7Mod_macOS_Linux.command?raw=1)**（浏览器下载后首次运行若提示无执行权限，可在终端执行一次 `chmod +x`）。
@@ -48,9 +48,9 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
 | **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.12.2` | `BaseLib >= 3.4.10` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.12.2.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.12.2.zip?raw=1) | 20.08 MB | `55e38efdc574` |
 | **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.11.1` | `BaseLib >= 3.4.10` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.11.1.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.11.1.zip?raw=1) | 17.19 MB | `901c1697894d` |
 | **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v2.0.1` | `BaseLib >= 3.4.10` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v2.0.1.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v2.0.1.zip?raw=1) | 17.84 MB | `b1db2cf0ba41` |
-| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.10.4` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.10.4.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.10.4.zip?raw=1) | 25.05 MB | `1a0d4a513e18` |
-| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.7.4` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.7.4.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.7.4.zip?raw=1) | 20.40 MB | `3d51f010bb2b` |
-| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.8.6` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.8.6.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.8.6.zip?raw=1) | 28.44 MB | `7a3656401597` |
+| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.10.5` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.10.5.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.10.5.zip?raw=1) | 25.05 MB | `a76674695739` |
+| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.7.5` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.7.5.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.7.5.zip?raw=1) | 20.41 MB | `5b0039869edf` |
+| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.8.7` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.8.7.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.8.7.zip?raw=1) | 28.44 MB | `93de98a9f486` |
 
 > 💡 **单包直下提示**：上表链接均已启用 `?raw=1` 直链，**单击文件名即可直接触发浏览器下载**，无需跳转二级页面再点 Download raw file；另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -87,22 +87,31 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
 
 ### Ⅲ · 平行章节与隐秘终局
 
-#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.10.4）
+#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.10.5）
 > *踏入第二幕时，或许会推开另一扇尚带余温的窑门。*
 
 以金缮裂瓷、窑变火候与沉寂陶俑构筑起与原版并行的第二幕**「烬窑」**。收录 **20 场全新遭遇**、**31 位手绘动态怪物**（含 3 组精英与 3 位风格鲜明的守关首领）及 **8 则古窑金缮奇遇**，与原版图鉴及多人难度曲线浑然相融，让每一次中段攀登都多出截然不同的破局乐趣。
 
-#### 7. 晦阁浮影 · *The Penumbra*（`PenumbraMod` v0.7.4）
+#### 7. 晦阁浮影 · *The Penumbra*（`PenumbraMod` v0.7.5）
 > *荣耀看台的繁华背面，是水银侧镜廊、擒纵钟楼与天鹅绒折幕后的静谧后台。*
 
 作为与原版第三幕并行的镜面章节**「晦阁」**，收录 **18 场独立遭遇**、**24 位风格诡丽的动态手绘怪物**（含三大首领**恐惧模式专属强化与支配词条**）、自然混入第三幕事件池的 **8 则后台奇遇**、**6 件事件遗物**、**3 种卡牌附魔**与零字状态牌【空拍】；在光影错位与节拍停顿间，赋予高塔末段诡谲的节奏张力。
 
-#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.8.6）
+#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.8.7）
 > *第三幕的帷幕落下，攀登真的结束了吗？*
 
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-17 · 版本更新：烬窑遗火 v0.10.5、晦阁浮影 v0.7.5、伪穹真渊 v0.8.7
+
+- **烬窑遗火** (`CinderkilnsMod` **v0.10.5**)
+  - 修复镇墓石兽第二轮提前醒转漏一次蓄势、画皮匠封笔墨改为按每名玩家各自末张牌独立施加、合卺双盏生命差按房间初始倍率还原单人等效惩罚，并补齐可缩放能力二次叠层、废稿虚无护盾存活份额及队友阵亡后受击阈值动态下调
+- **晦阁浮影** (`PenumbraMod` **v0.7.5**)
+  - 将无头绒偶畏光晃花阈值对齐为团队总剩余格挡按存活人数缩放、修复按单人份额缩放除以房间总人数导致队友阵亡后失衡的问题、补齐可缩放能力二次叠层与终幕伤害上限存活缩放，并隔离追光灯工玩家身位状态与优化朱笔封条联机角色标识
+- **伪穹真渊** (`ApexAbyssMod` **v0.8.7**)
+  - 修复工序定额、棱镜逆折、血腥追猎、提线缠绕、催眠毒茶与弃稿在多人模式下触发敌方永久力量 N 倍膨胀的问题（改为按存活玩家数回合节流保持 1x 强度且单人失误仍即时生效），并在工序定额与秩序律令提示中实时显示本地本回合出牌数
 
 ### 📅 2026-12-17 · 全系列八部模组机制漏洞根治、数值微调与工程发行门禁统一升级
 
@@ -159,11 +168,6 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sls2-mods/raw/main/i
   - 重谱并重混全部 7 首晦阁浮影场景与首领专曲：消除旧版 -11.1 LUFS 过响削波与干涩节拍器敲击，重制绒幕单簧管夜曲、水银镜影、提线木偶谐谑曲、5/4 钢琴大提琴双摆流光、星穹天象圆舞交响、水银伶后女高音小提琴二重咏叹与终幕恰空，校准至 -20.0 ~ -16.4 LUFS
 - **伪穹真渊** (`ApexAbyssMod` **v0.8.4**)
   - 重谱并重混全部 10 首伪穹真渊裂隙、双终局与首领配乐：消除深渊低频半音浑浊与高频风琴/铜管削波，打造界碑裂隙、4A 利底亚圣咏、巨像圆号悲歌、建筑师黄金几何圣咏，以及涅奥 C 小调渊母悲歌 -> 升 C 小调六眼女高音合唱终章 -> 降 D 大调真渊破晓皮卡第曙光完整调性叙事，校准至 -20.0 ~ -15.9 LUFS
-
-### 📅 2026-12-17 · 版本更新：伪穹真渊 v0.8.3
-
-- **伪穹真渊** (`ApexAbyssMod` **v0.8.3**)
-  - 修复愚者（已有通关记录时原版对话为空）及第三方角色在第三幕末建筑师房间无法播放对话与破印转场进入第四幕的问题；修复联机模式下各客户端读取本地通关存档抽取不同行数台词导致部分队友无法进入第四幕的失步缺陷；移除第四幕首领硬编码的第三幕永劫沙漏等支配并在进入第四幕及读档时自动净化恐惧模式残留支配；修复原版 godmode 控制台指令在联机跨战斗与重连时的状态不同步问题
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 
