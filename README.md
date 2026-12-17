@@ -47,10 +47,10 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 | **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.10.4` | `BaseLib >= 3.4.10` | [`⬇️ 尖塔异闻Mod_SpireOdysseyMod_v2.10.4.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.10.4.zip?raw=1) | 14.20 MB | `44b85da41d28` |
 | **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.12.3` | `BaseLib >= 3.4.10` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.12.3.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.12.3.zip?raw=1) | 20.08 MB | `6ba887c3291b` |
 | **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.11.2` | `BaseLib >= 3.4.10` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.11.2.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.11.2.zip?raw=1) | 17.19 MB | `243d5dfa626f` |
-| **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v2.0.2` | `BaseLib >= 3.4.10` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v2.0.2.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v2.0.2.zip?raw=1) | 17.84 MB | `b87bfd6e7e7b` |
-| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.10.7` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.10.7.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.10.7.zip?raw=1) | 25.05 MB | `4bf7e819c825` |
-| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.7.7` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.7.7.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.7.7.zip?raw=1) | 20.41 MB | `344d71cb7d47` |
-| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.8.9` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.8.9.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.8.9.zip?raw=1) | 28.44 MB | `ed03065f5b4a` |
+| **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v2.0.3` | `BaseLib >= 3.4.10` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v2.0.3.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v2.0.3.zip?raw=1) | 17.84 MB | `feb98221342e` |
+| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.10.8` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.10.8.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.10.8.zip?raw=1) | 25.40 MB | `8d38ff6485fa` |
+| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.7.8` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.7.8.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.7.8.zip?raw=1) | 20.60 MB | `3aeb16b1f109` |
+| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.8.10` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.8.10.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.8.10.zip?raw=1) | 28.60 MB | `52248bbc7e2e` |
 
 > 💡 **单包直下提示**：上表链接均已启用 `?raw=1` 直链，**单击文件名即可直接触发浏览器下载**，无需跳转二级页面再点 Download raw file；另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -80,29 +80,40 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 围绕随战局扩张的**活体器官槽**展开，将**嫁接、熟化、固定、移回、失活**织成步步为营的生物炼金术，辅以**孢子菌爆**与**外科解剖**衍生出迥异流派；完整收录百余张精炼手绘卡牌、10 件职业遗物、3 瓶秘药、战斗姿态动画与 **6 章手绘纪事**。
 
-#### 5. 寻碑游士：朱墨活字 · *The Stelewalker: Crimson & Ink*（`EpigrapherMod` v2.0.2）
+#### 5. 寻碑游士：朱墨活字 · *The Stelewalker: Crimson & Ink*（`EpigrapherMod` v2.0.3）
 > *寻访残碑断碣的金石寻碑游士，不凭蛮力破敌，而以铜印朱墨落纸成帖。*
 
 独创**三格青铜活字印盘**，以「六枚墨字」（锋/冥/莲/玄/云/月）与「二枚朱印」（燎/影）演化叠字合文质变与朱砂活字匣异字笔力共鸣——五象**摹刻**敌势、**速拓**成章，将八极单字直拼为动态合体【拓片】一挥而就；完整配备百张水粉卡池、专属遗物药水、**6 章金石纪事**与全先古专属重逢对白。
 
 ### Ⅲ · 平行章节与隐秘终局
 
-#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.10.7）
+#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.10.8）
 > *踏入第二幕时，或许会推开另一扇尚带余温的窑门。*
 
 以金缮裂瓷、窑变火候与沉寂陶俑构筑起与原版并行的第二幕**「烬窑」**。收录 **20 场全新遭遇**、**31 位手绘动态怪物**（含 3 组精英与 3 位风格鲜明的守关首领）及 **8 则古窑金缮奇遇**，与原版图鉴及多人难度曲线浑然相融，让每一次中段攀登都多出截然不同的破局乐趣。
 
-#### 7. 晦阁浮影 · *The Penumbra*（`PenumbraMod` v0.7.7）
+#### 7. 晦阁浮影 · *The Penumbra*（`PenumbraMod` v0.7.8）
 > *荣耀看台的繁华背面，是水银侧镜廊、擒纵钟楼与天鹅绒折幕后的静谧后台。*
 
 作为与原版第三幕并行的镜面章节**「晦阁」**，收录 **18 场独立遭遇**、**24 位风格诡丽的动态手绘怪物**（含三大首领**恐惧模式专属强化与支配词条**）、自然混入第三幕事件池的 **8 则后台奇遇**、**6 件事件遗物**、**3 种卡牌附魔**与零字状态牌【空拍】；在光影错位与节拍停顿间，赋予高塔末段诡谲的节奏张力。
 
-#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.8.9）
+#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.8.10）
 > *第三幕的帷幕落下，攀登真的结束了吗？*
 
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-17 · 全模组类实机稠密帧骨骼切缝零滑移焊接与解剖脱节彻底修复
+
+- **寻碑游士：朱墨活字** (`EpigrapherMod` **v2.0.3**)
+  - 修复寻碑游士受击（hurt）与倒地（die）中间过渡帧双腿 TwoBoneIK 瞬时超界，全 15 动作 225 个稠密采样帧最大 IK 误差收敛至 0.0005px
+- **烬窑遗火** (`CinderkilnsMod` **v0.10.8**)
+  - 引入类实机 Godot 稠密帧 Polygon2D 切缝零滑移柔性焊接（12x12 自适应距离场），彻底修复镇墓兽石座与四肢飞扑脱节、镇架钵三足与莲口烟气断离、悬梁古钟悬链断截、套合大瓮三阶段棕泥伪影及顶层利盏/中层邪瓶/喜盏怨杯/走马宫灯等全部 31 只怪物切缝滑移
+- **晦阁浮影** (`PenumbraMod` **v0.7.8**)
+  - 接入 12x12 切缝零滑移柔性焊接，修复断头台魔术师木导轨随刀下落断裂、无首绒偶铁剪双刃非同轴脱臼、斑驳银镜耳轴支架反向劈裂与镜面名伶左臂误切镜框
+- **伪穹真渊** (`ApexAbyssMod` **v0.8.10**)
+  - 接入 12x12 切缝零滑移柔性焊接，修复圆规双刃枢轴脱臼、定界方碑常平双环前后半环反向撕裂、主笔钢笔长枪尾段截断及缄默巨像/缝合先驱/腐化主根倒地铰链扭折
 
 ### 📅 2026-12-17 · 全系列八款模组中英双语机制文本对齐《杀戮尖塔 2》官方文风全面重构
 
@@ -159,15 +170,6 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
   - 重构【追光师】联机机制为按玩家独立计轨（队友出牌不再破坏己方错焦，狙击仅对焦点内玩家施加高伤与易伤）；统一精英、首领与支配能力在联机队友阵亡后的动态阈值收敛与面板刷新；将 N1【畏光裁缝】晃花阈值由 8 调为 5 并下调侧镜补箔伤害（6/8）与 W1【斑驳银镜】弱怪生命值（152~162 / A8+ 166~176）。
 - **伪穹真渊** (`ApexAbyssMod` **v0.8.6**)
   - 新增第三幕中后段集齐三印时的初始血契楼层追赶补偿（至多补偿 3 阶，仍保留至少 2 场真实战斗喂养要求），消除三幕晚期路线数学上无法觉醒 4B 的死锁；加固进入第四幕时任务牌在牌组与战斗堆的确定性清理与零残留校验，并消除校验脚本硬编码路径。
-
-### 📅 2026-12-17 · 三变体 72 怪轮廓精修、全量 PCK 校验与 iCloud 冲突清理
-
-- **烬窑遗火** (`CinderkilnsMod` **v0.10.3**)
-  - 完成 31 只怪物轮廓终检与 4 态实机渲染校验（精修铁算押司 L 形算盘与胸甲分离、护轿喜童右侧发髻补全、双相泥佛砖炉底座外沿补全），清理 src/ 冲突副本并通过 PCK 零异常校验
-- **晦阁浮影** (`PenumbraMod` **v0.7.3**)
-  - 完成 24 只怪物轮廓终检与 4 态实机渲染校验，清理 src/ 冲突副本并通过全量 PCK 零异常校验
-- **伪穹真渊** (`ApexAbyssMod` **v0.8.5**)
-  - 完成 17 只怪物轮廓终检与 4 态实机渲染校验（精修初魔残影双角与左右蝠翼顶爪完全分离），清理 src/ 冲突副本并通过全量 PCK 零异常校验
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 

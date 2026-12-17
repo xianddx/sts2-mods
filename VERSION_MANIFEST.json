@@ -44,44 +44,44 @@
       "sha256": "243d5dfa626fa32dbbcf0b8d8fef45cb057e513b18c6f9aada28279557837644"
     },
     "EpigrapherMod": {
-      "version": "2.0.2",
+      "version": "2.0.3",
       "name_zh": "寻碑游士：朱墨活字",
       "name_en": "The Stelewalker: Crimson & Ink",
       "zip_prefix": "寻碑游士_朱墨活字Mod_EpigrapherMod",
       "requires_baselib": true,
-      "zip_file": "寻碑游士_朱墨活字Mod_EpigrapherMod_v2.0.2.zip",
-      "size_bytes": 18706797,
-      "sha256": "b87bfd6e7e7b55618f51eacf451473e84315ff1e3bb87be4dc07a7b383d952b1"
+      "zip_file": "寻碑游士_朱墨活字Mod_EpigrapherMod_v2.0.3.zip",
+      "size_bytes": 18706764,
+      "sha256": "feb98221342ed50ff8c46575ca6a6e17284915a7f7433b07d7e9c0bd28f8a367"
     },
     "CinderkilnsMod": {
-      "version": "0.10.7",
+      "version": "0.10.8",
       "name_zh": "烬窑遗火",
       "name_en": "The Cinderkilns",
       "zip_prefix": "烬窑遗火Mod_CinderkilnsMod",
       "requires_baselib": true,
-      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.10.7.zip",
-      "size_bytes": 26267049,
-      "sha256": "4bf7e819c8252c60c695225eb5c7394a6588fd43a0bf18d1e28b08bd2218f3b9"
+      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.10.8.zip",
+      "size_bytes": 26633112,
+      "sha256": "8d38ff6485facba65833ddf65e729d47396657d462ebfb98f33a538b91c3f638"
     },
     "PenumbraMod": {
-      "version": "0.7.7",
+      "version": "0.7.8",
       "name_zh": "晦阁浮影",
       "name_en": "The Penumbra",
       "zip_prefix": "晦阁浮影Mod_PenumbraMod",
       "requires_baselib": true,
-      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.7.7.zip",
-      "size_bytes": 21398205,
-      "sha256": "344d71cb7d476734442f63ca5d25e6ce816309496a2babb728e22d582ce809a3"
+      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.7.8.zip",
+      "size_bytes": 21601777,
+      "sha256": "3aeb16b1f1093c7c17f4453b12b72256a47189e984d4c41533e147799b9e1909"
     },
     "ApexAbyssMod": {
-      "version": "0.8.9",
+      "version": "0.8.10",
       "name_zh": "伪穹真渊",
       "name_en": "False Apex, True Abyss",
       "zip_prefix": "伪穹真渊Mod_ApexAbyssMod",
       "requires_baselib": true,
-      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.8.9.zip",
-      "size_bytes": 29823516,
-      "sha256": "ed03065f5b4a9fce9de8f0dfca1b76a8d336bcdf9e53436f31630ca1cc016586"
+      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.8.10.zip",
+      "size_bytes": 29987052,
+      "sha256": "52248bbc7e2e6d804cb9b8af2427bf289a008c876ab2b505dfd068854f6f1dfc"
     }
   }
 }
