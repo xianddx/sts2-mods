@@ -43,14 +43,14 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 | 资料片 | 定位 | 版本 | 前置依赖 | 一键直下链接 | 体积 | SHA-256 |
 | :--- | :--- | :---: | :---: | :--- | :---: | :---: |
-| **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.4.3` | **免前置原生** | [`⬇️ 先古归途Mod_TenAncientsMod_v1.4.3.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.4.3.zip?raw=1) | 23.06 MB | `85c35a5e16f3` |
-| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.10.3` | `BaseLib >= 3.4.10` | [`⬇️ 尖塔异闻Mod_SpireOdysseyMod_v2.10.3.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.10.3.zip?raw=1) | 14.20 MB | `a2dc69fafcd7` |
-| **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.12.2` | `BaseLib >= 3.4.10` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.12.2.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.12.2.zip?raw=1) | 20.08 MB | `a38b58232dfb` |
-| **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.11.1` | `BaseLib >= 3.4.10` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.11.1.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.11.1.zip?raw=1) | 17.19 MB | `b8023748dd74` |
-| **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v2.0.1` | `BaseLib >= 3.4.10` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v2.0.1.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v2.0.1.zip?raw=1) | 17.84 MB | `2dc74437ea63` |
-| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.10.6` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.10.6.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.10.6.zip?raw=1) | 25.05 MB | `2d59d9ce98e3` |
-| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.7.6` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.7.6.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.7.6.zip?raw=1) | 20.41 MB | `4cfe9b087e2d` |
-| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.8.8` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.8.8.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.8.8.zip?raw=1) | 28.44 MB | `66b4e2a294b3` |
+| **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.4.4` | **免前置原生** | [`⬇️ 先古归途Mod_TenAncientsMod_v1.4.4.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.4.4.zip?raw=1) | 23.06 MB | `e114def3eea5` |
+| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.10.4` | `BaseLib >= 3.4.10` | [`⬇️ 尖塔异闻Mod_SpireOdysseyMod_v2.10.4.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.10.4.zip?raw=1) | 14.20 MB | `44b85da41d28` |
+| **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.12.3` | `BaseLib >= 3.4.10` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.12.3.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.12.3.zip?raw=1) | 20.08 MB | `6ba887c3291b` |
+| **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.11.2` | `BaseLib >= 3.4.10` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.11.2.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.11.2.zip?raw=1) | 17.19 MB | `243d5dfa626f` |
+| **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v2.0.2` | `BaseLib >= 3.4.10` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v2.0.2.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v2.0.2.zip?raw=1) | 17.84 MB | `b87bfd6e7e7b` |
+| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.10.7` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.10.7.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.10.7.zip?raw=1) | 25.05 MB | `4bf7e819c825` |
+| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.7.7` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.7.7.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.7.7.zip?raw=1) | 20.41 MB | `344d71cb7d47` |
+| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.8.9` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.8.9.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.8.9.zip?raw=1) | 28.44 MB | `ed03065f5b4a` |
 
 > 💡 **单包直下提示**：上表链接均已启用 `?raw=1` 直链，**单击文件名即可直接触发浏览器下载**，无需跳转二级页面再点 Download raw file；另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -58,51 +58,70 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 ### Ⅰ · 世界奇谭与失落先古
 
-#### 1. 先古归途 · *Ancients' Return*（`TenAncientsMod` v1.4.3）
+#### 1. 先古归途 · *Ancients' Return*（`TenAncientsMod` v1.4.4）
 > *沉眠于断桥、旧窑、陈卤坛与空戏院中的十位先古，在千年后重返高塔。*
 
 会自己走路的石阶「拗脊」、百摊负行的「驮罗」、掌拓泥娃的「阿摁」、长居陈卤的「瓮姥」、折翼渡鹭「翘趾」、自拆缝线的鱼医「缝鳃」、独坐满堂的「满座」、葬纸甲虫「呷灰」、两头长虫「褶褶」与吞掉半拍的古钟「拾嗒」齐聚第二、三幕。收录 **100 件一物一核的先古遗物**（含多件可于战局中轻点触发的顶栏主动造物）、**10 篇贯通高塔纪年的时间线纪事**及面向全角色的多轮重逢对白；**免前置原生运行**，无论原版或平行章节、单人或联机皆浑然天成。
 
-#### 2. 尖塔异闻 · *Spire Apocrypha*（`SpireOdysseyMod` v2.10.3）
+#### 2. 尖塔异闻 · *Spire Apocrypha*（`SpireOdysseyMod` v2.10.4）
 > *高塔的问号格里，从来不只藏着规整的交易。*
 
 囊括 **49 则全角色通用的荒诞奇谭与隐秘寓言**，配以全套手绘水粉插画、**31 件异闻遗物**、**15 张专属卡牌与诅咒**、**3 瓶秘药**及 **7 种原生卡牌附魔**（同梦结、盐封、蜕茧、影随、回途、谐振、衔尾）。在意外垂青的恩赐、暗藏玄机的权衡与跨幕延续的宿命奇遇之间，为漫长攀登添上耐人寻味的暗面世相，且完整支持多人同行时的共识表决。
 
 ### Ⅱ · 三位异途攀登者
 
-#### 3. 淬火行者：炉芯相变 · *The Crucible: Core Phase-Shift*（`RepairerMod` v2.12.2）
+#### 3. 淬火行者：炉芯相变 · *The Crucible: Core Phase-Shift*（`RepairerMod` v2.12.3）
 > *自第七底层冷寂管井重返高塔的淬火行者，胸口跳动着一枚随时可能过载的黄铜炉芯。*
 
 独创环绕能量球的**七阶黄铜压力表盘**，在「低温蓄势、均衡稳态、高温沸腾」三境之间精准控温，借**废料淬炼**与**相变热震**在厚重防御与骤然爆发间反复腾挪；全套手绘水粉卡面与立绘、完整战斗姿态动画、**6 章时间线纪事**及全先古专属对白一应俱全。
 
-#### 4. 缀骸异客：血肉嵌合 · *The Fleshweaver: Chimeric Graft*（`TaxidermistMod` v2.11.1）
+#### 4. 缀骸异客：血肉嵌合 · *The Fleshweaver: Chimeric Graft*（`TaxidermistMod` v2.11.2）
 > *提着标本瓮与银柳叶刀游走菌丛的缀骸异客，万物生灵在他眼中皆可拆解与重塑。*
 
 围绕随战局扩张的**活体器官槽**展开，将**嫁接、熟化、固定、移回、失活**织成步步为营的生物炼金术，辅以**孢子菌爆**与**外科解剖**衍生出迥异流派；完整收录百余张精炼手绘卡牌、10 件职业遗物、3 瓶秘药、战斗姿态动画与 **6 章手绘纪事**。
 
-#### 5. 寻碑游士：朱墨活字 · *The Stelewalker: Crimson & Ink*（`EpigrapherMod` v2.0.1）
+#### 5. 寻碑游士：朱墨活字 · *The Stelewalker: Crimson & Ink*（`EpigrapherMod` v2.0.2）
 > *寻访残碑断碣的金石寻碑游士，不凭蛮力破敌，而以铜印朱墨落纸成帖。*
 
 独创**三格青铜活字印盘**，以「六枚墨字」（锋/冥/莲/玄/云/月）与「二枚朱印」（燎/影）演化叠字合文质变与朱砂活字匣异字笔力共鸣——五象**摹刻**敌势、**速拓**成章，将八极单字直拼为动态合体【拓片】一挥而就；完整配备百张水粉卡池、专属遗物药水、**6 章金石纪事**与全先古专属重逢对白。
 
 ### Ⅲ · 平行章节与隐秘终局
 
-#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.10.6）
+#### 6. 烬窑遗火 · *The Cinderkilns*（`CinderkilnsMod` v0.10.7）
 > *踏入第二幕时，或许会推开另一扇尚带余温的窑门。*
 
 以金缮裂瓷、窑变火候与沉寂陶俑构筑起与原版并行的第二幕**「烬窑」**。收录 **20 场全新遭遇**、**31 位手绘动态怪物**（含 3 组精英与 3 位风格鲜明的守关首领）及 **8 则古窑金缮奇遇**，与原版图鉴及多人难度曲线浑然相融，让每一次中段攀登都多出截然不同的破局乐趣。
 
-#### 7. 晦阁浮影 · *The Penumbra*（`PenumbraMod` v0.7.6）
+#### 7. 晦阁浮影 · *The Penumbra*（`PenumbraMod` v0.7.7）
 > *荣耀看台的繁华背面，是水银侧镜廊、擒纵钟楼与天鹅绒折幕后的静谧后台。*
 
 作为与原版第三幕并行的镜面章节**「晦阁」**，收录 **18 场独立遭遇**、**24 位风格诡丽的动态手绘怪物**（含三大首领**恐惧模式专属强化与支配词条**）、自然混入第三幕事件池的 **8 则后台奇遇**、**6 件事件遗物**、**3 种卡牌附魔**与零字状态牌【空拍】；在光影错位与节拍停顿间，赋予高塔末段诡谲的节奏张力。
 
-#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.8.8）
+#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.8.9）
 > *第三幕的帷幕落下，攀登真的结束了吗？*
 
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-17 · 全系列八款模组中英双语机制文本对齐《杀戮尖塔 2》官方文风全面重构
+
+- **先古归途** (`TenAncientsMod` **v1.4.4**)
+  - 全面对齐《杀戮尖塔 2》官方中英双语文风：重构全部 100 件先古遗物（含独立 eventDescription 赐福界面文本与选牌提示）、衍生卡牌、能力、附魔与 35 项悬浮提示
+- **尖塔异闻** (`SpireOdysseyMod` **v2.10.4**)
+  - 全面对齐《杀戮尖塔 2》官方中英双语文风：重构全部 49 个跨幕事件选项效果描述、31 件遗物、15 张事件卡牌、7 项附魔（含卡面额外文本）、能力与药水文本，消除所有字数压缩缩写
+- **淬火行者：炉芯相变** (`RepairerMod` **v2.12.3**)
+  - 全面对齐《杀戮尖塔 2》官方中英双语文风：重构全部卡牌、能力、遗物与药水描述，消除卡牌分号与生造缩略语，统一牌堆高亮与独立动作分行，并修复静态能力提示未绑定变量占位符
+- **缀骸异客：血肉嵌合** (`TaxidermistMod` **v2.11.2**)
+  - 全面对齐《杀戮尖塔 2》官方中英双语文风：重构全部卡牌、器官嫁接/脱落/缝合词条、能力、遗物与药水描述，移除卡牌非原版蓝色字面数字标签，统一多人术语与英文动态单复数
+- **寻碑游士：朱墨活字** (`EpigrapherMod` **v2.0.2**)
+  - 解除 28 字硬上限并全面对齐《杀戮尖塔 2》官方中英双语文风：重构全部卡牌、能力、遗物、药水及 RubbingCard 动态拓片组句逻辑，对齐全身撞击/苦闷等原版句式模板并规范活力量词
+- **烬窑遗火** (`CinderkilnsMod` **v0.10.7**)
+  - 全面对齐《杀戮尖塔 2》官方中英双语文风：重构全部 47 项敌我机制与恐惧支配能力、状态/事件卡牌、遗物、附魔、金漆封胎苦难与全部龙窑事件选项描述
+- **晦阁浮影** (`PenumbraMod` **v0.7.7**)
+  - 全面对齐《杀戮尖塔 2》官方中英双语文风：重构全部剧场怪物机制与恐惧支配能力、遗物、附魔与全部晦阁事件选项描述，统一英文动态单复数与关键字着色
+- **伪穹真渊** (`ApexAbyssMod` **v0.8.9**)
+  - 全面对齐《杀戮尖塔 2》官方中英双语文风：重构沉海错种四阶段文本、衍生状态牌（消除重复消耗词条）、32 项双终局敌我能力、荒疫苦难、9 项逆向赐福与第四幕休息处工台描述
 
 ### 📅 2026-12-17 · 版本更新：烬窑遗火 v0.10.6、晦阁浮影 v0.7.6、伪穹真渊 v0.8.8
 
@@ -149,15 +168,6 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
   - 完成 24 只怪物轮廓终检与 4 态实机渲染校验，清理 src/ 冲突副本并通过全量 PCK 零异常校验
 - **伪穹真渊** (`ApexAbyssMod` **v0.8.5**)
   - 完成 17 只怪物轮廓终检与 4 态实机渲染校验（精修初魔残影双角与左右蝠翼顶爪完全分离），清理 src/ 冲突副本并通过全量 PCK 零异常校验
-
-### 📅 2026-12-17 · 缀骸异客 v2.11.0：奇美拉缝合与双轨喂养体系重制
-
-- **缀骸异客：血肉嵌合** (`TaxidermistMod` **v2.11.0**)
-  - 实装招牌【奇美拉缝合与双轨喂养体系】（培育两枚器官由切片或缝合牌合成为永不自动脱落的奇美拉，左槽保留主体嫁接、右槽化为利爪/甲壳/菌丝词缀，由解剖切片与每回合首波菌爆双轨喂养维持）、重做三张构筑质变远古牌（远古裂魂爪无限叠词缀、进化奇点菌爆失血转格挡、万象解剖台解剖嫁接牌直入器官槽）、升级器官槽 HUD 供体三色圆徽与实时词缀预览，并打磨培养皿阵列、器官保存液、基因嵌合、活体剥离等核心牌与遗物数值。
-- **寻碑游士：朱墨活字** (`EpigrapherMod` **v2.0.0**)
-  - 重构为「六墨二朱 · 异字活匣」2.0 体系：精炼活字池为 6 墨（锋/冥/莲/玄/云/月）+ 2 朱（燎/影）并补齐普通朱字牌源与五象明牌摹刻（持状态/诅咒时自动摹出【莲】）
-  - 重做初始遗物【朱砂活字匣】（拓片每有 1 种不同活字，结算时笔力+1）与首领遗物【御制活字铜盘】（开局获 1 层笔力，且每有 1 种不同活字结算时笔力+2），重校准全活字单字/叠字数值与攻守分途余墨驻韵
-  - 升级初始专属牌【刻锋击】（造成 4/7 伤害，排入【锋】并摹刻目标），并将【幽潜秘法】重铸为回合末非保留拓片自动触发的能力流核心，同步三格印盘 HUD 异字共鸣青框与实时笔力预览
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 
