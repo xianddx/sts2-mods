@@ -84,14 +84,14 @@
       "sha256": "79106558517cb98becdbd47a973d66342820babcf1c2f6e07879a05e032cda87"
     },
     "AstralLineageMod": {
-      "version": "0.1.0",
+      "version": "0.2.0",
       "name_zh": "星轨世录",
       "name_en": "Astral Lineage",
       "zip_prefix": "星轨世录Mod_AstralLineageMod",
       "requires_baselib": true,
-      "zip_file": "星轨世录Mod_AstralLineageMod_v0.1.0.zip",
-      "size_bytes": 132845,
-      "sha256": "4ca747a132530b5e38ac1a9b26382869ed1bee5e3465f2a6b64c77310f78688d"
+      "zip_file": "星轨世录Mod_AstralLineageMod_v0.2.0.zip",
+      "size_bytes": 7778973,
+      "sha256": "bc0e649ec4d1a586b9c143dfc08e10879d33447a5f713466463bae58afb6e766"
     }
   }
 }
