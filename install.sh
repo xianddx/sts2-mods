@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# 《杀戮尖塔 2 · 高塔秘卷》八部独立资料片 · 一键自动安装与增量更新脚本
+# 《杀戮尖塔 2 · 高塔秘卷》九部独立资料片 · 一键自动安装与增量更新脚本
 # 支持平台：macOS / Linux / SteamOS (Steam Deck) — 零第三方依赖（兼容 macOS 原生 Bash 3.2）
 # ==============================================================================
 set -euo pipefail
@@ -330,11 +330,11 @@ parse_manifest_tsv() {
     min_game = "0.115.0"; min_bl = "3.4.9"; cur_mod = "";
     order[1]="TenAncientsMod"; order[2]="SpireOdysseyMod"; order[3]="RepairerMod";
     order[4]="TaxidermistMod"; order[5]="EpigrapherMod"; order[6]="CinderkilnsMod";
-    order[7]="PenumbraMod";    order[8]="ApexAbyssMod";
+    order[7]="PenumbraMod";    order[8]="ApexAbyssMod";    order[9]="AstralLineageMod";
   }
   /"min_game_version"[[:space:]]*:/    { split($0, a, "\""); min_game = a[4] }
   /"min_baselib_version"[[:space:]]*:/ { split($0, a, "\""); min_bl = a[4] }
-  /"(TenAncientsMod|SpireOdysseyMod|RepairerMod|TaxidermistMod|EpigrapherMod|CinderkilnsMod|PenumbraMod|ApexAbyssMod)"[[:space:]]*:[[:space:]]*\{/ {
+  /"(TenAncientsMod|SpireOdysseyMod|RepairerMod|TaxidermistMod|EpigrapherMod|CinderkilnsMod|PenumbraMod|ApexAbyssMod|AstralLineageMod)"[[:space:]]*:[[:space:]]*\{/ {
     split($0, a, "\""); cur_mod = a[2]; next
   }
   cur_mod != "" && /"version"[[:space:]]*:/          { split($0, a, "\""); ver[cur_mod] = a[4] }
@@ -350,7 +350,7 @@ parse_manifest_tsv() {
   }
   END {
     printf "META|%s|%s\n", min_game, min_bl
-    for (i = 1; i <= 8; i++) {
+    for (i = 1; i <= 9; i++) {
       m = order[i]
       if (ver[m] != "") {
         zf = (zfile[m] != "") ? zfile[m] : (zpref[m] "_v" ver[m] ".zip")
@@ -426,7 +426,7 @@ main() {
   trap 'pause_if_wrapper' EXIT
 
   printf "\n${C_CYAN}==========================================================================${C_RESET}\n"
-  printf "${C_BOLD}   《杀戮尖塔 2 · 高塔秘卷》八部独立资料片 · 一键自动安装与增量更新工具${C_RESET}\n"
+  printf "${C_BOLD}   《杀戮尖塔 2 · 高塔秘卷》九部独立资料片 · 一键自动安装与增量更新工具${C_RESET}\n"
   printf "${C_GRAY}   Codex of the Spire — Auto-Installer & Incremental Updater (%s)${C_RESET}\n" "$OS_KIND"
   printf "${C_CYAN}==========================================================================${C_RESET}\n"
 
@@ -506,7 +506,7 @@ main() {
     if [[ -n "$bl_ver" ]]; then
       printf "${C_GREEN}🧩 前置 BaseLib : 已就绪 (%s)${C_RESET}\n\n" "$bl_ver"
     else
-      printf "${C_YELLOW}🧩 前置 BaseLib : 未检测到（除《先古归途》免前置外，其余 7 部需在 Steam 创意工坊订阅 BaseLib >= v%s）${C_RESET}\n\n" "$min_bl"
+      printf "${C_YELLOW}🧩 前置 BaseLib : 未检测到（除《先古归途》免前置外，其余 8 部需在 Steam 创意工坊订阅 BaseLib >= v%s）${C_RESET}\n\n" "$min_bl"
     fi
 
     printf "${C_CYAN}序号  资料片                              本地状态            最新版本    体积       依赖${C_RESET}\n"
@@ -553,7 +553,7 @@ main() {
     if [[ "$AUTO_YES" == "1" ]]; then
       if [[ "${#pending_indices[@]}" -eq 0 ]]; then
         rm -rf "$tmp_work"
-        printf "\n${C_GREEN}🎉 全部 8 部资料片均已是最新版本，无需重复下载！${C_RESET}\n"
+        printf "\n${C_GREEN}🎉 全部 9 部资料片均已是最新版本，无需重复下载！${C_RESET}\n"
         return 0
       fi
       target_indices=("${pending_indices[@]}")
@@ -563,10 +563,10 @@ main() {
       if [[ "${#pending_indices[@]}" -gt 0 ]]; then
         printf "${C_GREEN}👉 直接按 [回车] : 一键下载并安装/更新全部 %d 部待装或待更模组（已最新自动跳过）${C_RESET}\n" "${#pending_indices[@]}"
       else
-        printf "${C_GREEN}👉 全部 8 部模组均已是最新版！直接按 [回车] 退出，或输入 [F] 强制重装校验${C_RESET}\n"
+        printf "${C_GREEN}👉 全部 9 部模组均已是最新版！直接按 [回车] 退出，或输入 [F] 强制重装校验${C_RESET}\n"
       fi
-      printf "${C_GRAY}   输入序号      : 按需选装/更新指定模组（如 1 3 8 或 1,6,7,8）${C_RESET}\n"
-      printf "${C_GRAY}   输入 [F]      : 强制重新下载校验并覆盖全部 8 部模组${C_RESET}\n"
+      printf "${C_GRAY}   输入序号      : 按需选装/更新指定模组（如 1 3 9 或 1,6,8,9）${C_RESET}\n"
+      printf "${C_GRAY}   输入 [F]      : 强制重新下载校验并覆盖全部 9 部模组${C_RESET}\n"
       printf "${C_GRAY}   输入 [P]      : 更改《杀戮尖塔 2》目录      输入 [B] : 唤起 Steam 打开 BaseLib 订阅页${C_RESET}\n"
       printf "${C_GRAY}   输入 [U]      : 卸载指定模组                输入 [Q] : 退出工具${C_RESET}\n\n"
 
@@ -603,7 +603,7 @@ main() {
         check_game_not_running
         local tok
         for tok in $u_in; do
-          if [[ "$tok" =~ ^[1-8]$ ]]; then
+          if [[ "$tok" =~ ^[1-9]$ ]]; then
             local umid="${MOD_IDS[$((tok - 1))]}"
             local uname="${MOD_NAMES[$((tok - 1))]}"
             if [[ -d "$mods_dir/$umid" ]]; then
@@ -621,17 +621,17 @@ main() {
         clean_sel="$(printf "%s" "$choice_up" | tr ',，、;；' '     ')"
         local tok
         for tok in $clean_sel; do
-          if [[ "$tok" =~ ^([1-8])-([1-8])$ ]]; then
+          if [[ "$tok" =~ ^([1-9])-([1-9])$ ]]; then
             local s="${BASH_REMATCH[1]}"
             local e="${BASH_REMATCH[2]}"
             local step_k
             for (( step_k=s; step_k<=e; step_k++ )); do target_indices+=("$step_k"); done
-          elif [[ "$tok" =~ ^[1-8]$ ]]; then
+          elif [[ "$tok" =~ ^[1-9]$ ]]; then
             target_indices+=("$tok")
           fi
         done
         if [[ "${#target_indices[@]}" -eq 0 ]]; then
-          printf "${C_YELLOW}⚠️ 未识别的输入，请直接按回车或输入 1~8 序号。${C_RESET}\n"
+          printf "${C_YELLOW}⚠️ 未识别的输入，请直接按回车或输入 1~9 序号。${C_RESET}\n"
           continue
         fi
       fi

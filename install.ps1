@@ -20,7 +20,8 @@ $CANONICAL_MODS = @(
     'EpigrapherMod',
     'CinderkilnsMod',
     'PenumbraMod',
-    'ApexAbyssMod'
+    'ApexAbyssMod',
+    'AstralLineageMod'
 )
 
 $REPO_HOME = 'https://github.com/xianddx/sts2-mods'
@@ -38,7 +39,7 @@ $script:PreferredBaseIndex = 0
 function Write-Banner {
     Write-Host ''
     Write-Host '==========================================================================' -ForegroundColor Cyan
-    Write-Host '   《杀戮尖塔 2 · 高塔秘卷》八部独立资料片 · 一键自动安装与增量更新工具' -ForegroundColor White
+    Write-Host '   《杀戮尖塔 2 · 高塔秘卷》九部独立资料片 · 一键自动安装与增量更新工具' -ForegroundColor White
     Write-Host '   Codex of the Spire — Auto-Installer & Incremental Updater (Windows)' -ForegroundColor DarkCyan
     Write-Host '==========================================================================' -ForegroundColor Cyan
 }
@@ -488,7 +489,7 @@ function Invoke-CodexInstaller {
         if ($blInfo.Installed) {
             Write-Host ("🧩 前置 BaseLib : 已就绪 ({0})" -f $blInfo.Version) -ForegroundColor Green
         } else {
-            Write-Host ("🧩 前置 BaseLib : 未检测到（除《先古归途》免前置外，其余 7 部需在 Steam 创意工坊订阅 BaseLib >= v{0}）" -f $minBl) -ForegroundColor Yellow
+            Write-Host ("🧩 前置 BaseLib : 未检测到（除《先古归途》免前置外，其余 8 部需在 Steam 创意工坊订阅 BaseLib >= v{0}）" -f $minBl) -ForegroundColor Yellow
         }
         Write-Host ''
         Write-Host '序号  资料片名称                          本地状态          最新版本    包体积     依赖' -ForegroundColor Cyan
@@ -549,7 +550,7 @@ function Invoke-CodexInstaller {
         if ($autoYes) {
             if ($pendingIndexes.Count -eq 0) {
                 Write-Host ''
-                Write-Host '🎉 全部 8 部资料片均已是最新版本，无需重复下载！' -ForegroundColor Green
+                Write-Host '🎉 全部 9 部资料片均已是最新版本，无需重复下载！' -ForegroundColor Green
                 return
             }
             $targetIndexes = $pendingIndexes
@@ -560,10 +561,10 @@ function Invoke-CodexInstaller {
             if ($pendingIndexes.Count -gt 0) {
                 Write-Host ("👉 直接按 [回车] : 一键下载并安装/更新全部 {0} 部待装或待更模组（已最新自动跳过）" -f $pendingIndexes.Count) -ForegroundColor Green
             } else {
-                Write-Host '👉 全部 8 部模组均已是最新版！直接按 [回车] 可直接退出，或输入 [F] 强制重装校验' -ForegroundColor Green
+                Write-Host '👉 全部 9 部模组均已是最新版！直接按 [回车] 可直接退出，或输入 [F] 强制重装校验' -ForegroundColor Green
             }
-            Write-Host '   输入序号      : 按需选装/更新指定模组（例如输入 1 3 8 或 1,6-8）' -ForegroundColor Gray
-            Write-Host '   输入 [F]      : 强制重新下载校验并覆盖全部 8 部模组' -ForegroundColor Gray
+            Write-Host '   输入序号      : 按需选装/更新指定模组（例如输入 1 3 9 或 1,6-9）' -ForegroundColor Gray
+            Write-Host '   输入 [F]      : 强制重新下载校验并覆盖全部 9 部模组' -ForegroundColor Gray
             Write-Host '   输入 [P]      : 更改《杀戮尖塔 2》安装目录    输入 [B] : 唤起 Steam 打开 BaseLib 订阅页' -ForegroundColor Gray
             Write-Host '   输入 [U]      : 卸载指定模组                  输入 [Q] : 退出工具' -ForegroundColor Gray
             Write-Host ''
@@ -606,7 +607,7 @@ function Invoke-CodexInstaller {
             } else {
                 $targetIndexes = Parse-IndexSelection -Text $choice -MaxIndex $orderedIds.Count
                 if ($targetIndexes.Count -eq 0) {
-                    Write-Host '⚠️ 未识别的输入，请直接按回车或输入 1~8 序号。' -ForegroundColor Yellow
+                    Write-Host '⚠️ 未识别的输入，请直接按回车或输入 1~9 序号。' -ForegroundColor Yellow
                     continue
                 }
             }
