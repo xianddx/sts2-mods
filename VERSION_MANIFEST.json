@@ -11,7 +11,7 @@
       "requires_baselib": false,
       "zip_file": "先古归途Mod_TenAncientsMod_v1.4.5.zip",
       "size_bytes": 24179179,
-      "sha256": "7be443ac06694b01b9125091de52a40ce39beb4bfa266a654327620416cedc32"
+      "sha256": "1e7b1243f945b094e81ffc4fb6e1aa4ffc41d3dbf79d648fe71fa9f1f87679e7"
     },
     "SpireOdysseyMod": {
       "version": "2.10.4",
@@ -21,7 +21,7 @@
       "requires_baselib": true,
       "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.10.4.zip",
       "size_bytes": 14889535,
-      "sha256": "b79005986ddcecc1f938b7df98ee3d4ffef5ce322c63ec6c3f4cfb637ba927a1"
+      "sha256": "680872796a441d2aeb71302e8d32c7ac45e50733cd4ed18ab94d4e5193f4bfa6"
     },
     "RepairerMod": {
       "version": "2.12.3",
@@ -31,7 +31,7 @@
       "requires_baselib": true,
       "zip_file": "淬火行者_炉芯相变Mod_RepairerMod_v2.12.3.zip",
       "size_bytes": 21052348,
-      "sha256": "541233e9677394a1a001214806a2fae65f39b13c771eaa8de8832309fddc7c65"
+      "sha256": "f263c7342e75417b100399b0d265103e8b90f41a97ee52035fcefa7858e34932"
     },
     "TaxidermistMod": {
       "version": "2.11.2",
@@ -41,7 +41,7 @@
       "requires_baselib": true,
       "zip_file": "缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.11.2.zip",
       "size_bytes": 18029372,
-      "sha256": "8559df7217e7bfc58fe737ceb7d44bb1803fd32e5faa3e92c08216f1ba304167"
+      "sha256": "ccbb5759385dbbc021b70f8b1413a387c608792ea144526e24f3321cfb9a97e9"
     },
     "EpigrapherMod": {
       "version": "2.0.3",
@@ -51,7 +51,7 @@
       "requires_baselib": true,
       "zip_file": "寻碑游士_朱墨活字Mod_EpigrapherMod_v2.0.3.zip",
       "size_bytes": 18706764,
-      "sha256": "1abf1ef58a4b16f0068107eb71bd52ce63e4a4a8a4458abb87709875d23c6680"
+      "sha256": "89ee06ab962cf25d2f9befb640b181a402a094a41a67c0b2059d5496342fe270"
     },
     "CinderkilnsMod": {
       "version": "0.10.8",
@@ -61,7 +61,7 @@
       "requires_baselib": true,
       "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.10.8.zip",
       "size_bytes": 26633112,
-      "sha256": "6153e0d61bfea208828529950df2fcf72c7cda4e57f7df283083cbcbda8d9d84"
+      "sha256": "9d6d7262870e978e2430c8be6b3370443416bc2b723464639400bbc13b7df29a"
     },
     "PenumbraMod": {
       "version": "0.7.8",
@@ -71,7 +71,7 @@
       "requires_baselib": true,
       "zip_file": "晦阁浮影Mod_PenumbraMod_v0.7.8.zip",
       "size_bytes": 21601777,
-      "sha256": "8598ac8d7404f90437083a4b550eedeb3376f57f23521e8752c4ccbacdd5f530"
+      "sha256": "3094c50caa9a4b21d64b7e07355f9d426eefcdb0ef6bcb74bb3a0e1ef788f049"
     },
     "ApexAbyssMod": {
       "version": "0.8.10",
@@ -81,17 +81,17 @@
       "requires_baselib": true,
       "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.8.10.zip",
       "size_bytes": 29987052,
-      "sha256": "5364cc31ee56d70f51bec105ad41eedc23253ec1788749f421f306d702020c02"
+      "sha256": "b0edd3278f5e63089718ce2d794551f5541cc2110c2301fdee455d903b504b43"
     },
     "AstralLineageMod": {
-      "version": "0.6.1",
+      "version": "0.6.2",
       "name_zh": "星轨世录",
       "name_en": "Astral Lineage",
       "zip_prefix": "星轨世录Mod_AstralLineageMod",
       "requires_baselib": true,
-      "zip_file": "星轨世录Mod_AstralLineageMod_v0.6.1.zip",
-      "size_bytes": 11685678,
-      "sha256": "1c5234616e2049edc8ce0057492c037407cbb9b4bd9a82a70ee22faf71218170"
+      "zip_file": "星轨世录Mod_AstralLineageMod_v0.6.2.zip",
+      "size_bytes": 11690123,
+      "sha256": "41a9d6db5eb1b73dbf08943c09fe09f0c29b0923f83c112b0d557a6c0673b3d3"
     }
   }
 }
