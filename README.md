@@ -43,7 +43,7 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 | 资料片 | 定位 | 版本 | 前置依赖 | 一键直下链接 | 体积 | SHA-256 |
 | :--- | :--- | :---: | :---: | :--- | :---: | :---: |
-| **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.4.4` | **免前置原生** | [`⬇️ 先古归途Mod_TenAncientsMod_v1.4.4.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.4.4.zip?raw=1) | 23.06 MB | `a3be2ad8d3d5` |
+| **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.4.5` | **免前置原生** | [`⬇️ 先古归途Mod_TenAncientsMod_v1.4.5.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.4.5.zip?raw=1) | 23.06 MB | `7be443ac0669` |
 | **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.10.4` | `BaseLib >= 3.4.10` | [`⬇️ 尖塔异闻Mod_SpireOdysseyMod_v2.10.4.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.10.4.zip?raw=1) | 14.20 MB | `b79005986ddc` |
 | **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.12.3` | `BaseLib >= 3.4.10` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.12.3.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.12.3.zip?raw=1) | 20.08 MB | `541233e96773` |
 | **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.11.2` | `BaseLib >= 3.4.10` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.11.2.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.11.2.zip?raw=1) | 17.19 MB | `8559df7217e7` |
@@ -59,7 +59,7 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 ### Ⅰ · 世界奇谭与失落先古
 
-#### 1. 先古归途 · *Ancients' Return*（`TenAncientsMod` v1.4.4）
+#### 1. 先古归途 · *Ancients' Return*（`TenAncientsMod` v1.4.5）
 > *沉眠于断桥、旧窑、陈卤坛与空戏院中的十位先古，在千年后重返高塔。*
 
 会自己走路的石阶「拗脊」、百摊负行的「驮罗」、掌拓泥娃的「阿摁」、长居陈卤的「瓮姥」、折翼渡鹭「翘趾」、自拆缝线的鱼医「缝鳃」、独坐满堂的「满座」、葬纸甲虫「呷灰」、两头长虫「褶褶」与吞掉半拍的古钟「拾嗒」齐聚第二、三幕。收录 **100 件一物一核的先古遗物**（含多件可于战局中轻点触发的顶栏主动造物）、**10 篇贯通高塔纪年的时间线纪事**及面向全角色的多轮重逢对白；**免前置原生运行**，无论原版或平行章节、单人或联机皆浑然天成。
@@ -112,8 +112,10 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 ## 📝 最近更新 (Release Notes)
 
-### 📅 2026-12-19 · 版本更新：星轨世录 v0.6.1
+### 📅 2026-12-19 · 版本更新：先古归途 v1.4.5、星轨世录 v0.6.1
 
+- **先古归途** (`TenAncientsMod` **v1.4.5**)
+  - 修复鱼骨缝针（FishboneSutureNeedle）与延后拆线（DeferredSuturePower）在回合结束、战斗结束时的状态残留与联机/报错风险：按受击当下回合归属独立记录延后切片、清理时补全 AfterCombatVictory，并加入 CombatState 与 CombatManager.Instance.IsEnding 防护。
 - **星轨世录** (`AstralLineageMod` **v0.6.1**)
   - 修复【恶兆迷障】开战洗入【晕眩】未注册至当前 ICombatState 导致抽牌阶段回合主循环崩溃（表现为无回合结束按钮、无法出牌、客机未抽牌）的致命 Bug；修复【倾囊客】在回合结束弃牌阶段误触发回能抽牌的问题（严格限定 PlayerTurnPhase.Play）；消除【定鼎客】在 Hook.ShouldPlay 中受本机手牌 UI 每帧轮询污染导致的吞双发与联机失步（改由锁步出牌管线 Hook.ModifyCardPlayResultLocation 对称捕获且重放不占 4 张上限）；将【孽障难消】移至 Hook.BeforeFlush 以保留灼伤与悔恨结算；为【窄袖拘束】补齐 BaseLib 手牌上限兼容；修复跨幕先古休整多人重复扣减回血、补齐非卡牌格挡 CreatureCmd.GainBlock 护盾钩子与【净火焚牌】二次确认，并升级高对比度惩罚契约圣坛与 Esc 菜单自动避让
 

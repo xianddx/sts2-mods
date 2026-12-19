@@ -2,8 +2,10 @@
 
 本文件完整记录九款独立资料片模组历次发布与版本更新内容，由发布管线自动维护并与首页 `README.md` 同步。
 
-### 📅 2026-12-19 · 版本更新：星轨世录 v0.6.1
+### 📅 2026-12-19 · 版本更新：先古归途 v1.4.5、星轨世录 v0.6.1
 
+- **先古归途** (`TenAncientsMod` **v1.4.5**)
+  - 修复鱼骨缝针（FishboneSutureNeedle）与延后拆线（DeferredSuturePower）在回合结束、战斗结束时的状态残留与联机/报错风险：按受击当下回合归属独立记录延后切片、清理时补全 AfterCombatVictory，并加入 CombatState 与 CombatManager.Instance.IsEnding 防护。
 - **星轨世录** (`AstralLineageMod` **v0.6.1**)
   - 修复【恶兆迷障】开战洗入【晕眩】未注册至当前 ICombatState 导致抽牌阶段回合主循环崩溃（表现为无回合结束按钮、无法出牌、客机未抽牌）的致命 Bug；修复【倾囊客】在回合结束弃牌阶段误触发回能抽牌的问题（严格限定 PlayerTurnPhase.Play）；消除【定鼎客】在 Hook.ShouldPlay 中受本机手牌 UI 每帧轮询污染导致的吞双发与联机失步（改由锁步出牌管线 Hook.ModifyCardPlayResultLocation 对称捕获且重放不占 4 张上限）；将【孽障难消】移至 Hook.BeforeFlush 以保留灼伤与悔恨结算；为【窄袖拘束】补齐 BaseLib 手牌上限兼容；修复跨幕先古休整多人重复扣减回血、补齐非卡牌格挡 CreatureCmd.GainBlock 护盾钩子与【净火焚牌】二次确认，并升级高对比度惩罚契约圣坛与 Esc 菜单自动避让
 

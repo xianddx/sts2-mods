@@ -4,14 +4,14 @@
   "min_baselib_version": "3.4.10",
   "mods": {
     "TenAncientsMod": {
-      "version": "1.4.4",
+      "version": "1.4.5",
       "name_zh": "先古归途",
       "name_en": "Ancients' Return",
       "zip_prefix": "先古归途Mod_TenAncientsMod",
       "requires_baselib": false,
-      "zip_file": "先古归途Mod_TenAncientsMod_v1.4.4.zip",
-      "size_bytes": 24177753,
-      "sha256": "a3be2ad8d3d509cfa15fc804a59230e5bcc9a909bb654d24a6a85f23fa2ed731"
+      "zip_file": "先古归途Mod_TenAncientsMod_v1.4.5.zip",
+      "size_bytes": 24179179,
+      "sha256": "7be443ac06694b01b9125091de52a40ce39beb4bfa266a654327620416cedc32"
     },
     "SpireOdysseyMod": {
       "version": "2.10.4",

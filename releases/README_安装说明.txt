@@ -31,7 +31,7 @@
 
 3. 九部独立资料片一览
 
-   - TenAncientsMod (v1.4.4) ——【先古归途】(Ancients' Return)
+   - TenAncientsMod (v1.4.5) ——【先古归途】(Ancients' Return)
      十位隐于断桥、旧窑、陈卤与空戏院的失落先古重返高塔，带来 100 件一物一核的先古遗物（含战局主动造物）、10 篇贯通五纪的时间线纪事与全角色多轮重逢对白。免前置原生运行。
 
    - SpireOdysseyMod (v2.10.4) ——【尖塔异闻】(Spire Apocrypha)
