@@ -51,7 +51,7 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.10.8` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.10.8.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.10.8.zip?raw=1) | 25.40 MB | `a0af2f79f968` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.7.8` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.7.8.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.7.8.zip?raw=1) | 20.60 MB | `150b46cd6b13` |
 | **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.8.10` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.8.10.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.8.10.zip?raw=1) | 28.60 MB | `79106558517c` |
-| **星轨世录**<br>*Astral Lineage* | 世代天赋与契约大修 | `v0.2.0` | `BaseLib >= 3.4.10` | [`⬇️ 星轨世录Mod_AstralLineageMod_v0.2.0.zip`](releases/%E6%98%9F%E8%BD%A8%E4%B8%96%E5%BD%95Mod_AstralLineageMod_v0.2.0.zip?raw=1) | 7.42 MB | `bc0e649ec4d1` |
+| **星轨世录**<br>*Astral Lineage* | 世代天赋与契约大修 | `v0.3.0` | `BaseLib >= 3.4.10` | [`⬇️ 星轨世录Mod_AstralLineageMod_v0.3.0.zip`](releases/%E6%98%9F%E8%BD%A8%E4%B8%96%E5%BD%95Mod_AstralLineageMod_v0.3.0.zip?raw=1) | 9.53 MB | `834cb2737801` |
 
 > 💡 **单包直下提示**：上表链接均已启用 `?raw=1` 直链，**单击文件名即可直接触发浏览器下载**，无需跳转二级页面再点 Download raw file；另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -105,12 +105,17 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 ### Ⅳ · 世代星盘与契约大修
 
-#### 9. 星轨世录 · *Astral Lineage*（`AstralLineageMod` v0.2.0）
+#### 9. 星轨世录 · *Astral Lineage*（`AstralLineageMod` v0.3.0）
 > *当涅奥隐去赐福，攀塔者以世代塔烬点亮三脉星盘，在熔炉契约前亲手定制每一局试炼。*
 
 融合世代传承星盘与哈迪斯式惩罚契约的全局规则扩展：主菜单新增动态星云渲染的**【高塔三脉星盘】**（血脉演武、薪火牌魂、星商秘宝三脉 12 节点，涵盖可自选副职业卡池的**双生血谱**、自选上局终盘普通/罕见牌继承的**传家牌匣**、无次数限制篝火删牌**净火焚牌**、每幕跨线跳格**星盘粉笔**与开局三选一普通遗物**家传宝库**）；单人局统一锁定原版**进阶 0（A0）**纯净基底并移除起点涅奥祝福，改由**【高塔契约热力调控与天赋整备台】**自由开关已解锁天赋、挑选 **8 项贯穿全局的子嗣双刃性格特质**，并组合 **26 条异变与多阶数值契约**（含全遗物化为原版蜡制遗物的【烛火奉纳】等，最高 50 点热度驱动最高 5 倍塔烬收益）。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-19 · 版本更新：星轨世录 v0.3.0
+
+- **星轨世录** (`AstralLineageMod` **v0.3.0**)
+  - 实现多人分权同步与锁步入塔（契约热力与星盘天赋含未解锁节点统一按主机实时同步并在客机只读加锁，传家牌匣上局继承卡牌/家传宝库三选一遗物/双生血谱副职业/子嗣双刃特质开放客机独立自选与准备状态同步）；全选人界面彻底隐藏移除A0-A10进阶栏并全链路锁定A0基数；新增【进阶之灾】（1点）与第1/2/3幕【初幕/中幕/终幕双王】双首领契约（各1点），按实战难度重配29条契约至满额60点热度；升级哈迪斯式0-60点熔金热力条与每10点里程碑悬赏勋章，增绘6枚原版水粉厚涂纹章并修复构建脚本完整打包全部44张手绘贴图
 
 ### 📅 2026-12-19 · 版本更新：星轨世录 v0.2.0
 
@@ -151,15 +156,6 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
   - 全面对齐《杀戮尖塔 2》官方中英双语文风：重构全部剧场怪物机制与恐惧支配能力、遗物、附魔与全部晦阁事件选项描述，统一英文动态单复数与关键字着色
 - **伪穹真渊** (`ApexAbyssMod` **v0.8.9**)
   - 全面对齐《杀戮尖塔 2》官方中英双语文风：重构沉海错种四阶段文本、衍生状态牌（消除重复消耗词条）、32 项双终局敌我能力、荒疫苦难、9 项逆向赐福与第四幕休息处工台描述
-
-### 📅 2026-12-17 · 版本更新：烬窑遗火 v0.10.6、晦阁浮影 v0.7.6、伪穹真渊 v0.8.8
-
-- **烬窑遗火** (`CinderkilnsMod` **v0.10.6**)
-  - 多人人数判定统一改为本局游玩玩家人数（Players.Count），怪物群体施加效果锁定PlayerCreatures不再误挂奥斯提，并兼容奥斯提替亡灵契约师受击与攻击时的油火引爆、镇墓石印、釉粘偷敏、湿泥抖落与血蜡嫁衣结算
-- **晦阁浮影** (`PenumbraMod` **v0.7.6**)
-  - 多人人数判定统一改为本局游玩玩家人数（Players.Count）且不随队友或召唤物阵亡缩放阈值，怪物群体施加效果锁定PlayerCreatures不再误挂奥斯提，追光锁位兼容奥斯提受击映射且忽略奥斯提死亡误清
-- **伪穹真渊** (`ApexAbyssMod` **v0.8.8**)
-  - 多人人数判定、单玩家份额与敌方力量节流统一改为本局游玩玩家人数（Players.Count），怪物群体施加效果与饲火幼灵亡语锁定PlayerCreatures防止误挂或双倍命中奥斯提，兼容奥斯提替身受击触发血腥追猎与蚀骨毒液
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 
