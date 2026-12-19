@@ -43,15 +43,15 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 | 资料片 | 定位 | 版本 | 前置依赖 | 一键直下链接 | 体积 | SHA-256 |
 | :--- | :--- | :---: | :---: | :--- | :---: | :---: |
-| **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.4.4` | **免前置原生** | [`⬇️ 先古归途Mod_TenAncientsMod_v1.4.4.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.4.4.zip?raw=1) | 23.06 MB | `7dd9e64f0ef4` |
-| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.10.4` | `BaseLib >= 3.4.10` | [`⬇️ 尖塔异闻Mod_SpireOdysseyMod_v2.10.4.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.10.4.zip?raw=1) | 14.20 MB | `7ac0cf79d4a7` |
-| **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.12.3` | `BaseLib >= 3.4.10` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.12.3.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.12.3.zip?raw=1) | 20.08 MB | `565980f9299d` |
-| **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.11.2` | `BaseLib >= 3.4.10` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.11.2.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.11.2.zip?raw=1) | 17.19 MB | `7348e2ccfefc` |
-| **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v2.0.3` | `BaseLib >= 3.4.10` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v2.0.3.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v2.0.3.zip?raw=1) | 17.84 MB | `04cb6832bc9a` |
-| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.10.8` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.10.8.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.10.8.zip?raw=1) | 25.40 MB | `a0af2f79f968` |
-| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.7.8` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.7.8.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.7.8.zip?raw=1) | 20.60 MB | `150b46cd6b13` |
-| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.8.10` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.8.10.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.8.10.zip?raw=1) | 28.60 MB | `79106558517c` |
-| **星轨世录**<br>*Astral Lineage* | 世代天赋与契约大修 | `v0.5.1` | `BaseLib >= 3.4.10` | [`⬇️ 星轨世录Mod_AstralLineageMod_v0.5.1.zip`](releases/%E6%98%9F%E8%BD%A8%E4%B8%96%E5%BD%95Mod_AstralLineageMod_v0.5.1.zip?raw=1) | 9.85 MB | `d83b42546236` |
+| **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.4.4` | **免前置原生** | [`⬇️ 先古归途Mod_TenAncientsMod_v1.4.4.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.4.4.zip?raw=1) | 23.06 MB | `0bf58f4d67b6` |
+| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.10.4` | `BaseLib >= 3.4.10` | [`⬇️ 尖塔异闻Mod_SpireOdysseyMod_v2.10.4.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.10.4.zip?raw=1) | 14.20 MB | `1d1c6a332d17` |
+| **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.12.3` | `BaseLib >= 3.4.10` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.12.3.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.12.3.zip?raw=1) | 20.08 MB | `2834c07a5918` |
+| **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.11.2` | `BaseLib >= 3.4.10` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.11.2.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.11.2.zip?raw=1) | 17.19 MB | `6ed84da48c8c` |
+| **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v2.0.3` | `BaseLib >= 3.4.10` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v2.0.3.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v2.0.3.zip?raw=1) | 17.84 MB | `053e98f75bd1` |
+| **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.10.8` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.10.8.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.10.8.zip?raw=1) | 25.40 MB | `1ece0140413e` |
+| **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.7.8` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.7.8.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.7.8.zip?raw=1) | 20.60 MB | `a9851604b001` |
+| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.8.10` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.8.10.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.8.10.zip?raw=1) | 28.60 MB | `728995d7013a` |
+| **星轨世录**<br>*Astral Lineage* | 世代星盘与契约大修 | `v0.5.1` | `BaseLib >= 3.4.10` | [`⬇️ 星轨世录Mod_AstralLineageMod_v0.5.1.zip`](releases/%E6%98%9F%E8%BD%A8%E4%B8%96%E5%BD%95Mod_AstralLineageMod_v0.5.1.zip?raw=1) | 9.85 MB | `9aa82a79ea48` |
 
 > 💡 **单包直下提示**：上表链接均已启用 `?raw=1` 直链，**单击文件名即可直接触发浏览器下载**，无需跳转二级页面再点 Download raw file；另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -106,9 +106,9 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 ### Ⅳ · 世代星盘与契约大修
 
 #### 9. 星轨世录 · *Astral Lineage*（`AstralLineageMod` v0.5.1）
-> *当涅奥隐去赐福，攀塔者以世代塔烬点亮三脉星盘，在熔炉契约前亲手定制每一局试炼。*
+> *当涅奥隐去旧日赐福，攀塔者以世代塔烬点亮三脉星盘，在契约圣坛前亲手铸就每一局试炼。*
 
-融合世代传承星盘与哈迪斯式惩罚契约的全局规则扩展：主菜单新增动态星云渲染的**【高塔三脉星盘】**（血脉演武、薪火牌魂、星商秘宝三脉 12 节点，涵盖可自选副职业卡池的**双生血谱**、自选上局终盘普通/罕见牌继承的**传家牌匣**、无次数限制篝火删牌**净火焚牌**、每幕跨线跳格**星盘粉笔**与开局三选一普通遗物**家传宝库**）；单人局统一锁定原版**进阶 0（A0）**纯净基底并移除起点涅奥祝福，改由**【高塔契约热力调控与天赋整备台】**自由开关已解锁天赋、挑选 **8 项贯穿全局的子嗣双刃性格特质**，并组合 **26 条异变与多阶数值契约**（含全遗物化为原版蜡制遗物的【烛火奉纳】等，最高 50 点热度驱动最高 5 倍塔烬收益）。
+融合跨世代家族星盘与哈迪斯式惩罚契约的全局规则大修：主界面内置纯黑高对比度**【三脉星盘】**（血武轨、命魂轨、星商轨对称 12 项星轨天赋，涵盖跨职业卡牌池**双生血谱**、特质重选**星命重择**、承继上代遗牌**传家牌匣**、休息处常驻删牌**净火焚牌**、每幕越线择路**星盘粉笔**，以及可奉纳塔烬迎取开局普通遗物的长线消耗池**家传宝库**）；踏入高塔时不再沿用传统进阶等级，而是于**【惩罚契约圣坛】**自由缔结 **29 项灾厄契约**（最高 60 点热度与 6 阶十点热度赏金勋章），为本代传人择定 **10 项传人特质（三选一）**与个人行装，并完整支持 **1–4 人单机与多人联机分权同步**。
 
 ## 📝 最近更新 (Release Notes)
 
