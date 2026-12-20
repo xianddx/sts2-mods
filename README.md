@@ -51,7 +51,7 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.10.8` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.10.8.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.10.8.zip?raw=1) | 25.40 MB | `569a5b63312f` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.7.8` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.7.8.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.7.8.zip?raw=1) | 20.60 MB | `45d3c1f3034b` |
 | **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.8.10` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.8.10.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.8.10.zip?raw=1) | 28.60 MB | `8ba126881763` |
-| **星轨世录**<br>*Astral Lineage* | 世代星盘与契约大修 | `v0.7.1` | `BaseLib >= 3.4.10` | [`⬇️ 星轨世录Mod_AstralLineageMod_v0.7.1.zip`](releases/%E6%98%9F%E8%BD%A8%E4%B8%96%E5%BD%95Mod_AstralLineageMod_v0.7.1.zip?raw=1) | 4.29 MB | `549527941caa` |
+| **星轨世录**<br>*Astral Lineage* | 世代星盘与契约大修 | `v0.7.2` | `BaseLib >= 3.4.10` | [`⬇️ 星轨世录Mod_AstralLineageMod_v0.7.2.zip`](releases/%E6%98%9F%E8%BD%A8%E4%B8%96%E5%BD%95Mod_AstralLineageMod_v0.7.2.zip?raw=1) | 4.28 MB | `7e4d0d2a0676` |
 
 > 💡 **单包直下提示**：上表链接均已启用 `?raw=1` 直链，**单击文件名即可直接触发浏览器下载**，无需跳转二级页面再点 Download raw file；另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -105,12 +105,17 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 ### Ⅳ · 世代星盘与契约大修
 
-#### 9. 星轨世录 · *Astral Lineage*（`AstralLineageMod` v0.7.1）
+#### 9. 星轨世录 · *Astral Lineage*（`AstralLineageMod` v0.7.2）
 > *当涅奥隐去旧日赐福，攀塔者以世代塔烬点亮五脉星盘，在契约圣坛前亲手铸就每一局试炼。*
 
 彻底剔除纯数值加减灌水、融合跨世代家族星盘与哈迪斯式策略契约的全局规则大修：主界面内置对称 `5 脉 × 5 阶` 共 **25 项高自主性战略天赋**的**【五脉星盘】**（涵盖首轮换羽、营火双动、跨轮留甲存费、最右保留、家学四式起始变法、星签重铸、命炉易形、净火焚牌、重燃薪火、萃炼灵药、入店典当、购买补货、80 金黑市赊契及精英/宝箱三选一遗物）；踏入高塔时取代传统进阶等级，于**【契约圣坛 · 战前整备】**自由缔结 **24 项战阵与旅途策略契约**（满额 60 点热度与 6 阶十点热度赏金勋章），为本代传人择定 **10 大纯流派传人特质（三选一）**、起始牌组流派与个人行装，并完整支持 **1–4 人单机与多人联机分权锁步同步**。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-20 · 版本更新：星轨世录 v0.7.2
+
+- **星轨世录** (`AstralLineageMod` **v0.7.2**)
+  - 实装极简高级黑金视觉体系与方案一去树化技能界面【夜之星镜】：重制全套 78 张统一拉丝香槟金纹扁平美术贴图与哑光深黑曜底幕；彻底摒弃圆点连线技能树，重构为左侧大字号 2×2【入塔常驻赐福总览】主碑 + 右侧《哈迪斯》夜之魔镜式五脉高留白铭牌横条（含实时前后收益预览、单阶退费与重置本脉）；同步将【契约圣坛】与局内地图状态牌重构为 1px 香槟金细线 + 3px 朱砂左标契约清单 + 黄金留白比例特质卡与常驻战前入塔净面板
 
 ### 📅 2026-12-20 · 版本更新：星轨世录 v0.7.1
 
@@ -131,13 +136,6 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 - **星轨世录** (`AstralLineageMod` **v0.6.2**)
   - v0.6.2 深度彻查修复：单人/多人双存档按 RunSeed 隔离与 QuickSL 检查点回档一致、第 0 层涅奥房保存退出再继续游戏软锁修复、多人 LoadRunLobby 读档大厅预同步、迟滞枷锁/定鼎客/黑市限购中英思考气泡与 0 费牌耗能判定、护宝贪魔幂等血税、同层多包奖励盐隔离与稀有枯竭不覆盖双生血谱、双首领独立击败计数、五脉星盘输入防穿透与旧档传承连线优化
-
-### 📅 2026-12-19 · 版本更新：先古归途 v1.4.5、星轨世录 v0.6.1
-
-- **先古归途** (`TenAncientsMod` **v1.4.5**)
-  - 修复鱼骨缝针（FishboneSutureNeedle）与延后拆线（DeferredSuturePower）在回合结束、战斗结束时的状态残留与联机/报错风险：按受击当下回合归属独立记录延后切片、清理时补全 AfterCombatVictory，并加入 CombatState 与 CombatManager.Instance.IsEnding 防护。
-- **星轨世录** (`AstralLineageMod` **v0.6.1**)
-  - 修复【恶兆迷障】开战洗入【晕眩】未注册至当前 ICombatState 导致抽牌阶段回合主循环崩溃（表现为无回合结束按钮、无法出牌、客机未抽牌）的致命 Bug；修复【倾囊客】在回合结束弃牌阶段误触发回能抽牌的问题（严格限定 PlayerTurnPhase.Play）；消除【定鼎客】在 Hook.ShouldPlay 中受本机手牌 UI 每帧轮询污染导致的吞双发与联机失步（改由锁步出牌管线 Hook.ModifyCardPlayResultLocation 对称捕获且重放不占 4 张上限）；将【孽障难消】移至 Hook.BeforeFlush 以保留灼伤与悔恨结算；为【窄袖拘束】补齐 BaseLib 手牌上限兼容；修复跨幕先古休整多人重复扣减回血、补齐非卡牌格挡 CreatureCmd.GainBlock 护盾钩子与【净火焚牌】二次确认，并升级高对比度惩罚契约圣坛与 Esc 菜单自动避让
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 
