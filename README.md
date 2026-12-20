@@ -2,7 +2,7 @@
 
 > *塔门再度洞开之时，被纪元遗忘的先古、未曾记载的异闻、三位异途攀登者、被云雾与深海掩埋的另一重高塔，以及铭刻世代血脉的三脉星盘，也随之苏醒。*
 
-> **适配版本**：`Slay the Spire 2 v0.115.0+` ｜ **前置依赖**：`BaseLib v3.4.10+`（《先古归途》免前置） ｜ **支持平台**：Windows / macOS / Linux / Steam Deck ｜ **最近更新**：`2026-12-19`
+> **适配版本**：`Slay the Spire 2 v0.115.0+` ｜ **前置依赖**：`BaseLib v3.4.10+`（《先古归途》免前置） ｜ **支持平台**：Windows / macOS / Linux / Steam Deck ｜ **最近更新**：`2026-12-20`
 
 **《高塔秘卷》（Codex of the Spire）** 是一套面向《杀戮尖塔 2》（*Slay the Spire 2*）打造的九部大型独立资料片。全系列彼此解耦、自由拆装——你可以只挑选最合心意的一部轻装上阵，也可以将九部尽数启用，拼合出一座更辽阔、也更深不可测的高塔。
 
@@ -51,7 +51,7 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.10.8` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.10.8.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.10.8.zip?raw=1) | 25.40 MB | `9d6d7262870e` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.7.8` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.7.8.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.7.8.zip?raw=1) | 20.60 MB | `3094c50caa9a` |
 | **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.8.10` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.8.10.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.8.10.zip?raw=1) | 28.60 MB | `b0edd3278f5e` |
-| **星轨世录**<br>*Astral Lineage* | 世代星盘与契约大修 | `v0.6.2` | `BaseLib >= 3.4.10` | [`⬇️ 星轨世录Mod_AstralLineageMod_v0.6.2.zip`](releases/%E6%98%9F%E8%BD%A8%E4%B8%96%E5%BD%95Mod_AstralLineageMod_v0.6.2.zip?raw=1) | 11.15 MB | `41a9d6db5eb1` |
+| **星轨世录**<br>*Astral Lineage* | 世代星盘与契约大修 | `v0.6.3` | `BaseLib >= 3.4.10` | [`⬇️ 星轨世录Mod_AstralLineageMod_v0.6.3.zip`](releases/%E6%98%9F%E8%BD%A8%E4%B8%96%E5%BD%95Mod_AstralLineageMod_v0.6.3.zip?raw=1) | 11.92 MB | `8dcfa542f160` |
 
 > 💡 **单包直下提示**：上表链接均已启用 `?raw=1` 直链，**单击文件名即可直接触发浏览器下载**，无需跳转二级页面再点 Download raw file；另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -105,12 +105,17 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 ### Ⅳ · 世代星盘与契约大修
 
-#### 9. 星轨世录 · *Astral Lineage*（`AstralLineageMod` v0.6.2）
+#### 9. 星轨世录 · *Astral Lineage*（`AstralLineageMod` v0.6.3）
 > *当涅奥隐去旧日赐福，攀塔者以世代塔烬点亮三脉星盘，在契约圣坛前亲手铸就每一局试炼。*
 
 融合跨世代家族星盘与哈迪斯式惩罚契约的全局规则大修：主界面内置纯黑高对比度**【三脉星盘】**（血武轨、命魂轨、星商轨对称 12 项星轨天赋，涵盖跨职业卡牌池**双生血谱**、特质重选**星命重择**、承继上代遗牌**传家牌匣**、休息处常驻删牌**净火焚牌**、每幕越线择路**星盘粉笔**，以及可奉纳塔烬迎取开局普通遗物的长线消耗池**家传宝库**）；踏入高塔时不再沿用传统进阶等级，而是于**【惩罚契约圣坛】**自由缔结 **29 项灾厄契约**（最高 60 点热度与 6 阶十点热度赏金勋章），为本代传人择定 **10 项传人特质（三选一）**与个人行装，并完整支持 **1–4 人单机与多人联机分权同步**。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-20 · 版本更新：星轨世录 v0.6.3
+
+- **星轨世录** (`AstralLineageMod` **v0.6.3**)
+  - 全面重构五脉星盘技能树与契约圣坛热力整备界面：扩充并修复全部 75 张手绘水粉 UI 贴图（补齐 16 枚语义化契约印章与增益/减益圣徽、消除高光破洞与横幅拉伸）；树面新增实时加成微签、升级前后收益对比、单阶无损退费与【入塔常驻加成总览】；契约圣坛新增【已开启】筛选、5 档对齐阶位预设、传人特质收益▲/代价▼双行排版、常驻【战前入塔净面板 + 加成/减益双栏总览】及顶层悬浮详情卡，联动升级局内地图右上角铭牌悬停总览，并对全量中英文案进行精炼重写，简洁清晰
 
 ### 📅 2026-12-19 · 版本更新：星轨世录 v0.6.2
 
@@ -133,11 +138,6 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 - **星轨世录** (`AstralLineageMod` **v0.5.1**)
   - 家传宝库升级为塔烬奉纳迎取机制（按 25 热度通关奖励浮动于 460~580 塔烬，赋予满级星盘后塔烬长线用途）；全面重构惩罚契约圣坛高清晰度排版（三区顶部仪盘、内嵌黑曜石阅读底衬、1 阶契约单键开关、双行无截断特质横幅与独立分区卡片）；全模组文本完成正式发行级游戏规范润色，彻底剔除机械化开发术语
-
-### 📅 2026-12-19 · 版本更新：星轨世录 v0.5.0
-
-- **星轨世录** (`AstralLineageMod` **v0.5.0**)
-  - 移除【名门声望】（自动全额退还旧存档已投入塔烬），将三脉星盘重构为 #05060A 纯黑高对比度 3脉×4阶 对称极简界面（严格要求前序节点点亮≥Lv.1方可解锁下一阶，树面节点仅保留纯净名称并去除一切冗余描述与括号后缀，右侧详情卡精简为一句话核心效果）
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 
