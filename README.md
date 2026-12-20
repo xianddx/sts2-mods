@@ -51,7 +51,7 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.10.8` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.10.8.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.10.8.zip?raw=1) | 25.40 MB | `569a5b63312f` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.7.8` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.7.8.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.7.8.zip?raw=1) | 20.60 MB | `45d3c1f3034b` |
 | **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.8.10` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.8.10.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.8.10.zip?raw=1) | 28.60 MB | `8ba126881763` |
-| **星轨世录**<br>*Astral Lineage* | 世代星盘与契约大修 | `v0.7.2` | `BaseLib >= 3.4.10` | [`⬇️ 星轨世录Mod_AstralLineageMod_v0.7.2.zip`](releases/%E6%98%9F%E8%BD%A8%E4%B8%96%E5%BD%95Mod_AstralLineageMod_v0.7.2.zip?raw=1) | 4.28 MB | `7e4d0d2a0676` |
+| **星轨世录**<br>*Astral Lineage* | 世代星盘与契约大修 | `v0.7.2` | `BaseLib >= 3.4.10` | [`⬇️ 星轨世录Mod_AstralLineageMod_v0.7.2.zip`](releases/%E6%98%9F%E8%BD%A8%E4%B8%96%E5%BD%95Mod_AstralLineageMod_v0.7.2.zip?raw=1) | 4.28 MB | `653a57b803fc` |
 
 > 💡 **单包直下提示**：上表链接均已启用 `?raw=1` 直链，**单击文件名即可直接触发浏览器下载**，无需跳转二级页面再点 Download raw file；另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
