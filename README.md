@@ -51,7 +51,7 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.10.8` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.10.8.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.10.8.zip?raw=1) | 25.40 MB | `569a5b63312f` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.7.8` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.7.8.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.7.8.zip?raw=1) | 20.60 MB | `45d3c1f3034b` |
 | **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.8.10` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.8.10.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.8.10.zip?raw=1) | 28.60 MB | `8ba126881763` |
-| **星轨世录**<br>*Astral Lineage* | 世代星盘与契约大修 | `v0.8.0` | `BaseLib >= 3.4.10` | [`⬇️ 星轨世录Mod_AstralLineageMod_v0.8.0.zip`](releases/%E6%98%9F%E8%BD%A8%E4%B8%96%E5%BD%95Mod_AstralLineageMod_v0.8.0.zip?raw=1) | 4.81 MB | `47b4b3d0be50` |
+| **星轨世录**<br>*Astral Lineage* | 世代星盘与契约大修 | `v0.8.1` | `BaseLib >= 3.4.10` | [`⬇️ 星轨世录Mod_AstralLineageMod_v0.8.1.zip`](releases/%E6%98%9F%E8%BD%A8%E4%B8%96%E5%BD%95Mod_AstralLineageMod_v0.8.1.zip?raw=1) | 4.85 MB | `41ab6792219a` |
 
 > 💡 **单包直下提示**：上表链接均已启用 `?raw=1` 直链，**单击文件名即可直接触发浏览器下载**，无需跳转二级页面再点 Download raw file；另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -105,12 +105,17 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 ### Ⅳ · 世代星盘与契约大修
 
-#### 9. 星轨世录 · *Astral Lineage*（`AstralLineageMod` v0.8.0）
+#### 9. 星轨世录 · *Astral Lineage*（`AstralLineageMod` v0.8.1）
 > *当涅奥隐去旧日赐福，攀塔者以世代塔烬点亮五脉星盘，在契约圣坛前亲手铸就每一局试炼。*
 
 彻底剔除纯数值加减灌水、融合跨世代家族星盘与哈迪斯式策略契约的全局规则大修：主界面内置对称 `5 脉 × 5 阶` 共 **25 项高自主性战略天赋**的**【五脉星盘】**（涵盖首轮换羽、营火双动、跨轮留甲存费、最右保留、家学四式起始变法、星签重铸、命炉易形、净火焚牌、重燃薪火、萃炼灵药、入店典当、购买补货、80 金黑市赊契及精英/宝箱三选一遗物）；踏入高塔时取代传统进阶等级，于**【契约圣坛 · 战前整备】**自由缔结 **24 项战阵与旅途策略契约**（满额 60 点热度与 6 阶十点热度赏金勋章），为本代传人择定 **10 大纯流派传人特质（三选一）**、起始牌组流派与个人行装，并完整支持 **1–4 人单机与多人联机分权锁步同步**。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2026-12-20 · 版本更新：星轨世录 v0.8.1
+
+- **星轨世录** (`AstralLineageMod` **v0.8.1**)
+  - v0.8.1 原版《杀戮尖塔 2》双语文风全面打磨：全量重写 18 项传人特质、26 项星盘能力、33 项契约、家学四式流派、4 项休息处行动与 13 条局内第一人称角色气泡/选牌提示的中英双语文案，严格对齐官方术语（阶段/Boss/休息处/商店/格挡/能量/耗能/重掷/药水栏位/蜡制遗物/恐惧模式），升级特质卡面双行自适应排版，并同步左侧星盘总览与地图悬浮卡数值。
 
 ### 📅 2026-12-20 · 版本更新：星轨世录 v0.8.0
 
@@ -131,11 +136,6 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 - **星轨世录** (`AstralLineageMod` **v0.7.0**)
   - v0.7.0 纯策略机制大修：彻底剔除星盘、特质与热度契约中的纯数值加减灌水，全面升级为25项高自主性星轨机制（首轮换羽、营火双动、跨轮留甲存费、家学四式起始变法、星签重铸、命炉易形、重燃薪火、萃炼灵药、入店典当、购买补货、80金赊契、精英与宝箱三选一遗物等）、10大纯流派传人特质与24项改变战斗及路线思路的策略契约（满额60热度），内置旧存档塔烬无损折算退费迁移
-
-### 📅 2026-12-20 · 版本更新：星轨世录 v0.6.3
-
-- **星轨世录** (`AstralLineageMod` **v0.6.3**)
-  - 全面重构五脉星盘技能树与契约圣坛热力整备界面：扩充并修复全部 75 张手绘水粉 UI 贴图（补齐 16 枚语义化契约印章与增益/减益圣徽、消除高光破洞与横幅拉伸）；树面新增实时加成微签、升级前后收益对比、单阶无损退费与【入塔常驻加成总览】；契约圣坛新增【已开启】筛选、5 档对齐阶位预设、传人特质收益▲/代价▼双行排版、常驻【战前入塔净面板 + 加成/减益双栏总览】及顶层悬浮详情卡，联动升级局内地图右上角铭牌悬停总览，并对全量中英文案进行精炼重写，简洁清晰
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 
