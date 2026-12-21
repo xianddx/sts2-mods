@@ -51,7 +51,7 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.10.13` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.10.13.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.10.13.zip?raw=1) | 25.48 MB | `9c13099867d4` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.7.13` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.7.13.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.7.13.zip?raw=1) | 20.72 MB | `fd3a56dca70b` |
 | **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.8.15` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.8.15.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.8.15.zip?raw=1) | 28.68 MB | `6f4dcde861df` |
-| **星轨世录**<br>*Astral Lineage* | 世代星盘与契约大修 | `v0.9.6` | `BaseLib >= 3.4.10` | [`⬇️ 星轨世录Mod_AstralLineageMod_v0.9.6.zip`](releases/%E6%98%9F%E8%BD%A8%E4%B8%96%E5%BD%95Mod_AstralLineageMod_v0.9.6.zip?raw=1) | 4.91 MB | `480d8a156fbf` |
+| **星轨世录**<br>*Astral Lineage* | 世代星盘与契约大修 | `v0.9.7` | `BaseLib >= 3.4.10` | [`⬇️ 星轨世录Mod_AstralLineageMod_v0.9.7.zip`](releases/%E6%98%9F%E8%BD%A8%E4%B8%96%E5%BD%95Mod_AstralLineageMod_v0.9.7.zip?raw=1) | 4.91 MB | `3cb35eb823d7` |
 
 > 💡 **单包直下提示**：上表链接均已启用 `?raw=1` 直链，**单击文件名即可直接触发浏览器下载**，无需跳转二级页面再点 Download raw file；另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
 
@@ -105,7 +105,7 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 ### Ⅳ · 世代星盘与契约大修
 
-#### 9. 星轨世录 · *Astral Lineage*（`AstralLineageMod` v0.9.6）
+#### 9. 星轨世录 · *Astral Lineage*（`AstralLineageMod` v0.9.7）
 > *当涅奥隐去旧日赐福，攀塔者以世代塔烬点亮夜之星镜，在契约圣坛前亲手铸就每一局试炼。*
 
 融合跨世代家族星盘与哈迪斯式策略契约的全局规则大修：主界面内置对称 `5 脉 × 5 阶` 共 **25 项高自主性战略能力**的**【夜之星镜】**（满阶 `4,625` 塔烬，涵盖首轮换牌、休息处双动、跨轮留甲存能、最右保留、家学四式起始变法、奖励重掷、命炉易形、净火焚牌、重燃薪火、萃炼灵药、入店典当、购买补货、60 金赊契、精英遗物二选一及首箱皇家三阶秘藏）；踏入高塔时取代传统进阶等级，于**【契约圣坛 · 战前整备】**自由缔结 **33 项战阵与戒律契约**（满额 80 点热度与 8 阶十点热度赏金，10 热度对标原版进阶 10，20/40/60 热度解锁 0 热度三阶【王权支配】并逐阶破限热度上限，含最高通关热度荣誉铭章与 3 组持久化自定义热度预设），为本代传人择定 **18 大颠覆性双刃传人特质（三选一）**、起始牌组流派与个人行装，并完整支持 **1–4 人单机与多人联机分权锁步同步**。
@@ -130,6 +130,8 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
   - 解除晦阁硬性锁牌痛点：风琴剧主支配改为同耗能第 3 张起软性扣 2 血、水银伶后支配改为仅受击敌人获盾且恐惧重凝统一隔 1 轮（145 血），天象母钟恐惧跨过 6 点未停靠改为半伤，联机违令反震仅命中违令者，朱批审稿堂双退堂选项明牌展示
 - **伪穹真渊** (`ApexAbyssMod` **v0.8.15**)
   - 精磨终幕 4A/4B 机制：4B 枯疫主根移除 99 层人工制品防偷取漏洞并改为共生期直接免疫负面效果（恐惧暴露窗口统一为 2 回合、重铸 75% 生命），4A 棱镜逆折增设每轮 3 次触发上限，4B 涅奥《深海重压》精简为纯溢出能量税单钩子，4B 工台先古遗赠排除裂边银碟
+- **星轨世录** (`AstralLineageMod` **v0.9.7**)
+  - 修复 AscensionManager 构造与 GetMaxAllowed/ClampToMode Harmony 补丁参数名（mode -> gameMode）不匹配导致模组初始化报错中断与配置面板未挂载的问题
 
 ### 📅 2026-12-22 · 全模组角色与怪物多部件骨骼动作深度精修与C#状态机对齐升级
 
