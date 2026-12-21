@@ -14,14 +14,14 @@
       "sha256": "2d19ad39972492dfb2409f47d1b9d1aeec3c65ff7ff65a1e733aa1a825f971a0"
     },
     "SpireOdysseyMod": {
-      "version": "2.10.4",
+      "version": "2.10.5",
       "name_zh": "尖塔异闻",
       "name_en": "Spire Apocrypha",
       "zip_prefix": "尖塔异闻Mod_SpireOdysseyMod",
       "requires_baselib": true,
-      "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.10.4.zip",
-      "size_bytes": 14889535,
-      "sha256": "a15b70d69ad065f24d9d67cdd7baec5d1ea8027cefa4bd0808e0f404a43c7b8e"
+      "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.10.5.zip",
+      "size_bytes": 14896587,
+      "sha256": "9424653609de6c00b808f3b85991f2dfe4717c573355cc62b5afd6bbecaf0028"
     },
     "RepairerMod": {
       "version": "2.12.3",
@@ -54,24 +54,24 @@
       "sha256": "6939b9fdf6652edb10213a56ce79a2029196a231fcc2f3158ebbcbf47521ae58"
     },
     "CinderkilnsMod": {
-      "version": "0.10.8",
+      "version": "0.10.9",
       "name_zh": "烬窑遗火",
       "name_en": "The Cinderkilns",
       "zip_prefix": "烬窑遗火Mod_CinderkilnsMod",
       "requires_baselib": true,
-      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.10.8.zip",
-      "size_bytes": 26633112,
-      "sha256": "569a5b63312f9e026e6e145c790efef6760cb47ce40ed59b8b00f2344ecbb061"
+      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.10.9.zip",
+      "size_bytes": 26637357,
+      "sha256": "5bf46313605158bf5d1ebdf5e44cf40e3c4e8abeb11d5c8f1ce6f3180318b325"
     },
     "PenumbraMod": {
-      "version": "0.7.8",
+      "version": "0.7.9",
       "name_zh": "晦阁浮影",
       "name_en": "The Penumbra",
       "zip_prefix": "晦阁浮影Mod_PenumbraMod",
       "requires_baselib": true,
-      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.7.8.zip",
-      "size_bytes": 21601777,
-      "sha256": "45d3c1f3034b014d83cc4771c73381a954c4a0d95cf15f3e2dc7545ee2ad5d22"
+      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.7.9.zip",
+      "size_bytes": 21606474,
+      "sha256": "9bfb8e5e1f7fea3ac6584754895c627692cc9323d0b2a524773931ede523a6be"
     },
     "ApexAbyssMod": {
       "version": "0.8.10",
@@ -84,14 +84,14 @@
       "sha256": "8ba126881763fd1f1a754b307acb0bbb28d91491f3729ce5ab39ee51a06a7542"
     },
     "AstralLineageMod": {
-      "version": "0.9.0",
+      "version": "0.9.5",
       "name_zh": "星轨世录",
       "name_en": "Astral Lineage",
       "zip_prefix": "星轨世录Mod_AstralLineageMod",
       "requires_baselib": true,
-      "zip_file": "星轨世录Mod_AstralLineageMod_v0.9.0.zip",
-      "size_bytes": 5088826,
-      "sha256": "b94ba09fbbf85928b053ca03d31b7447ce02e7659d5178a6691f91a884a2a529"
+      "zip_file": "星轨世录Mod_AstralLineageMod_v0.9.5.zip",
+      "size_bytes": 5142640,
+      "sha256": "296c8379e8da6d2ffa40904e6c4ef7295f3b2c5012f201d82fa3cae27b9f6a23"
     }
   }
 }
