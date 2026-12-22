@@ -43,8 +43,8 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 | 资料片 | 定位 | 版本 | 前置依赖 | 一键直下链接 | 体积 | SHA-256 |
 | :--- | :--- | :---: | :---: | :--- | :---: | :---: |
-| **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.4.9` | **免前置原生** | [`⬇️ 先古归途Mod_TenAncientsMod_v1.4.9.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.4.9.zip?raw=1) | 23.07 MB | `ac7a405ca088` |
-| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.10.9` | `BaseLib >= 3.4.10` | [`⬇️ 尖塔异闻Mod_SpireOdysseyMod_v2.10.9.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.10.9.zip?raw=1) | 14.21 MB | `90f290d3ac97` |
+| **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.5.0` | **免前置原生** | [`⬇️ 先古归途Mod_TenAncientsMod_v1.5.0.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.5.0.zip?raw=1) | 23.10 MB | `f0204f076898` |
+| **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.11.0` | `BaseLib >= 3.4.10` | [`⬇️ 尖塔异闻Mod_SpireOdysseyMod_v2.11.0.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.11.0.zip?raw=1) | 14.41 MB | `5a24bed128a3` |
 | **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.14.0` | `BaseLib >= 3.4.10` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.14.0.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.14.0.zip?raw=1) | 20.13 MB | `5077ec68bc20` |
 | **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.13.0` | `BaseLib >= 3.4.10` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.13.0.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.13.0.zip?raw=1) | 17.42 MB | `38a5867ad865` |
 | **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v2.2.0` | `BaseLib >= 3.4.10` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v2.2.0.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v2.2.0.zip?raw=1) | 18.00 MB | `2ac4fcc436b2` |
@@ -59,12 +59,12 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 ### Ⅰ · 世界奇谭与失落先古
 
-#### 1. 先古归途 · *Ancients' Return*（`TenAncientsMod` v1.4.9）
+#### 1. 先古归途 · *Ancients' Return*（`TenAncientsMod` v1.5.0）
 > *沉眠于断桥、旧窑、陈卤坛与空戏院中的十位先古，在千年后重返高塔。*
 
 会自己走路的石阶「拗脊」、百摊负行的「驮罗」、掌拓泥娃的「阿摁」、长居陈卤的「瓮姥」、折翼渡鹭「翘趾」、自拆缝线的鱼医「缝鳃」、独坐满堂的「满座」、葬纸甲虫「呷灰」、两头长虫「褶褶」与吞掉半拍的古钟「拾嗒」齐聚第二、三幕。收录 **100 件一物一核的先古遗物**（含多件可于战局中轻点触发的顶栏主动造物）、**10 篇贯通高塔纪年的时间线纪事**及面向全角色的多轮重逢对白；**免前置原生运行**，无论原版或平行章节、单人或联机皆浑然天成。
 
-#### 2. 尖塔异闻 · *Spire Apocrypha*（`SpireOdysseyMod` v2.10.9）
+#### 2. 尖塔异闻 · *Spire Apocrypha*（`SpireOdysseyMod` v2.11.0）
 > *高塔的问号格里，从来不只藏着规整的交易。*
 
 囊括 **49 则全角色通用的荒诞奇谭与隐秘寓言**，配以全套手绘水粉插画、**31 件异闻遗物**、**15 张专属卡牌与诅咒**、**3 瓶秘药**及 **7 种原生卡牌附魔**（同梦结、盐封、蜕茧、影随、回途、谐振、衔尾）。在意外垂青的恩赐、暗藏玄机的权衡与跨幕延续的宿命奇遇之间，为漫长攀登添上耐人寻味的暗面世相，且完整支持多人同行时的共识表决。
@@ -112,6 +112,13 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 ## 📝 最近更新 (Release Notes)
 
+### 📅 2026-12-23 · 先古归途 v1.5.0 / 尖塔异闻 v2.11.0 全面模块化与社区兼容重构
+
+- **先古归途** (`TenAncientsMod` **v1.5.0**)
+  - 对标第二/三/四幕模组完成模块化重构（保留零 BaseLib 硬依赖与跨模组反射门面）：拆分 1,543 行巨石补丁为 8 大职责模块并开放 TenAncientsContentRegistry 及原生 ten_ancients / ancient_share 控制台指令；新增社区第三方先古三种协同策略（等权池共存/按比例保底/优先礼让），支持第三方第 2/3 幕章节、尊重 BaseLib ShouldForceSpawn 并修复 _sharedAncientSubset 与未解锁先古调度缺陷；补齐原版第 6 角色愚者（FOOL）全部 10 位先古三阶双语对白并改为动态扫描全角色对白；修复 BacksidePriceTag 联机翻签硬失步、GuardEmptyDeckCardCancelSelection 软锁、QuickSL 误清状态、PowerModel 参数类型不匹配、可选 BaseLib 配置桥接与后台静音/Timeline/ActionBar/多件遗物附魔 P0/P1 隐患
+- **尖塔异闻** (`SpireOdysseyMod` **v2.11.0**)
+  - 对标第二/三/四幕模组完成模块化重构（保留 OdysseyEventWeightPatch 跨模组反射门面）：拆分 1,717 行权重调度巨石为兼容/注册表/配置库/调度器/铭牌/安全防护模块并新增 odyssey 诊断指令与烬窑/晦阁双向配置同步；新增第三方奇遇三种协同策略（共享总占比/保护第三方公平权重/礼让外部调度器）与第三方社区第 1–3 幕章节奇遇自动桥接，补齐 ModelDb.AllSharedRelicPools 公共遗物池与可扩展角色选项注册表；修复 UnanimousSharedEventPatch 失效字段与重复事件软锁、TwoNeckedGiraffe 联机 RNG 失步、非共享事件共享地图竞态、跨玩家信物互相覆盖、铭牌误显「鹿角相框」、读档重洗队列、eventsVisited 回绕、配置误刷磁盘、BGM 后台静音与共享 Hub 退出竞态，并补齐 3 张 256×256 药水大图
+
 ### 📅 2026-12-23 · 三原创角色资料片对标第四幕架构全面模块化重构与社区兼容性升级
 
 - **淬火行者：炉芯相变** (`RepairerMod` **v2.14.0**)
@@ -137,11 +144,6 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 - **伪穹真渊** (`ApexAbyssMod` **v0.9.0**)
   - 全面模块化重构与社区第四幕兼容升级：拆分 1600 行巨石补丁为切幕路由、单屏地图、休息处与运行期防护四大职责模块，新增 Act4RouteRegistry 可扩展终局路线/裂隙注册表与 Act4ModCompatibility 跨模组协同层（支持资格分流共存、终幕串联挑战与优先礼让三种策略，严格限定地图/篝火/结算/恐惧支配作用域，不再劫持泛用 act 4 与全局 GodModeConsoleCmd）；修复联机中途关闭/直通切换时沉海错种残留失步、MendRestSiteOption 取消队列泄漏、BaseLib 配置幂等注册与旧配置单向迁移、DREAD_EPOCH 误解锁全部第四幕时间线纪事等隐患，并为所有第三方社区角色模组动态开放第四幕与恐惧模式终局荣誉勋章
-
-### 📅 2026-12-22 · 版本更新：伪穹真渊 v0.8.17
-
-- **伪穹真渊** (`ApexAbyssMod` **v0.8.17**)
-  - 修复开启直接完成前置任务后仍刷出高塔裂隙特殊精英的3处时序与同步漏洞（在RunState创建时先于第1幕地图生成绑定模式、在BaseLib延迟加载前预读已保存配置、支持前三幕对局中途修改实时剥离裂隙并同步全队），并新增【随机终幕（50% 伪穹 4A / 50% 真渊 4B）】种子确定性联机一致路线选项
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 

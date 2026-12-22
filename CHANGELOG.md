@@ -2,6 +2,13 @@
 
 本文件完整记录九款独立资料片模组历次发布与版本更新内容，由发布管线自动维护并与首页 `README.md` 同步。
 
+### 📅 2026-12-23 · 先古归途 v1.5.0 / 尖塔异闻 v2.11.0 全面模块化与社区兼容重构
+
+- **先古归途** (`TenAncientsMod` **v1.5.0**)
+  - 对标第二/三/四幕模组完成模块化重构（保留零 BaseLib 硬依赖与跨模组反射门面）：拆分 1,543 行巨石补丁为 8 大职责模块并开放 TenAncientsContentRegistry 及原生 ten_ancients / ancient_share 控制台指令；新增社区第三方先古三种协同策略（等权池共存/按比例保底/优先礼让），支持第三方第 2/3 幕章节、尊重 BaseLib ShouldForceSpawn 并修复 _sharedAncientSubset 与未解锁先古调度缺陷；补齐原版第 6 角色愚者（FOOL）全部 10 位先古三阶双语对白并改为动态扫描全角色对白；修复 BacksidePriceTag 联机翻签硬失步、GuardEmptyDeckCardCancelSelection 软锁、QuickSL 误清状态、PowerModel 参数类型不匹配、可选 BaseLib 配置桥接与后台静音/Timeline/ActionBar/多件遗物附魔 P0/P1 隐患
+- **尖塔异闻** (`SpireOdysseyMod` **v2.11.0**)
+  - 对标第二/三/四幕模组完成模块化重构（保留 OdysseyEventWeightPatch 跨模组反射门面）：拆分 1,717 行权重调度巨石为兼容/注册表/配置库/调度器/铭牌/安全防护模块并新增 odyssey 诊断指令与烬窑/晦阁双向配置同步；新增第三方奇遇三种协同策略（共享总占比/保护第三方公平权重/礼让外部调度器）与第三方社区第 1–3 幕章节奇遇自动桥接，补齐 ModelDb.AllSharedRelicPools 公共遗物池与可扩展角色选项注册表；修复 UnanimousSharedEventPatch 失效字段与重复事件软锁、TwoNeckedGiraffe 联机 RNG 失步、非共享事件共享地图竞态、跨玩家信物互相覆盖、铭牌误显「鹿角相框」、读档重洗队列、eventsVisited 回绕、配置误刷磁盘、BGM 后台静音与共享 Hub 退出竞态，并补齐 3 张 256×256 药水大图
+
 ### 📅 2026-12-23 · 三原创角色资料片对标第四幕架构全面模块化重构与社区兼容性升级
 
 - **淬火行者：炉芯相变** (`RepairerMod` **v2.14.0**)

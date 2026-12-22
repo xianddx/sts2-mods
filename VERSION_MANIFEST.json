@@ -4,24 +4,24 @@
   "min_baselib_version": "3.4.10",
   "mods": {
     "TenAncientsMod": {
-      "version": "1.4.9",
+      "version": "1.5.0",
       "name_zh": "先古归途",
       "name_en": "Ancients' Return",
       "zip_prefix": "先古归途Mod_TenAncientsMod",
       "requires_baselib": false,
-      "zip_file": "先古归途Mod_TenAncientsMod_v1.4.9.zip",
-      "size_bytes": 24195041,
-      "sha256": "ac7a405ca0885300ced695a09412c20c0ece052d14a67724592bc2603b25fe0b"
+      "zip_file": "先古归途Mod_TenAncientsMod_v1.5.0.zip",
+      "size_bytes": 24221788,
+      "sha256": "f0204f076898fd8d3679fd6b3be5aba8715bc0eb866f4b3010414f61f4ae1662"
     },
     "SpireOdysseyMod": {
-      "version": "2.10.9",
+      "version": "2.11.0",
       "name_zh": "尖塔异闻",
       "name_en": "Spire Apocrypha",
       "zip_prefix": "尖塔异闻Mod_SpireOdysseyMod",
       "requires_baselib": true,
-      "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.10.9.zip",
-      "size_bytes": 14903635,
-      "sha256": "90f290d3ac9726b16f36a4ee13f29855486af46e4c4a097bf3f98f4e7242cac8"
+      "zip_file": "尖塔异闻Mod_SpireOdysseyMod_v2.11.0.zip",
+      "size_bytes": 15113282,
+      "sha256": "5a24bed128a346c9fd70c1a69be3ff479fc835d9b280b7fa57d50f9a3a729c84"
     },
     "RepairerMod": {
       "version": "2.14.0",
