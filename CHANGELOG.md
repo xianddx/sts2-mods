@@ -2,6 +2,15 @@
 
 本文件完整记录九款独立资料片模组历次发布与版本更新内容，由发布管线自动维护并与首页 `README.md` 同步。
 
+### 📅 2026-12-23 · 三原创角色资料片对标第四幕架构全面模块化重构与社区兼容性升级
+
+- **淬火行者：炉芯相变** (`RepairerMod` **v2.14.0**)
+  - 对标第四幕架构完成全面模块化重构与社区兼容升级：将 RepairerMechanics（2696行）/RepairerScrapHudController（1835行）/RepairerCombatAnimationPatch（1541行）/RepairerMultiplayerCards/Timeline/BGM/HandPreview 拆分为 20 个单一职责模块并开放 RepairerEvents 与 RegisterActPalette 扩展口；根治联机减费能力 CrossDriveSkillDiscountPower/CrossDriveAttackDiscountPower 在只读钩子 TryModifyEnergyCostInCombat 修改状态引发的多人失步与参谋模组污染、RemnantFilter 误拉震爆新抽手牌、StoreAndSmeltJunkInScrap 震爆重入与嵌套自动出牌状态覆盖；补全 FurnaceSingularity/BiphaseDispatch/WasteHeatCannon/药水预览精度并改用零分配震爆金框快路径；非淬火行者对局改为懒加载 HUD 并缓存字体与反射，统一 NGame.Quit/_ExitTree 关闭释放顺序与 IsInstanceValid/TreeExiting 骨骼清理；升级 BaseLib 幂等配置与主菜单兜底注册、Timeline 反射安全初始化/防抖/双大小写故事键/ObtainedNoSlot 修复、BGM 精确类型匹配与 MuteInBackground 响应，并修复 Steam 好友状态漏列原版愚者（FOOL）
+- **缀骸异客：血肉嵌合** (`TaxidermistMod` **v2.13.0**)
+  - 对标第四幕架构完成全面模块化重构与社区兼容升级：将 TaxidermistMechanics（1921行）/TaxidermistOrganHudController（2023行）/TaxidermistCombatAnimationPatch（1325行）/Timeline/BGM/HandPreview 拆分为 21 个单一职责模块，清理空壳遗留文件并开放 TaxidermistModApi（含自定义奇美拉供体解析）与 RegisterActPalette 扩展口；根治联机器官移植 OrganTransplant 与活体克隆 LiveCloning 未清空 DeckVersion 导致跨玩家污染主牌组的致命缺陷、TriggerSporeburstSingle 先喂奇美拉后减孢子误删新挂菌丝孢子的顺序错误、CompoundEyeNerve 词典与战内数值错位、DebridementConsult 金框误判自身、重入活跃槽位快照未复检与联机复活丢牌；统一全卡池驱逐感知共鸣金框并完整遵循 EnableResonanceHandGlow 配置；非缀骸异客对局改为懒加载 HUD 并缓存字体，统一 NGame.Quit/_ExitTree 关闭释放与 IsInstanceValid/TreeExiting 骨骼清理；升级 BaseLib 幂等配置、Timeline 反射安全初始化/防抖/双大小写故事键/ObtainedNoSlot 与胜利校验、BGM 精确类型匹配与 MuteInBackground 响应，并修复 Steam 好友状态漏列原版愚者（FOOL）
+- **寻碑游士：朱墨活字** (`EpigrapherMod` **v2.2.0**)
+  - 对标第四幕架构完成全面模块化重构与社区兼容升级：将 EpigrapherMechanics（1671行）/EpigrapherTrayHudController（1869行）/EpigrapherCombatAnimationPatch（1264行）/RubbingCard（1042行）/EpigrapherTrayState/Timeline/BGM/HandPreview 拆分为 20 个单一职责模块并开放 EpigrapherModApi（含自定义敌人意图摹刻解析 RegisterCustomIntentResolver）与 RegisterActPalette 扩展口；根治 TryGetLocalEpigrapherOwner 误判隐藏印盘导致原版及社区角色对局全局刷出敌方摹刻意图徽章与污染 NCombatUi 节点树的严重缺陷，改为非寻碑游士零侵入懒加载；修复 AncientSteleSlash 击杀目标漏摹、PineSootInkstick 速拓残帖后笔力预览错位、TenThousandScrolls/CarrierPigeonScroll/ForgedRemnant 丢失残帖标记、Edge 多段切目标陈旧引用及第三方怪物 AttackIntent.DamageCalc() 未保护崩溃风险；补齐 AncestralTypePlate/OrchidPavilion/SiphonTranscribe/SteleThiefHand 预览精度，统一 NGame.Quit/_ExitTree 确定性释放与 IsInstanceValid/TreeExiting 清理，升级 BaseLib 幂等配置、Timeline 反射安全初始化/防抖/双大小写故事键/胜利校验、BGM 精确类型匹配与 MuteInBackground 响应，并修复 Steam 好友状态漏列原版愚者（FOOL）
+
 ### 📅 2026-12-23 · 第二幕《烬窑遗火》与第三幕《晦阁浮影》全面模块化重构与社区章节兼容升级
 
 - **烬窑遗火** (`CinderkilnsMod` **v0.11.0**)

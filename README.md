@@ -45,9 +45,9 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 | :--- | :--- | :---: | :---: | :--- | :---: | :---: |
 | **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.4.9` | **免前置原生** | [`⬇️ 先古归途Mod_TenAncientsMod_v1.4.9.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.4.9.zip?raw=1) | 23.07 MB | `ac7a405ca088` |
 | **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.10.9` | `BaseLib >= 3.4.10` | [`⬇️ 尖塔异闻Mod_SpireOdysseyMod_v2.10.9.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.10.9.zip?raw=1) | 14.21 MB | `90f290d3ac97` |
-| **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.13.1` | `BaseLib >= 3.4.10` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.13.1.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.13.1.zip?raw=1) | 20.12 MB | `38c616e54fb1` |
-| **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.12.1` | `BaseLib >= 3.4.10` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.12.1.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.12.1.zip?raw=1) | 17.41 MB | `df61c0393c6e` |
-| **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v2.1.1` | `BaseLib >= 3.4.10` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v2.1.1.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v2.1.1.zip?raw=1) | 17.99 MB | `89e07f5093be` |
+| **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.14.0` | `BaseLib >= 3.4.10` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.14.0.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.14.0.zip?raw=1) | 20.13 MB | `5077ec68bc20` |
+| **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.13.0` | `BaseLib >= 3.4.10` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.13.0.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.13.0.zip?raw=1) | 17.42 MB | `38a5867ad865` |
+| **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v2.2.0` | `BaseLib >= 3.4.10` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v2.2.0.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v2.2.0.zip?raw=1) | 18.00 MB | `2ac4fcc436b2` |
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.11.0` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.11.0.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.11.0.zip?raw=1) | 25.49 MB | `63018746d42b` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.8.0` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.8.0.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.8.0.zip?raw=1) | 20.73 MB | `551408675c30` |
 | **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.9.1` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.9.1.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.9.1.zip?raw=1) | 28.70 MB | `dbd1105879f6` |
@@ -71,17 +71,17 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 ### Ⅱ · 三位异途攀登者
 
-#### 3. 淬火行者：炉芯相变 · *The Crucible: Core Phase-Shift*（`RepairerMod` v2.13.1）
+#### 3. 淬火行者：炉芯相变 · *The Crucible: Core Phase-Shift*（`RepairerMod` v2.14.0）
 > *自第七底层冷寂管井重返高塔的淬火行者，胸口跳动着一枚随时可能过载的黄铜炉芯。*
 
 独创环绕能量球的**七阶黄铜压力表盘**，在「低温蓄势、均衡稳态、高温沸腾」三境之间精准控温，借**废料淬炼**与**相变热震**在厚重防御与骤然爆发间反复腾挪；全套手绘水粉卡面与立绘、完整战斗姿态动画、**6 章时间线纪事**及全先古专属对白一应俱全。
 
-#### 4. 缀骸异客：血肉嵌合 · *The Fleshweaver: Chimeric Graft*（`TaxidermistMod` v2.12.1）
+#### 4. 缀骸异客：血肉嵌合 · *The Fleshweaver: Chimeric Graft*（`TaxidermistMod` v2.13.0）
 > *提着标本瓮与银柳叶刀游走菌丛的缀骸异客，万物生灵在他眼中皆可拆解与重塑。*
 
 围绕随战局扩张的**活体器官槽**展开，将**嫁接、熟化、固定、移回、失活**织成步步为营的生物炼金术，辅以**孢子菌爆**与**外科解剖**衍生出迥异流派；完整收录百余张精炼手绘卡牌、10 件职业遗物、3 瓶秘药、战斗姿态动画与 **6 章手绘纪事**。
 
-#### 5. 寻碑游士：朱墨活字 · *The Stelewalker: Crimson & Ink*（`EpigrapherMod` v2.1.1）
+#### 5. 寻碑游士：朱墨活字 · *The Stelewalker: Crimson & Ink*（`EpigrapherMod` v2.2.0）
 > *寻访残碑断碣的金石寻碑游士，不凭蛮力破敌，而以铜印朱墨落纸成帖。*
 
 独创**三格青铜活字印盘**，以「六枚墨字」（锋/冥/莲/玄/云/月）与「二枚朱印」（燎/影）演化叠字合文质变与朱砂活字匣异字笔力共鸣——五象**摹刻**敌势、**速拓**成章，将八极单字直拼为动态合体【拓片】一挥而就；完整配备百张水粉卡池、专属遗物药水、**6 章金石纪事**与全先古专属重逢对白。
@@ -112,6 +112,15 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 ## 📝 最近更新 (Release Notes)
 
+### 📅 2026-12-23 · 三原创角色资料片对标第四幕架构全面模块化重构与社区兼容性升级
+
+- **淬火行者：炉芯相变** (`RepairerMod` **v2.14.0**)
+  - 对标第四幕架构完成全面模块化重构与社区兼容升级：将 RepairerMechanics（2696行）/RepairerScrapHudController（1835行）/RepairerCombatAnimationPatch（1541行）/RepairerMultiplayerCards/Timeline/BGM/HandPreview 拆分为 20 个单一职责模块并开放 RepairerEvents 与 RegisterActPalette 扩展口；根治联机减费能力 CrossDriveSkillDiscountPower/CrossDriveAttackDiscountPower 在只读钩子 TryModifyEnergyCostInCombat 修改状态引发的多人失步与参谋模组污染、RemnantFilter 误拉震爆新抽手牌、StoreAndSmeltJunkInScrap 震爆重入与嵌套自动出牌状态覆盖；补全 FurnaceSingularity/BiphaseDispatch/WasteHeatCannon/药水预览精度并改用零分配震爆金框快路径；非淬火行者对局改为懒加载 HUD 并缓存字体与反射，统一 NGame.Quit/_ExitTree 关闭释放顺序与 IsInstanceValid/TreeExiting 骨骼清理；升级 BaseLib 幂等配置与主菜单兜底注册、Timeline 反射安全初始化/防抖/双大小写故事键/ObtainedNoSlot 修复、BGM 精确类型匹配与 MuteInBackground 响应，并修复 Steam 好友状态漏列原版愚者（FOOL）
+- **缀骸异客：血肉嵌合** (`TaxidermistMod` **v2.13.0**)
+  - 对标第四幕架构完成全面模块化重构与社区兼容升级：将 TaxidermistMechanics（1921行）/TaxidermistOrganHudController（2023行）/TaxidermistCombatAnimationPatch（1325行）/Timeline/BGM/HandPreview 拆分为 21 个单一职责模块，清理空壳遗留文件并开放 TaxidermistModApi（含自定义奇美拉供体解析）与 RegisterActPalette 扩展口；根治联机器官移植 OrganTransplant 与活体克隆 LiveCloning 未清空 DeckVersion 导致跨玩家污染主牌组的致命缺陷、TriggerSporeburstSingle 先喂奇美拉后减孢子误删新挂菌丝孢子的顺序错误、CompoundEyeNerve 词典与战内数值错位、DebridementConsult 金框误判自身、重入活跃槽位快照未复检与联机复活丢牌；统一全卡池驱逐感知共鸣金框并完整遵循 EnableResonanceHandGlow 配置；非缀骸异客对局改为懒加载 HUD 并缓存字体，统一 NGame.Quit/_ExitTree 关闭释放与 IsInstanceValid/TreeExiting 骨骼清理；升级 BaseLib 幂等配置、Timeline 反射安全初始化/防抖/双大小写故事键/ObtainedNoSlot 与胜利校验、BGM 精确类型匹配与 MuteInBackground 响应，并修复 Steam 好友状态漏列原版愚者（FOOL）
+- **寻碑游士：朱墨活字** (`EpigrapherMod` **v2.2.0**)
+  - 对标第四幕架构完成全面模块化重构与社区兼容升级：将 EpigrapherMechanics（1671行）/EpigrapherTrayHudController（1869行）/EpigrapherCombatAnimationPatch（1264行）/RubbingCard（1042行）/EpigrapherTrayState/Timeline/BGM/HandPreview 拆分为 20 个单一职责模块并开放 EpigrapherModApi（含自定义敌人意图摹刻解析 RegisterCustomIntentResolver）与 RegisterActPalette 扩展口；根治 TryGetLocalEpigrapherOwner 误判隐藏印盘导致原版及社区角色对局全局刷出敌方摹刻意图徽章与污染 NCombatUi 节点树的严重缺陷，改为非寻碑游士零侵入懒加载；修复 AncientSteleSlash 击杀目标漏摹、PineSootInkstick 速拓残帖后笔力预览错位、TenThousandScrolls/CarrierPigeonScroll/ForgedRemnant 丢失残帖标记、Edge 多段切目标陈旧引用及第三方怪物 AttackIntent.DamageCalc() 未保护崩溃风险；补齐 AncestralTypePlate/OrchidPavilion/SiphonTranscribe/SteleThiefHand 预览精度，统一 NGame.Quit/_ExitTree 确定性释放与 IsInstanceValid/TreeExiting 清理，升级 BaseLib 幂等配置、Timeline 反射安全初始化/防抖/双大小写故事键/胜利校验、BGM 精确类型匹配与 MuteInBackground 响应，并修复 Steam 好友状态漏列原版愚者（FOOL）
+
 ### 📅 2026-12-23 · 第二幕《烬窑遗火》与第三幕《晦阁浮影》全面模块化重构与社区章节兼容升级
 
 - **烬窑遗火** (`CinderkilnsMod` **v0.11.0**)
@@ -133,25 +142,6 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 - **伪穹真渊** (`ApexAbyssMod` **v0.8.17**)
   - 修复开启直接完成前置任务后仍刷出高塔裂隙特殊精英的3处时序与同步漏洞（在RunState创建时先于第1幕地图生成绑定模式、在BaseLib延迟加载前预读已保存配置、支持前三幕对局中途修改实时剥离裂隙并同步全队），并新增【随机终幕（50% 伪穹 4A / 50% 真渊 4B）】种子确定性联机一致路线选项
-
-### 📅 2026-12-22 · 原八部资料片全量玩家体验（UX）精磨：零心算实时读数、商店/满槽防误触、全量条件金框与遗物状态亮灯
-
-- **先古归途** (`TenAncientsMod` **v1.4.9**)
-  - 重构《背面货签》商店交互（新增货架独立免费翻签角标防金币误触购买、补齐商店亮灯与耗尽灰置状态），补全全部自定义状态遗物的 ExtraHoverTips 预览，为《独苗浮子》《呛鼻母醋》《装水声的螺壳》等接入实时状态灯，并将先古兜底背景改为 0..1 全屏比例锚点
-- **尖塔异闻** (`SpireOdysseyMod` **v2.10.9**)
-  - 为《低语》《鱼线》补齐零攻击代价/未甩竿条件金框防误锁攻击，为《盐封》《谐振》附魔新增卡面实时层数角标、为《蜕茧》《衔尾》新增条件金框高亮，并为《短汤匙》《休止符》《鱼钩之约》接入战内就绪状态灯
-- **淬火行者：炉芯相变** (`RepairerMod` **v2.13.1**)
-  - 升级炉芯表盘多段变温轨迹预览与终点虚影指针，补齐 19 张温区/废料/热震条件牌的 ShouldGlowGoldInternal 金框高亮，并为《温差线圈》《相变芯》《震爆线圈》《护环》接入实时剩余次数角标与状态亮灯
-- **缀骸异客：血肉嵌合** (`TaxidermistMod` **v2.12.1**)
-  - 新增满槽全固定嫁接悬停预警与弃置飘字提醒、奇美拉多供体弧形色点微章及底栏常驻首爆双轨喂养状态，补齐 18 张嵌合/解剖/菌爆条件牌的金框高亮，并为《双生皿》《蜕壳》《解剖图谱》接入实时剩余次数与状态亮灯
-- **寻碑游士：朱墨活字** (`EpigrapherMod` **v2.1.1**)
-  - 新增满手（10张）成帖溢出至抽牌堆顶时的印盘飘字提醒与 TRAY_TIP 规则说明，补齐 10 张印盘/废稿/传帖联动牌的金框高亮，并为《陈年松烟墨》《双鱼铜水滴》《澄心堂纸筒》《兰亭残卷》《螭龙玉玺》《挑字银刀》接入实时就绪状态灯
-- **烬窑遗火** (`CinderkilnsMod` **v0.10.14**)
-  - 修复《金缮》附魔中英文本的 4 处能量标签格式，为《铜轴定拍》新增实时出牌角标与跨回合比对读数，为《禁武律》《禁守律》《湿泥裹足》补齐当回合触发状态提示，并在《过堂厘金》免税末张牌增加脉冲预警
-- **晦阁浮影** (`PenumbraMod` **v0.7.14**)
-  - 消除耗能记忆负担：为《半音鳞甲》新增本回合上张卡牌耗能实时显示，为风琴剧主支配《复读征税》新增本回合各耗能已出牌数动态统计与临界变红预警
-- **伪穹真渊** (`ApexAbyssMod` **v0.8.16**)
-  - 为裂隙守卫《工序定额》新增实时计入张数角标，为 4A《秩序律令》新增距下一阶伤害加成的倒数提示并同步《棱镜逆折》本轮剩余触发刷新，同时在常规任务线第二幕首领、第三幕先古与地图补齐非阻塞封印最后契机提醒
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 

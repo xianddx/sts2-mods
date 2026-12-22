@@ -37,13 +37,13 @@
    - SpireOdysseyMod (v2.10.9) ——【尖塔异闻】(Spire Apocrypha)
      49 则全角色通用的荒诞奇谭与隐秘寓言，配以全套手绘水粉插画、31 件异闻遗物、15 张专属卡牌与诅咒、3 瓶秘药及 7 种原生卡牌附魔，完整支持多人联机共识表决。
 
-   - RepairerMod (v2.13.1) ——【淬火行者：炉芯相变】(The Crucible: Core Phase-Shift)
+   - RepairerMod (v2.14.0) ——【淬火行者：炉芯相变】(The Crucible: Core Phase-Shift)
      自负七层锅炉房重返高塔的匠师，围绕七阶黄铜炉芯压力表盘展开低温、均衡与高温三境相变，借废料淬炼与相变热震掌控攻守节奏；附带完整战斗姿态、6 章手绘纪事与全先古专属对白。
 
-   - TaxidermistMod (v2.12.1) ——【缀骸异客：血肉嵌合】(The Fleshweaver: Chimeric Graft)
+   - TaxidermistMod (v2.13.0) ——【缀骸异客：血肉嵌合】(The Fleshweaver: Chimeric Graft)
      行走高塔的博物怪医，以双腔活体器官槽与奇美拉缝合双轨喂养为核心，辅以孢子菌爆与外科解剖构筑流派；附带 98 张手绘卡牌、完整骨骼战斗姿态与 6 章纪事。
 
-   - EpigrapherMod (v2.1.1) ——【寻碑游士：朱墨活字】(The Stelewalker: Crimson & Ink)
+   - EpigrapherMod (v2.2.0) ——【寻碑游士：朱墨活字】(The Stelewalker: Crimson & Ink)
      寻访残碑断碣的金石拓碑行者，凭三格青铜活字印盘以六墨二朱演化叠字合文与异字共鸣，摹刻敌势、速拓成章，将八极单字直拼为合体【拓片】；附带百张水粉卡池、6 章金石纪事与全先古重逢对白。
 
    - CinderkilnsMod (v0.11.0) ——【烬窑遗火】(The Cinderkilns)

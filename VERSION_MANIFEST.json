@@ -24,34 +24,34 @@
       "sha256": "90f290d3ac9726b16f36a4ee13f29855486af46e4c4a097bf3f98f4e7242cac8"
     },
     "RepairerMod": {
-      "version": "2.13.1",
+      "version": "2.14.0",
       "name_zh": "淬火行者：炉芯相变",
       "name_en": "The Crucible: Core Phase-Shift",
       "zip_prefix": "淬火行者_炉芯相变Mod_RepairerMod",
       "requires_baselib": true,
-      "zip_file": "淬火行者_炉芯相变Mod_RepairerMod_v2.13.1.zip",
-      "size_bytes": 21098516,
-      "sha256": "38c616e54fb1ab5368e66f6077cf19525a17777e3df9531452fa4659c66d851d"
+      "zip_file": "淬火行者_炉芯相变Mod_RepairerMod_v2.14.0.zip",
+      "size_bytes": 21106493,
+      "sha256": "5077ec68bc2058fe706504a353cb29c8e526bc5e213a0db35c44d64ae17befd1"
     },
     "TaxidermistMod": {
-      "version": "2.12.1",
+      "version": "2.13.0",
       "name_zh": "缀骸异客：血肉嵌合",
       "name_en": "The Fleshweaver: Chimeric Graft",
       "zip_prefix": "缀骸异客_血肉嵌合Mod_TaxidermistMod",
       "requires_baselib": true,
-      "zip_file": "缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.12.1.zip",
-      "size_bytes": 18254475,
-      "sha256": "df61c0393c6e28443faac22d125c68a42db54e8ac773436f71f24f09cdd7e092"
+      "zip_file": "缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.13.0.zip",
+      "size_bytes": 18265497,
+      "sha256": "38a5867ad86516d784716848f4df28bdd0c22e1d1b2d548868ab45a1baf6bb8c"
     },
     "EpigrapherMod": {
-      "version": "2.1.1",
+      "version": "2.2.0",
       "name_zh": "寻碑游士：朱墨活字",
       "name_en": "The Stelewalker: Crimson & Ink",
       "zip_prefix": "寻碑游士_朱墨活字Mod_EpigrapherMod",
       "requires_baselib": true,
-      "zip_file": "寻碑游士_朱墨活字Mod_EpigrapherMod_v2.1.1.zip",
-      "size_bytes": 18865859,
-      "sha256": "89e07f5093be29cc13881578bd2de9901e775133eeed99825b8776e69f893ecc"
+      "zip_file": "寻碑游士_朱墨活字Mod_EpigrapherMod_v2.2.0.zip",
+      "size_bytes": 18876997,
+      "sha256": "2ac4fcc436b20bdb0065794f0b3c57b5c59d8d9aeab922adeef82a05d1ab7612"
     },
     "CinderkilnsMod": {
       "version": "0.11.0",
