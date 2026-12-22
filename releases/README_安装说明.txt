@@ -46,10 +46,10 @@
    - EpigrapherMod (v2.1.1) ——【寻碑游士：朱墨活字】(The Stelewalker: Crimson & Ink)
      寻访残碑断碣的金石拓碑行者，凭三格青铜活字印盘以六墨二朱演化叠字合文与异字共鸣，摹刻敌势、速拓成章，将八极单字直拼为合体【拓片】；附带百张水粉卡池、6 章金石纪事与全先古重逢对白。
 
-   - CinderkilnsMod (v0.10.14) ——【烬窑遗火】(The Cinderkilns)
+   - CinderkilnsMod (v0.11.0) ——【烬窑遗火】(The Cinderkilns)
      与原版并行的第二幕「烬窑」：金缮裂瓷与窑变火候交织出 20 场全新遭遇、31 位手绘动态怪物及 8 则古窑奇遇，无缝融入图鉴与联机曲线。
 
-   - PenumbraMod (v0.7.14) ——【晦阁浮影】(The Penumbra)
+   - PenumbraMod (v0.8.0) ——【晦阁浮影】(The Penumbra)
      荣耀看台背面的平行第三幕「晦阁」：穿行于水银侧镜廊、擒纵钟楼与折幕后台，迎战 18 场独立遭遇、24 位诡丽手绘怪物、三大首领恐惧模式强化与支配、8 则后台奇遇、6 件事件遗物、3 种附魔与零字状态牌【空拍】。
 
    - ApexAbyssMod (v0.9.1) ——【伪穹真渊】(False Apex, True Abyss)
