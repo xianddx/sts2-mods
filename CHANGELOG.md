@@ -2,6 +2,11 @@
 
 本文件完整记录九款独立资料片模组历次发布与版本更新内容，由发布管线自动维护并与首页 `README.md` 同步。
 
+### 📅 2026-12-23 · 先古归途 v1.5.1 创意工坊规则 3 合规重构（彻底移除动态 IL 发射）
+
+- **先古归途** (`TenAncientsMod` **v1.5.1**)
+  - 彻底移除可选 BaseLib 配置桥接中的 System.Reflection.Emit / AssemblyBuilder 动态类型发射（全面符合 Mega Crit Steam 创意工坊 Rule 3 审核规范），改用零硬依赖静态 Harmony 钩子直接复用具体 SimpleModConfig 实例并完整保留 4 项双语设置与恢复默认快照
+
 ### 📅 2026-12-23 · 先古归途 v1.5.0 / 尖塔异闻 v2.11.0 全面模块化与社区兼容重构
 
 - **先古归途** (`TenAncientsMod` **v1.5.0**)
