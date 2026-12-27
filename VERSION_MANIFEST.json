@@ -54,34 +54,34 @@
       "sha256": "b25dc0c27fd249ec4881fcfe71a6dcbbee3e9288296131adec58341c0fa5ee54"
     },
     "CinderkilnsMod": {
-      "version": "0.12.0",
+      "version": "0.13.0",
       "name_zh": "烬窑遗火",
       "name_en": "The Cinderkilns",
       "zip_prefix": "烬窑遗火Mod_CinderkilnsMod",
       "requires_baselib": true,
-      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.12.0.zip",
-      "size_bytes": 26864190,
-      "sha256": "5836a0e6dabe6e000ec554c6448f28ba5bceed7842a308fd30f2e4a1d78aa38c"
+      "zip_file": "烬窑遗火Mod_CinderkilnsMod_v0.13.0.zip",
+      "size_bytes": 35743044,
+      "sha256": "cf526cc7036ad78bc3aa4af5b1d729e1c05fbe6d1f0b69498956d9e69499a1fd"
     },
     "PenumbraMod": {
-      "version": "0.9.0",
+      "version": "0.10.0",
       "name_zh": "晦阁浮影",
       "name_en": "The Penumbra",
       "zip_prefix": "晦阁浮影Mod_PenumbraMod",
       "requires_baselib": true,
-      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.9.0.zip",
-      "size_bytes": 21751485,
-      "sha256": "cf7b5b288e00ad71dbb486ac2aa27159e71fc41b419ba9216b1ebcdad0a9188b"
+      "zip_file": "晦阁浮影Mod_PenumbraMod_v0.10.0.zip",
+      "size_bytes": 23324188,
+      "sha256": "ffd1ef733e01400b2b5dc87669535143d03ef69faeb7e9637e4e30bbea764631"
     },
     "ApexAbyssMod": {
-      "version": "0.10.0",
+      "version": "0.11.0",
       "name_zh": "伪穹真渊",
       "name_en": "False Apex, True Abyss",
       "zip_prefix": "伪穹真渊Mod_ApexAbyssMod",
       "requires_baselib": true,
-      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.10.0.zip",
-      "size_bytes": 30181568,
-      "sha256": "b55d5516742858aeeddbac3c0490a7200ef574732f0a78c4d04aafb8336982d4"
+      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.11.0.zip",
+      "size_bytes": 39143477,
+      "sha256": "7fb818b7083e126f3b0a924f804f56fd3202419e25cf87b210f6572785328347"
     },
     "AstralLineageMod": {
       "version": "0.9.7",
