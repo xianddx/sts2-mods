@@ -31,7 +31,7 @@
 
 3. 九部独立资料片一览
 
-   - TenAncientsMod (v1.6.0) ——【先古归途】(Ancients' Return)
+   - TenAncientsMod (v1.6.1) ——【先古归途】(Ancients' Return)
      十位隐于断桥、旧窑、陈卤与空戏院的失落先古重返高塔，带来 100 件一物一核的先古遗物（含战局主动造物）、10 篇贯通五纪的时间线纪事与全角色多轮重逢对白。免前置原生运行。
 
    - SpireOdysseyMod (v2.12.0) ——【尖塔异闻】(Spire Apocrypha)
@@ -52,7 +52,7 @@
    - PenumbraMod (v0.11.0) ——【晦阁浮影】(The Penumbra)
      荣耀看台背面的平行第三幕「晦阁」：穿行于水银侧镜廊、擒纵钟楼与折幕后台，迎战 18 场独立遭遇、24 位诡丽手绘怪物、三大首领恐惧模式强化与支配、8 则后台奇遇、6 件事件遗物、3 种附魔与零字状态牌【空拍】。
 
-   - ApexAbyssMod (v0.12.0) ——【伪穹真渊】(False Apex, True Abyss)
+   - ApexAbyssMod (v0.12.1) ——【伪穹真渊】(False Apex, True Abyss)
      高塔之外的双线第四幕终局：借三道隐秘烙印与活体任务牌在云端「穹顶」与深海「塔底」之间抉择命运，通关更可逐格点亮全 9 位角色共 18 幅全屏 6 分镜手绘结局画卷。
 
    - AstralLineageMod (v0.9.7) ——【星轨世录】(Astral Lineage)

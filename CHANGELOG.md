@@ -2,6 +2,23 @@
 
 本文件完整记录九款独立资料片模组历次发布与版本更新内容，由发布管线自动维护并与首页 `README.md` 同步。
 
+### 📅 2027-01-01 · 对局退出与第四幕转场修复 / Hotfixes for Exiting Runs and Entering Act IV
+
+- **先古归途** · *Ancients' Return* (`TenAncientsMod` **v1.6.1**)
+  - **[CN]** 修复战败后返回主菜单或选择「保存并退出」时，主动遗物动作栏可能导致黑屏卡死的问题。
+  - **[CN]** 遗物栏关闭时自动注销，并在清除发光效果前检查材质是否有效。对局结束时，模组会捕获并记录清理异常。
+  - **[CN]** 单机对局结束时正常清理缓存。联机重载沿用同一连接时，旧对局的延迟清理不会清空当前战斗、奖励和商店状态。
+  - **[EN]** Fixed a black-screen freeze caused by the active relic bar when returning to the main menu after a defeat or using Save & Quit.
+  - **[EN]** The relic inventory now unregisters itself on exit and checks that the material is valid before clearing the glow effect. The mod also catches and logs errors during end-of-run cleanup.
+  - **[EN]** Single-player runs now clear cached data on exit. When a multiplayer reload reuses the same connection, delayed cleanup from the previous run preserves the current combat, reward, and shop state.
+- **伪穹真渊** · *False Apex, True Abyss* (`ApexAbyssMod` **v0.12.1**)
+  - **[CN]** 修复使用安卓启动器进入第四幕时可能卡在门扉画面的问题。门扉遮住全屏时，会跳过底层重复的房间淡入淡出动画。
+  - **[CN]** 为自定义界面补充逐帧更新和输入转发。现在可直接轻触屏幕操作任务选项、入幕提示和任务牌解封界面，也可轻触翻阅结局漫画。
+  - **[CN]** 切幕前释放界面焦点，预加载第四幕首领顶栏图标并支持按需缓存，减少焦点报错和缓存警告。联机重载沿用同一连接时，保留任务同步所需的大厅绑定。
+  - **[EN]** Fixed a freeze on the Act IV portal screen when playing through an Android launcher. Redundant room fades are now skipped while the portal covers the screen.
+  - **[EN]** Added fallback frame updates and input forwarding for custom interfaces. You can now tap to select quest options, respond to the Act IV entry prompt, advance the quest card unsealing sequence, and page through the ending comic.
+  - **[EN]** To reduce focus errors and cache warnings, the game now releases input focus before switching acts and caches Act IV boss icons for the top bar both in advance and on demand. Quest sync stays connected to the lobby when a multiplayer reload reuses the same connection.
+
 ### 📅 2026-12-28 · Wave 2：全八部资料片机制精修、卡池与原版对齐、遗物选单平衡、雅化命名与原版级文案精简
 
 - **先古归途** (`TenAncientsMod` **v1.6.0**)

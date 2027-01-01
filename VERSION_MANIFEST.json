@@ -4,14 +4,14 @@
   "min_baselib_version": "3.4.10",
   "mods": {
     "TenAncientsMod": {
-      "version": "1.6.0",
+      "version": "1.6.1",
       "name_zh": "先古归途",
       "name_en": "Ancients' Return",
       "zip_prefix": "先古归途Mod_TenAncientsMod",
       "requires_baselib": false,
-      "zip_file": "先古归途Mod_TenAncientsMod_v1.6.0.zip",
-      "size_bytes": 24228769,
-      "sha256": "eff7e8f8de54b1c63c79c085f70dcbfab7fde7b8c8319296c7d46f90333e1b12"
+      "zip_file": "先古归途Mod_TenAncientsMod_v1.6.1.zip",
+      "size_bytes": 24229065,
+      "sha256": "ebfed0308e32eeaa130e87fe099f952354c68b8307c182e47f60adf8773eae49"
     },
     "SpireOdysseyMod": {
       "version": "2.12.0",
@@ -74,14 +74,14 @@
       "sha256": "2558511020e13b46977597634a304dbae24faa34cd478a980466ef6076aca1a7"
     },
     "ApexAbyssMod": {
-      "version": "0.12.0",
+      "version": "0.12.1",
       "name_zh": "伪穹真渊",
       "name_en": "False Apex, True Abyss",
       "zip_prefix": "伪穹真渊Mod_ApexAbyssMod",
       "requires_baselib": true,
-      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.12.0.zip",
-      "size_bytes": 39145558,
-      "sha256": "e8383a44f9fbfecab1744058f293b5902ffd802b2d2d75330b8f139b3d29b4a8"
+      "zip_file": "伪穹真渊Mod_ApexAbyssMod_v0.12.1.zip",
+      "size_bytes": 39147464,
+      "sha256": "52aa9d40a4ad8070752f922dffb99336c56c2a241cdddc5f2abc44ac088c4277"
     },
     "AstralLineageMod": {
       "version": "0.9.7",

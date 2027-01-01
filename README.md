@@ -2,7 +2,7 @@
 
 > *塔门再度洞开之时，被纪元遗忘的先古、未曾记载的异闻、三位异途攀登者、被云雾与深海掩埋的另一重高塔，以及铭刻世代血脉的五脉星盘，也随之苏醒。*
 
-> **适配版本**：`Slay the Spire 2 v0.115.0+` ｜ **前置依赖**：`BaseLib v3.4.10+`（《先古归途》免前置） ｜ **支持平台**：Windows / macOS / Linux / Steam Deck ｜ **最近更新**：`2026-12-28`
+> **适配版本**：`Slay the Spire 2 v0.115.0+` ｜ **前置依赖**：`BaseLib v3.4.10+`（《先古归途》免前置） ｜ **支持平台**：Windows / macOS / Linux / Steam Deck ｜ **最近更新**：`2027-01-01`
 
 **《高塔秘卷》（Codex of the Spire）** 是一套面向《杀戮尖塔 2》（*Slay the Spire 2*）打造的九部大型独立资料片。全系列彼此解耦、自由拆装——你可以只挑选最合心意的一部轻装上阵，也可以将九部尽数启用，拼合出一座更辽阔、也更深不可测的高塔。
 
@@ -43,14 +43,14 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 | 资料片 | 定位 | 版本 | 前置依赖 | 一键直下链接 | 体积 | SHA-256 |
 | :--- | :--- | :---: | :---: | :--- | :---: | :---: |
-| **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.6.0` | **免前置原生** | [`⬇️ 先古归途Mod_TenAncientsMod_v1.6.0.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.6.0.zip?raw=1) | 23.11 MB | `eff7e8f8de54` |
+| **先古归途**<br>*Ancients' Return* | 失落先古扩展 | `v1.6.1` | **免前置原生** | [`⬇️ 先古归途Mod_TenAncientsMod_v1.6.1.zip`](releases/%E5%85%88%E5%8F%A4%E5%BD%92%E9%80%94Mod_TenAncientsMod_v1.6.1.zip?raw=1) | 23.11 MB | `ebfed0308e32` |
 | **尖塔异闻**<br>*Spire Apocrypha* | 全角色奇遇事件 | `v2.12.0` | `BaseLib >= 3.4.10` | [`⬇️ 尖塔异闻Mod_SpireOdysseyMod_v2.12.0.zip`](releases/%E5%B0%96%E5%A1%94%E5%BC%82%E9%97%BBMod_SpireOdysseyMod_v2.12.0.zip?raw=1) | 14.80 MB | `c109562bb770` |
 | **淬火行者：炉芯相变**<br>*The Crucible: Core Phase-Shift* | 原创职业角色 | `v2.16.0` | `BaseLib >= 3.4.10` | [`⬇️ 淬火行者_炉芯相变Mod_RepairerMod_v2.16.0.zip`](releases/%E6%B7%AC%E7%81%AB%E8%A1%8C%E8%80%85_%E7%82%89%E8%8A%AF%E7%9B%B8%E5%8F%98Mod_RepairerMod_v2.16.0.zip?raw=1) | 20.45 MB | `9a724a3a1c86` |
 | **缀骸异客：血肉嵌合**<br>*The Fleshweaver: Chimeric Graft* | 原创职业角色 | `v2.15.0` | `BaseLib >= 3.4.10` | [`⬇️ 缀骸异客_血肉嵌合Mod_TaxidermistMod_v2.15.0.zip`](releases/%E7%BC%80%E9%AA%B8%E5%BC%82%E5%AE%A2_%E8%A1%80%E8%82%89%E5%B5%8C%E5%90%88Mod_TaxidermistMod_v2.15.0.zip?raw=1) | 17.78 MB | `f2a22efedd8a` |
 | **寻碑游士：朱墨活字**<br>*The Stelewalker: Crimson & Ink* | 原创职业角色 | `v2.4.0` | `BaseLib >= 3.4.10` | [`⬇️ 寻碑游士_朱墨活字Mod_EpigrapherMod_v2.4.0.zip`](releases/%E5%AF%BB%E7%A2%91%E6%B8%B8%E5%A3%AB_%E6%9C%B1%E5%A2%A8%E6%B4%BB%E5%AD%97Mod_EpigrapherMod_v2.4.0.zip?raw=1) | 18.25 MB | `aa292bffa04e` |
 | **烬窑遗火**<br>*The Cinderkilns* | 第二幕平行章节 | `v0.14.0` | `BaseLib >= 3.4.10` | [`⬇️ 烬窑遗火Mod_CinderkilnsMod_v0.14.0.zip`](releases/%E7%83%AC%E7%AA%91%E9%81%97%E7%81%ABMod_CinderkilnsMod_v0.14.0.zip?raw=1) | 34.18 MB | `7282cec4b474` |
 | **晦阁浮影**<br>*The Penumbra* | 第三幕平行章节 | `v0.11.0` | `BaseLib >= 3.4.10` | [`⬇️ 晦阁浮影Mod_PenumbraMod_v0.11.0.zip`](releases/%E6%99%A6%E9%98%81%E6%B5%AE%E5%BD%B1Mod_PenumbraMod_v0.11.0.zip?raw=1) | 22.35 MB | `2558511020e1` |
-| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.12.0` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.12.0.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.12.0.zip?raw=1) | 37.33 MB | `e8383a44f9fb` |
+| **伪穹真渊**<br>*False Apex, True Abyss* | 第四幕双线终局 | `v0.12.1` | `BaseLib >= 3.4.10` | [`⬇️ 伪穹真渊Mod_ApexAbyssMod_v0.12.1.zip`](releases/%E4%BC%AA%E7%A9%B9%E7%9C%9F%E6%B8%8AMod_ApexAbyssMod_v0.12.1.zip?raw=1) | 37.33 MB | `52aa9d40a4ad` |
 | **星轨世录**<br>*Astral Lineage* | 世代星盘与契约大修 | `v0.9.7` | `BaseLib >= 3.4.10` | [`⬇️ 星轨世录Mod_AstralLineageMod_v0.9.7.zip`](releases/%E6%98%9F%E8%BD%A8%E4%B8%96%E5%BD%95Mod_AstralLineageMod_v0.9.7.zip?raw=1) | 4.91 MB | `3cb35eb823d7` |
 
 > 💡 **单包直下提示**：上表链接均已启用 `?raw=1` 直链，**单击文件名即可直接触发浏览器下载**，无需跳转二级页面再点 Download raw file；另附 [`releases/README_安装说明.txt`](releases/README_%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.txt) 备查。
@@ -59,7 +59,7 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 ### Ⅰ · 世界奇谭与失落先古
 
-#### 1. 先古归途 · *Ancients' Return*（`TenAncientsMod` v1.6.0）
+#### 1. 先古归途 · *Ancients' Return*（`TenAncientsMod` v1.6.1）
 > *沉眠于断桥、旧窑、陈卤坛与空戏院中的十位先古，在千年后重返高塔。*
 
 会自己走路的石阶「拗脊」、百摊负行的「驮罗」、掌拓泥娃的「阿摁」、长居陈卤的「瓮姥」、折翼渡鹭「翘趾」、自拆缝线的鱼医「缝鳃」、独坐满堂的「满座」、葬纸甲虫「呷灰」、两头长虫「褶褶」与吞掉半拍的古钟「拾嗒」齐聚第二、三幕。收录 **100 件一物一核的先古遗物**（含多件可于战局中轻点触发的顶栏主动造物）、**10 篇贯通高塔纪年的时间线纪事**及面向全角色的多轮重逢对白；**免前置原生运行**，无论原版或平行章节、单人或联机皆浑然天成。
@@ -98,7 +98,7 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 
 作为与原版第三幕并行的镜面章节**「晦阁」**，收录 **18 场独立遭遇**、**24 位风格诡丽的动态手绘怪物**（含三大首领**恐惧模式专属强化与支配词条**）、自然混入第三幕事件池的 **8 则后台奇遇**、**6 件事件遗物**、**3 种卡牌附魔**与零字状态牌【空拍】；在光影错位与节拍停顿间，赋予高塔末段诡谲的节奏张力。
 
-#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.12.0）
+#### 8. 伪穹真渊 · *False Apex, True Abyss*（`ApexAbyssMod` v0.12.1）
 > *第三幕的帷幕落下，攀登真的结束了吗？*
 
 寻觅散落前三幕的三道隐秘烙印，让那枚沉海的错种在牌组深处悄然苏醒——是止步于云端粉饰的**「穹顶：原初工坊」**，还是顺着古树深根直坠被抹去的**「塔底：放逐深根」**，一切交由你的抉择揭晓。串联裂隙试炼、双路线守门战与截然不同的终极对决；通关后更献上覆盖 **全部 9 位角色（6 原版 + 3 原创）共 18 幅全屏 6 分镜交互手绘结局画卷**，逐格点亮每位攀登者的真正归宿。
@@ -111,6 +111,23 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
 融合跨世代家族星盘与哈迪斯式策略契约的全局规则大修：主界面内置对称 `5 脉 × 5 阶` 共 **25 项高自主性战略能力**的**【夜之星镜】**（满阶 `4,625` 塔烬，涵盖首轮换牌、休息处双动、跨轮留甲存能、最右保留、家学四式起始变法、奖励重掷、命炉易形、净火焚牌、重燃薪火、萃炼灵药、入店典当、购买补货、60 金赊契、精英遗物二选一及首箱皇家三阶秘藏）；踏入高塔时取代传统进阶等级，于**【契约圣坛 · 战前整备】**自由缔结 **33 项战阵与戒律契约**（满额 80 点热度与 8 阶十点热度赏金，10 热度对标原版进阶 10，20/40/60 热度解锁 0 热度三阶【王权支配】并逐阶破限热度上限，含最高通关热度荣誉铭章与 3 组持久化自定义热度预设），为本代传人择定 **18 大颠覆性双刃传人特质（三选一）**、起始牌组流派与个人行装，并完整支持 **1–4 人单机与多人联机分权锁步同步**。
 
 ## 📝 最近更新 (Release Notes)
+
+### 📅 2027-01-01 · 对局退出与第四幕转场修复 / Hotfixes for Exiting Runs and Entering Act IV
+
+- **先古归途** · *Ancients' Return* (`TenAncientsMod` **v1.6.1**)
+  - **[CN]** 修复战败后返回主菜单或选择「保存并退出」时，主动遗物动作栏可能导致黑屏卡死的问题。
+  - **[CN]** 遗物栏关闭时自动注销，并在清除发光效果前检查材质是否有效。对局结束时，模组会捕获并记录清理异常。
+  - **[CN]** 单机对局结束时正常清理缓存。联机重载沿用同一连接时，旧对局的延迟清理不会清空当前战斗、奖励和商店状态。
+  - **[EN]** Fixed a black-screen freeze caused by the active relic bar when returning to the main menu after a defeat or using Save & Quit.
+  - **[EN]** The relic inventory now unregisters itself on exit and checks that the material is valid before clearing the glow effect. The mod also catches and logs errors during end-of-run cleanup.
+  - **[EN]** Single-player runs now clear cached data on exit. When a multiplayer reload reuses the same connection, delayed cleanup from the previous run preserves the current combat, reward, and shop state.
+- **伪穹真渊** · *False Apex, True Abyss* (`ApexAbyssMod` **v0.12.1**)
+  - **[CN]** 修复使用安卓启动器进入第四幕时可能卡在门扉画面的问题。门扉遮住全屏时，会跳过底层重复的房间淡入淡出动画。
+  - **[CN]** 为自定义界面补充逐帧更新和输入转发。现在可直接轻触屏幕操作任务选项、入幕提示和任务牌解封界面，也可轻触翻阅结局漫画。
+  - **[CN]** 切幕前释放界面焦点，预加载第四幕首领顶栏图标并支持按需缓存，减少焦点报错和缓存警告。联机重载沿用同一连接时，保留任务同步所需的大厅绑定。
+  - **[EN]** Fixed a freeze on the Act IV portal screen when playing through an Android launcher. Redundant room fades are now skipped while the portal covers the screen.
+  - **[EN]** Added fallback frame updates and input forwarding for custom interfaces. You can now tap to select quest options, respond to the Act IV entry prompt, advance the quest card unsealing sequence, and page through the ending comic.
+  - **[EN]** To reduce focus errors and cache warnings, the game now releases input focus before switching acts and caches Act IV boss icons for the top bar both in advance and on demand. Quest sync stays connected to the lobby when a multiplayer reload reuses the same connection.
 
 ### 📅 2026-12-28 · Wave 2：全八部资料片机制精修、卡池与原版对齐、遗物选单平衡、雅化命名与原版级文案精简
 
@@ -177,11 +194,6 @@ STS2_YES=1 bash -c "$(curl -fsSL https://github.com/xianddx/sts2-mods/raw/main/i
   - 联合审计稳定性大修：修复「朱批封印」在出牌入 Play 堆瞬间提前自解封导致惩罚失效；修复镜中歌姬镜像死亡反噬因传入死亡来源被原版拦截归零；修复多人断头台魔术师队友阵亡后换刀数学无解；修正三大首领恐惧支配中英文 ascension.json 说明与实际软惩罚/全队计数一致；修复双人局倍率预览（盗钟鼠/朱批封印）与能力二次叠层取整；补齐 BGM 后台失焦静音、安全驱动者释放与音频流 Dispose，事件配置改为仅原子写专用 ModEvents.cfg 并修复队列回绕读档；优化《试演替身》《蜡筒灌录》、礼让解锁 Act 3、接入先古归途完整调度接口、错开无头模特+副镜开场爆发、【钦定】防重入与空选取消恢复
 - **伪穹真渊** (`ApexAbyssMod` **v0.9.2**)
   - 联合审计稳定性大修：修复联机任务同步遗漏 ThirdPartyAct4Policy 且补校验房主身份；将第四幕入幕改造为可回滚事务并修复传送门加载异常吞错与 4.5s 超时提前放行输入；修复时间线第 7/8 章翻页补丁误对静态 StoryModel.NextChapter/PrevChapter 声明 __instance 导致死代码；补齐 BGM 后台失焦静音、安全驱动者释放与音频流 Dispose；持久化暂存烙印/血契与裂隙坐标；修复 4A 薪火死亡爆炸传死亡来源归零、Act4Heart 串联读档去重短路、4B 沉溺/饥饿根系漏滤队友额外回合、涅奥第 2/3 管兼容星轨厚皮与换阶段力量快照、逆向赐福与 4B 工台先古遗赠稳序/禁锻造兼容、结局纹章统一幂等键、锦衣抽丝小数累积、16:10 漫画防拉伸与原型能力安全访问
-
-### 📅 2026-12-23 · 先古归途 v1.5.1 创意工坊规则 3 合规重构（彻底移除动态 IL 发射）
-
-- **先古归途** (`TenAncientsMod` **v1.5.1**)
-  - 彻底移除可选 BaseLib 配置桥接中的 System.Reflection.Emit / AssemblyBuilder 动态类型发射（全面符合 Mega Crit Steam 创意工坊 Rule 3 审核规范），改用零硬依赖静态 Harmony 钩子直接复用具体 SimpleModConfig 实例并完整保留 4 项双语设置与恢复默认快照
 
 - 查看全部历史版本记录：[CHANGELOG.md](CHANGELOG.md)。
 
